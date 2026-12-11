@@ -102,6 +102,9 @@ _Ainda não contei._
 - Eu ainda tinha uma esperança no futuro, mas acho que ela já não existe mais, porque ela vai conhecer outras pessoas. Cada um tem o seu tempo. Para mim parece cedo ela já estar conversando com alguém.
 - **Desabafo (noite de 10 de dezembro):** eu acho que ela tentou se vingar de mim. Quando ela pediu para terminar, ela quis me machucar e já não tinha tanto sentimento. No mês de tempo que a gente combinou, ela ficava postando indireta, sabendo que eu estava vendo. Hoje eu olhei e ela não posta mais. Mais em [Será que ela quis se vingar de mim?](../../artigos/eu-amava-a-flavia/19-sera-que-ela-quis-se-vingar.md).
 - Eu sinto falta dela: do jeito, da voz, do humor, do que ela é. Não de qualquer pessoa.
+- **Manhã de 11 de dezembro:** acordei mal de novo e hoje está doendo bastante. Entrei no TikTok dela e não tinha nada demais. Faz 1 mês e 11 dias que a gente não se fala. Eu ainda sinto saudade dela, e o fato de ela estar conversando com outra pessoa também me deixa mal. Eu não entendo por que está doendo, nem por que eu gosto dela, nem por que estou chateado com a situação. É uma mistura de tudo.
+- **Outras pessoas:** eu comecei a conversar com outras garotas e já marquei de sair com uma. Mas emocionalmente eu não estou disponível para ninguém. Ainda não quero fazer esse encontro, porque estou sem dinheiro para isso.
+- **Do que eu sinto falta (palavras dele):** eu gostava muito do jeito dela. Era um jeito simples, legal. E eu gostava de como eu me sentia quando estava com ela: eu me sentia bem.
 
 ## O que eu contei, ainda sem mês
 
