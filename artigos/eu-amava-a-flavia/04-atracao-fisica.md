@@ -27,6 +27,9 @@ _Uma pergunta de cada vez, no meu tempo._
   - Em outros momentos ela estava com roupa normal. Ia indo.
   - Eu achava bem bonito quando ela usava roupas curtas. Por ela ser magrinha, eu acho que roupas curtas combinavam com ela. Não sei por quê.
 - Eu sentia carinho por ela mesmo sem atração? Como era esse carinho?
+  - Eu tinha atração por ela, e até grande. Eu achava ela bem, tinha uma atração legal.
+  - O carinho era normal, um carinho bacana. Eu achava o corpo dela muito bonito.
+  - Só que tinha momentos em que sim e outros em que não. Dependia muito.
 
 ## O que eu penso sobre isso
 
