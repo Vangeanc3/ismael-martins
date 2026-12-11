@@ -35,13 +35,23 @@ Esse desabafo mostra uma dor real, e vale levar a sério o que eu senti. Ao mesm
 
 ## Para eu aprofundar
 
-_Uma pergunta de cada vez, no meu tempo._
+_Uma pergunta de cada vez, no meu tempo. Respostas de 11 de dezembro._
 
-- O que ela postava, exatamente? O que fez eu ter tanta certeza de que era para mim, e não só para ela mesma?
-- Quando ela me chamava de "amor" e depois foi esfriando, o que eu senti e o que eu pensei?
-- Se eu estivesse errado, e fossem só o jeito dela de lidar com o que sentia, como eu me sentiria?
-- Se eu não ganho nada olhando as redes dela, o que me ajudaria a não olhar? (Eu respondi: eu não ganho nada, só tenho a perder.) E se a vontade de olhar voltar, o que eu faço?
-- O que eu quero levar disso para a psicóloga?
+- **O que ela postava, exatamente? O que fez eu ter tanta certeza de que era para mim, e não só para ela mesma?**
+  - Não era algo comum. Antes de ela me bloquear no TikTok, tinha indireta, tipo "ele não é para ti, esquece esse merda".
+  - Quando eu vi isso, me machucou muito. "Esquece esse merda", como se eu tivesse feito uma coisa muito ruim para ela, como se tivesse batido nela ou traído ela.
+  - Ela sabia que eu ia ver. Ela ficava republicando coisas do TikTok desse tipo.
+  - Hoje, se eu olhar o TikTok dela, está cheio de coisinha que nem faz sentido, e é normal a pessoa postar. Era diferente do que tinha antes.
+- **Quando ela me chamava de "amor" e depois foi esfriando, o que eu senti e o que eu pensei?**
+  - Eu senti uma sensação ruim. Bem ruim.
+- **Se eu estivesse errado, e fosse só o jeito dela de lidar com o que sentia, como eu me sentiria?**
+  - Eu acho que eu não estou errado. Mesmo que fosse o jeito dela de lidar com as coisas, quando a pessoa publica algo no TikTok é para alguém ver. Se fosse só para ela, ela só curtiria e deixaria a curtida para ela, em vez de republicar. Quando a gente republica, a gente quer que outra pessoa veja.
+- **Se eu não ganho nada olhando as redes dela, o que me ajudaria a não olhar? E se a vontade de olhar voltar, o que eu faço?**
+  - Eu não ganho nada, só tenho a perder.
+  - Hoje de manhã (sexta, 11 de dezembro) eu olhei e não tinha nada demais, então não senti nada. Mas vai chegar um momento em que eu vou olhar e vai ter alguma coisa.
+  - _O que eu faço quando a vontade voltar: ainda sem resposta._
+- **O que eu quero levar disso para a psicóloga?**
+  - _Ele deixou para responder depois._
 
 ## O que eu penso sobre isso
 
