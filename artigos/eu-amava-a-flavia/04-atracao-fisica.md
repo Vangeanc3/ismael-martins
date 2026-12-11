@@ -22,6 +22,10 @@ Vale se perguntar o que isso significava para mim: era algo que faltava de verda
 _Uma pergunta de cada vez, no meu tempo._
 
 - Isso me incomodava no dia a dia, ou só em certos momentos?
+  - Só em certos momentos. Tinha dias em que ela estava bem arrumada e dias em que não estava tanto. Dependia do que ela vestia.
+  - Quando ela usava calça legging ou roupa de academia, eu não gostava, não ficava legal de olhar. Por ela ser muito magra, não ficava bom. E quando ela ia para a academia, ia toda desarrumada também.
+  - Em outros momentos ela estava com roupa normal. Ia indo.
+  - Eu achava bem bonito quando ela usava roupas curtas. Por ela ser magrinha, eu acho que roupas curtas combinavam com ela. Não sei por quê.
 - Eu sentia carinho por ela mesmo sem atração? Como era esse carinho?
 
 ## O que eu penso sobre isso
