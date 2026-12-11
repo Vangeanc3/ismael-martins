@@ -1,0 +1,148 @@
+---
+tipo: linha
+destaque: sim
+descricao: Mês a mês, para entender se eu gostava mesmo dela.
+---
+# 2026: a pessoa que conheci (Flávia)
+
+> O que mais me marcou em 2026. Quero analisar essa relação com calma, mês por mês,
+> para entender se eu gostava mesmo dela. Aqui só entra o que eu contei.
+
+## Objetivo
+
+Entender, olhando cada mês, o que aconteceu e o que eu senti, para ver se eu gostava dela de verdade.
+
+## Linha do tempo
+
+### Janeiro
+
+_Ainda não contei._
+
+### Fevereiro
+
+- Conheci a Flávia no carnaval.
+- Desde lá começamos a sair e nos envolvemos de forma muito intensa.
+
+_Falta contar: como foi esse começo e o que eu senti._
+
+### Março
+
+- Depois do carnaval, eu mandei mensagem para ela no Instagram. Do Instagram a gente foi para o WhatsApp.
+- Primeiro a gente marcou de sair e foi a uma sorveteria. De lá eu peguei o WhatsApp dela e a gente começou a sair direto.
+- Depois ela foi à minha casa, a gente transou e foi se relacionando mais ainda.
+
+_(Eu não sei em que mês exatamente foi cada coisa; coloquei aqui como o começo.)_
+
+
+### Abril
+
+- A gente saiu para a Praça da República, e eu me apaixonei por ela, eu acho. Comecei a ficar mais apaixonado.
+- A gente começou a sair direto, todo mês.
+
+_(Não sei o mês exato disso. Eu só lembro que foi indo assim, mês a mês.)_
+
+
+### Maio
+
+_Ainda não contei._
+
+### Junho
+
+- No Dia dos Namorados a gente ficou junto. Eu não tinha tanta grana, então a maioria das coisas era ela que pagava.
+- A gente passou a Copa do Mundo junto.
+- Toda vez que a gente brigava, eu pensava em terminar. Isso era um probleminha.
+- Eu também disse que uma vez a gente terminou por um dia e voltou a se falar, mas não sei quando foi. (A gente **não** brigou quando ela voltou do Rio.)
+
+### Julho
+
+- Ela foi para o Rio de Janeiro com a mãe dela e trouxe presentes para mim. _(Não tenho certeza se foi em junho ou julho.)_
+
+
+### Agosto
+
+- Eu acho que a relação estava indo bem. Depois, quando ela começou a ficar diferente, eu fui pego de surpresa.
+- Eu não notava muita coisa diferente nela, e não percebi que ela estava se distanciando.
+- Ficar sozinho quando eu estou mal é uma atitude minha. Ela nunca queria ficar sozinha quando estava mal, mas começou a repetir essa atitude minha, e ficava rebatendo.
+- Teve um dia em que ela me ligou chorando.
+- Eu fui ficando mal e não fui percebendo que ela estava se distanciando. Era um relacionamento.
+
+
+### Setembro
+
+- Eu acho que a relação estava indo bem.
+
+
+### Outubro
+
+- Foi a última vez que ela passou mal e foi para a emergência (acho que foi em outubro). Ela já tinha ido comigo à emergência quando eu passei mal, e eu já tinha ido com ela outras vezes.
+- Nesse dia eu estava na academia. Cheguei em casa e perguntei como ela estava. Ela disse que estava indo para a emergência, e eu fui dormir. Na hora eu pensei que ela não estava passando tão mal assim, que era besteira, que ela estava exagerando. Por isso eu não fui com ela. Eu achava que ela exagerava muito nas dores dela, mas eu acho que foi um erro da minha parte. Hoje eu iria com a pessoa, com certeza. Eu acho que uma atitude dessa diz muito. Às 11 horas eu perguntei como ela estava, e ela já estava em casa e bem.
+- No final de outubro (depois da eleição, eu acho), ela me chamou para conversar sobre isso e disse que não gostou dessa atitude. Eu disse que ia mudar. Eu acho que esse foi o gatilho de verdade para a gente ter terminado.
+
+### Novembro
+
+- A gente dormiu junto, ela foi embora para a casa dela e terminou comigo de lá. Eu disse "vem aqui, vamos conversar" e perguntei se ela não queria dar um tempo, "para eu te pensar melhor". Ela aceitou.
+- Nos primeiros dias do tempo ela me chamava de "amor". Depois foi esfriando. Depois vieram as indiretas no TikTok, e como eu estava esperando, eu via o perfil dela. O mês todo foi uma tortura. Eu fui me machucando, ficando ruim, com a ansiedade e a esperança aumentando. Eu fiquei cego, cego pelo amor.
+- Nesse tempo em que ela ficou afastada, eu fiquei desesperado, porque senti que ela estava se distanciando. Talvez eu não tenha respeitado o tempo dela. Fiquei muito mal. O mês todo foi esperar esse tempo passar.
+- Por volta do dia 10 ou 15 (uma sexta-feira), eu estava em desespero: mandei um áudio chorando para ela de manhã cedo e fui à psicóloga à tarde. Tive outra sessão no dia 25.
+- No áudio, eu disse que, se ela realmente me amava, era para ela falar logo se queria ou não ficar comigo. Ela respondeu: "Olha, mas se você não respeita o meu tempo, é melhor a gente terminar por aqui." Eu liguei na mesma hora; ela estava chorando e disse que queria ligar para mim à noite. Ela não ligou: à noite eu disse que não precisava mais a gente conversar, que eu ia esperar.
+- **Novembro foi o pior mês da minha vida.** É difícil falar dele. Eu sofri muito.
+- Eu mandava mensagem, sem cobrança (a psicóloga disse que eu podia), mas acho que ela entendia como cobrança. Ela respondia muito seca. Um amigo disse que mulheres assim geralmente não sabem dizer não, e eu me pergunto se era isso.
+- **Dia 30, segunda-feira:** contei para ela que eu tinha conseguido um novo emprego, às 2 da tarde. Ela respondeu às 11 da noite, depois de falar com a Yasmin. Então ela me bloqueou em tudo e disse: "Olha, Mael, não dá para a gente continuar junto. E não dá nem para a gente ser amigos." Eu dei a minha resposta pela Yasmin. Acabou tudo.
+- Mais em [O tempo, a distância e o bloqueio](../../artigos/eu-amava-a-flavia/17-o-tempo-a-distancia-e-o-bloqueio.md).
+
+### Dezembro
+
+- Eu estou me sentindo bem. Eu consegui um novo emprego (contado em 30 de novembro). Eu me aproximei da Yasmin e comecei a contar tudo isso aqui no meu site.
+- Ainda estou bloqueado nas redes dela.
+- Em 10 de dezembro, ela curtiu um Reels meu no Instagram. Eu acho que foi sem querer, e que ela estava me olhando ("stalkeando").
+- Eu decidi que não tem mais volta, mesmo se ela me procurar.
+- Eu já parei de olhar as redes dela, porque não tem mais o que olhar: eu já vi que ela está flertando com outro cara, e a troca de seguidores com ele, no TikTok e no Instagram, já diz bastante coisa. Eu acho que qualquer dia eu posso olhar de novo e me machucar, e isso não significa que eu falhei.
+- Depois de colocar tudo para fora, em 11 de dezembro, eu me sinto bem. Eu entendi que ela está seguindo em frente e que eu também tenho que seguir.
+- Em 10 de dezembro eu descobri que ela já está flertando com outra pessoa.
+- Eu ainda tinha uma esperança no futuro, mas acho que ela já não existe mais, porque ela vai conhecer outras pessoas. Cada um tem o seu tempo. Para mim parece cedo ela já estar conversando com alguém.
+- **Desabafo (noite de 10 de dezembro):** eu acho que ela tentou se vingar de mim. Quando ela pediu para terminar, ela quis me machucar e já não tinha tanto sentimento. No mês de tempo que a gente combinou, ela ficava postando indireta, sabendo que eu estava vendo. Hoje eu olhei e ela não posta mais. Mais em [Será que ela quis se vingar de mim?](../../artigos/eu-amava-a-flavia/19-sera-que-ela-quis-se-vingar.md).
+- Eu sinto falta dela: do jeito, da voz, do humor, do que ela é. Não de qualquer pessoa.
+
+## O que eu contei, ainda sem mês
+
+- **Em que fase eu estava:** ela me pegou numa fase muito ruim da minha vida. Eu estava sem dinheiro ("liso"), acabado, depressivo.
+- **O que ela foi para mim:** eu me apeguei muito a ela. Ela me ajudou a manter o foco durante o ano.
+- **Dúvida de terminar:** teve um dia em que eu já pensava em terminar com ela. Em parte porque ela é da Umbanda e estava se entregando bastante à religião dela, e eu não acho isso normal (é o que eu sinto). Também tinha outras questões dela, bem negativas.
+- **Atração:** fisicamente ela não me atraía. Eu gostava do rosto dela. Eu gostava de vê-la com roupa larga, porque destacava mais o rosto.
+- **Vergonha:** talvez eu sentisse vergonha de andar com ela na rua. Uma vez, com um amigo meu que é policial e "só pega as meninas gatas", ela estava desarrumada (ela tem cabelo cacheado) e eu fiquei com vergonha.
+- **A minha mãe:** ela vivia dizendo "Ismael, quando tu arrumar um emprego, não deixa a Flávia". Eu me perguntava se, com um emprego bom, ainda ia querer continuar com ela.
+- **O dia do hospital:** está em Outubro, acima. Mais em [O dia em que ela passou mal](../../artigos/eu-amava-a-flavia/08-o-dia-do-hospital.md).
+- **Quando eu cuidei:** um dia ela ficou doente, eu fiquei preocupado e fui atrás dela na emergência para ver como ela estava. (Isso convive com o dia em que eu estava na academia.)
+- **Companhia:** eu gostava de falar com ela toda hora, horas de chamada, o assunto nunca acabava. No carnaval eu tinha opções de me divertir com outras pessoas e escolhi ela. Eu ficava feliz de verdade com as conquistas dela, sem inveja.
+- **A Umbanda:** era difícil de aceitar, uma coisa totalmente estranha para mim, e talvez eu visse ela como louca por isso. Eu acho que seria igual com uma pessoa totalmente devota à igreja evangélica. Acho que é uma coisa minha.
+- **Dinheiro:** me incomodava quando ela pagava as coisas, porque isso não fazia parte de mim.
+- **A família dela:** eram "burguesinhos", de outro município. Eu sou de família pobre (minha mãe é empregada doméstica e meu pai é lixeiro). Eu evitava conhecer a família dela e me sentia meio inferiorizado.
+- **Ficar sozinho:** eu não tenho medo de ficar sozinho. Quando eu estava bem (dinheiro, trabalho bom, viagens, amigos no fim de semana), eu me sentia bem sozinho.
+- **O que eu admirava nela:** a bondade, talvez o caráter, o esforço e o jeito dela de tratar as pessoas. Também a educação. Eu via muito valor nela. O que eu não via valor era só a faculdade dela, e talvez o futuro profissional dela não seja tão brilhante atualmente (eu penso isso, não sei).
+- **Faculdade dela:** ela faz serviço social numa faculdade particular, e isso eu não via com bons olhos (mesmo eu tendo feito faculdade particular). Estou pensando se eu admirava ela: [Admirar vem antes de amar?](../../artigos/o-que-eu-procuro-numa-pessoa/01-admirar-vem-antes-de-amar.md).
+- **Coisas que eu falei:** eu acho que falei coisas que ela levou mal. Eu via que ela, que é magrinha, não se alimentava bem nem se exercitava, e ligava isso aos problemas de barriga dela. Eu chamava a atenção, querendo ver ela bem, e ela ficava chateada. Eu acho que ela não deveria levar mal. Ela dizia "não gosto que tu fale do meu corpo"; eu pedia desculpa e ela aceitava, mas eu repetia depois. Estou pensando nisso em [Se eu amava, por que fiz coisas ruins para ela?](../../artigos/eu-amava-a-flavia/13-se-eu-amava-por-que-fiz-coisas-ruins.md).
+- **O tio dela:** um dia o tio dela morreu e ela ficou muito mal. Eu acho que não consegui acolher ela direito, e me arrependo bastante. Eu abracei ela e fiquei do lado dela, mas disse algo que machucou (para ela aproveitar mais os avós, que já estão velhos). Eu disse isso para aconselhar e consolar, não por maldade. Eu acho que deveria só ter abraçado, talvez chorado junto. Mais em [O dia em que o tio dela morreu](../../artigos/eu-amava-a-flavia/14-o-dia-em-que-o-tio-dela-morreu.md).
+- **A religião:** eu era da igreja evangélica, saí, e hoje não tenho religião. Eu fazia brincadeirinhas com a religião dela, não por mal, e ela dizia que respeitava a dela. Eu respeitava os limites (não mexer nas cartas, o preceito). Ela perguntou se eu continuaria com ela se ela se entregasse 100% à religião, e eu disse que acharia estranho, mas ficaria e respeitaria. Mais em [As brincadeiras com a religião dela](../../artigos/eu-amava-a-flavia/15-as-brincadeiras-com-a-religiao-dela.md).
+- **Sexo:** eu sinto que eu forçava muito ela a transar comigo, e eu confesso que sou viciado em pornografia. O tempo todo eu estava com desejo, e às vezes ela não estava. Ela dizia que isso machucava. Eu acho que foi um grande problema para nós dois. Mais em [O sexo na nossa relação](../../artigos/eu-amava-a-flavia/16-o-sexo-na-nossa-relacao.md).
+- **O fim:** uma semana antes de a gente terminar, ela me chamou para uma conversa séria: "a gente precisa conversar, isso não está legal, eu não estou me sentindo bem". Eu percebi que estava fazendo besteira, mas senti que já era tarde. Eu mudei completamente e ficamos uma semana conversando. Ela disse que não acreditava que eu mudaria agora e que achava que se repetiria. Ela já estava no limite. Eu acho que foi falta de conversa de verdade.
+- **Depois do término:** no dia em que ela me dispensou eu fiquei muito mal, desesperado, como se alguém tivesse morrido na minha vida. Eu liguei para a minha mãe e liguei para o 188. Eu senti que ninguém me acolheu: eu precisava de um abraço. Eu acho que esse foi o único momento difícil assim que eu passei, e eu sempre fui eu chorando sozinho. Não tenho ninguém com quem eu possa me abrir.
+- **O término e a psicóloga:** numa sexta-feira do começo de novembro (por volta do dia 10 ou 15, eu não lembro bem), eu estava em desespero. Mandei um áudio chorando para ela de manhã cedo e, à tarde, fui à psicóloga. Foi horrível, mas eu gostei muito: consegui falar, foi como falar com um amigo. Tive outra sessão no dia 25.
+- **Sobre a terapia:** eu faço atendimento psicológico pelo serviço público, no hospital da minha região, e a próxima sessão é no dia 15. As consultas demoram muito a sair (a cada 10, 15 ou 20 dias). Por isso eu me pego escrevendo sozinho aqui, no site, com o Claude. Eu também sou uma pessoa pobre e não consigo pagar um psicólogo para conversar com frequência.
+- **Como eu estou agora:** eu estou me sentindo bem. Eu me aproximei mais da Yasmin, que é a melhor amiga da Flávia e que eu também considero a minha melhor amiga. Ela me acolhe bastante, me acalma, conversa comigo e me ajudou. Eu não gosto de perturbar, mas, hoje, a única que está me ajudando é ela.
+- **Companhia:** eu sinto falta de companhia. Eu conheço muita gente e tenho muitos colegas, mas não tenho ninguém do meu lado para me abraçar, conversar comigo e me ver chorar. Eu acho que expor a minha fraqueza para uma pessoa qualquer é ruim, porque ela pode usar isso. Tem coisas que são para contar e outras não, e eu prefiro guardar para mim. A única pessoa com quem eu me sinto bem para contar as coisas é a Yasmin. A Flávia foi essa companhia que eu tive neste ano.
+- **Gratidão:** eu sou muito grato por ela comprar as coisas para mim e quero retribuir lá na frente.
+- **Quando terminou:** quando ela terminou comigo, eu fiquei acabado. _(Quando foi, ainda vou contar.)_
+- **A pergunta:** eu realmente não sei se eu amava ela. Estou refletindo sobre isso em [Eu amava a Flávia?](../../artigos/eu-amava-a-flavia.md).
+
+## Com o passar dos meses
+
+- Teve muitos, muitos momentos bons, e também alguns ruins. Relacionamento é feito de altos e baixos.
+- **Momentos bons que eu lembro:** a Copa do Mundo juntos; quando ela ficava aqui em casa; quando a gente saía. Eu gostava da companhia dela e de dormir com ela. Foram muitos momentos bons, normais de cada casal.
+
+- A relação foi mudando ao longo dos meses. (Vou detalhar mês a mês acima.)
+
+## O que eu concluo
+
+Eu acho que a gratidão e a segurança eram mais do que amor. Eu amei, mas talvez eu não amasse ela o suficiente, o tanto quanto ela me amava.
+
+_(10 de dezembro de 2026. Pode mudar com o tempo. Os detalhes estão em [Reunindo os sinais](../../artigos/eu-amava-a-flavia/18-reunindo-os-sinais.md).)_

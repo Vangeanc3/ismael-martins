@@ -4,6 +4,12 @@
 
 ## O que aconteceu
 
+- Foi um ano bom.
+- No meu aniversário, 8 de junho, ficamos de novo.
+- Depois tentamos reatar, mas não deu mais certo.
+- Eu nem sei se eu gostava dela de verdade, mesmo tendo namorado por um tempo longo.
+
+
 
 ## O que aprendi
 

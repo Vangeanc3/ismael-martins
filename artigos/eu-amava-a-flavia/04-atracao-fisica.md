@@ -1,0 +1,29 @@
+---
+descricao: Para muita gente ela pesa, mas sozinha não decide.
+---
+# E a atração física?
+
+> Parte do artigo [Eu amava a Flávia?](../eu-amava-a-flavia.md). A reflexão é uma ideia geral, não um veredito sobre o que eu sinto.
+
+## Reflexão
+
+Atração física é parte importante de um namoro para muita gente. Não sentir atração pode pesar bastante. Mas ela sozinha não decide se existe amor: há quem ame sem sentir muita atração e quem sinta muita atração sem amar.
+
+Vale se perguntar o que isso significava para mim: era algo que faltava de verdade, ou um detalhe diante de todo o resto?
+
+## Minhas palavras
+
+- Fisicamente ela não me atraía.
+- Eu gostava do rosto dela.
+- Eu gostava de vê-la com roupa larga, porque destacava mais o rosto.
+
+## Para eu aprofundar
+
+_Uma pergunta de cada vez, no meu tempo._
+
+- Isso me incomodava no dia a dia, ou só em certos momentos?
+- Eu sentia carinho por ela mesmo sem atração? Como era esse carinho?
+
+## O que eu penso sobre isso
+
+_Ainda não sei. Vou escrever aqui._

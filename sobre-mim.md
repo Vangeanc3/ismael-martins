@@ -5,9 +5,13 @@
 
 ## Quem eu sou
 
+- Meu aniversário é 8 de junho.
+- Comecei a me interessar por programação em 2021, num curso do Banco do Pará.
 
 ## O que é importante para mim
 
+- Meus hobbies: dança (eu quero voltar com tudo) e piano (eu quero aprender).
+- Minha rotina hoje: o aplicativo Triunfo Fitness (lançamento em janeiro), o curso preparatório para a Polícia Civil, academia, dieta, e um emprego novo em janeiro (estou entre dois, CLT).
 
 ## Pessoas importantes
 

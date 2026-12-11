@@ -1,0 +1,318 @@
+#!/usr/bin/env python3
+"""Gera o site (pasta docs/) a partir dos arquivos .md.
+
+  python3 build.py
+
+Antes (só na primeira vez): pip3 install markdown
+Opções no topo de cada arquivo .md (todas opcionais):
+  titulo: ...         título (senão usa o primeiro # do texto)
+  descricao: ...      frase que aparece no cartão
+  tipo: linha         mostra a seção "Linha do tempo" como uma linha do tempo visual
+  destaque: sim       aparece em destaque na capa
+  senha: sim          conteúdo pesado: o texto é criptografado e só abre com a senha
+                      (a senha é pedida na hora do build, ou vem de SENHA_SITE; ela NÃO fica salva em arquivo)
+"""
+import sys, re, html, shutil, os, base64, getpass
+from pathlib import Path
+import markdown
+
+RAIZ = Path(__file__).parent
+SAIDA = RAIZ / "docs"
+SECOES = [
+    ("diario", "Diário", "O que aconteceu, ano a ano.", "Comece por um ano e conte do seu jeito."),
+    ("artigos", "Artigos", "Textos para pensar a fundo.", "Ideias e reflexões que eu quero guardar. Ainda não escrevi nenhum."),
+    ("historias", "Histórias", "Momentos contados com detalhe.", "As histórias que fizeram quem eu sou. Ainda não escrevi nenhuma."),
+    ("dicas", "Dicas", "Conselhos de mim para mim.", "O que fazer e o que não fazer."),
+]
+MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"]
+
+CSS = r"""
+:root{--bg:#fbf8f3;--bg2:#f3ece1;--fg:#2a2420;--mut:#7d7167;--ac:#c2542d;--ac2:#e9a46a;--card:#fffdf9;--bd:#eadfce;--sh:0 1px 2px rgba(60,40,20,.05),0 10px 30px -12px rgba(60,40,20,.18)}
+@media(prefers-color-scheme:dark){:root{--bg:#161311;--bg2:#1d1916;--fg:#efe8de;--mut:#a0958a;--ac:#f0905f;--ac2:#b6623a;--card:#201c19;--bd:#322b25;--sh:0 1px 2px rgba(0,0,0,.3),0 14px 34px -14px rgba(0,0,0,.6)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.75 'Newsreader','Georgia',serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.display{font-family:'Fraunces','Georgia',serif;font-weight:600;letter-spacing:-.015em;line-height:1.15}
+.ui,nav,.pill,.eyebrow,footer{font-family:'Inter',system-ui,-apple-system,sans-serif}
+a{color:var(--ac)}
+.wrap{max-width:62rem;margin:auto;padding:0 1.4rem}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+.top nav{max-width:62rem;margin:auto;padding:.85rem 1.4rem;display:flex;gap:1.4rem;align-items:center;font-size:.92rem}
+.top nav a{color:var(--mut);text-decoration:none;font-weight:500}.top nav a:hover{color:var(--ac)}
+.top nav .logo{font:600 1.25rem 'Fraunces',Georgia,serif;color:var(--fg);margin-right:auto}
+.top nav .logo span{color:var(--ac)}
+@media(max-width:560px){.top nav{gap:.9rem;font-size:.82rem;flex-wrap:wrap}.top nav .logo{width:100%}}
+/* capa */
+.hero{position:relative;overflow:hidden;padding:5.5rem 0 4rem;background:radial-gradient(60rem 28rem at 85% -10%,color-mix(in srgb,var(--ac2) 35%,transparent),transparent 70%),radial-gradient(40rem 22rem at -5% 20%,color-mix(in srgb,var(--ac) 18%,transparent),transparent 70%)}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;color:var(--ac);font-weight:600;margin:0 0 1rem}
+.hero h1{font-size:clamp(2.8rem,8vw,5.2rem);margin:0 0 1rem;max-width:12ch}
+.hero h1 em{font-style:italic;color:var(--ac);font-weight:500}
+.hero p.lead{font-size:1.3rem;color:var(--mut);max-width:34rem;margin:0}
+.hero .cta{margin-top:2rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:999px;font:600 .92rem 'Inter',system-ui,sans-serif;text-decoration:none;background:var(--ac);color:#fff}
+.btn.sec{background:transparent;color:var(--fg);border:1px solid var(--bd)}.btn:hover{filter:brightness(1.07)}
+section.bloco{padding:2.6rem 0}
+.bloco h2{font-size:1.9rem;margin:0 0 .3rem}.bloco .sub{color:var(--mut);margin:0 0 1.5rem}
+/* destaque */
+.destaque{display:block;text-decoration:none;color:var(--fg);border-radius:26px;padding:2.4rem;background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 16%,var(--card)),var(--card));border:1px solid var(--bd);box-shadow:var(--sh);transition:transform .25s}
+.destaque:hover{transform:translateY(-3px)}.destaque h3{font-size:clamp(1.7rem,4vw,2.5rem);margin:.2rem 0 .6rem}.destaque p{margin:0;color:var(--mut);max-width:36rem}
+.destaque .seta{display:inline-block;margin-top:1.1rem;font:600 .9rem 'Inter',sans-serif;color:var(--ac)}
+/* cartões */
+.grade{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr))}
+.card{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;color:var(--fg);background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:1.4rem;box-shadow:var(--sh);transition:transform .22s,border-color .22s}
+.card:hover{transform:translateY(-3px);border-color:var(--ac)}
+.card .ano{font:600 2.3rem 'Fraunces',Georgia,serif;color:var(--ac);line-height:1}
+.card h3{margin:.2rem 0 0;font-size:1.3rem}.card p{margin:0;color:var(--mut);font-size:.98rem;line-height:1.5}
+.card.vazio{background:transparent;border-style:dashed;box-shadow:none}.card.vazio .ano{color:var(--mut);opacity:.55}
+.pill{align-self:flex-start;font-size:.72rem;font-weight:600;padding:.2rem .6rem;border-radius:999px;background:var(--bg2);color:var(--mut)}
+.convite{border:1.5px dashed var(--bd);border-radius:20px;padding:1.6rem;color:var(--mut);text-align:center}
+.convite strong{display:block;color:var(--fg);font:600 1.15rem 'Fraunces',serif;margin-bottom:.3rem}
+/* páginas */
+.cab{padding:3.2rem 0 1.6rem;border-bottom:1px solid var(--bd);margin-bottom:2rem;background:radial-gradient(36rem 14rem at 90% 0,color-mix(in srgb,var(--ac2) 22%,transparent),transparent 70%)}
+.cab h1{font-size:clamp(2.2rem,6vw,3.6rem);margin:0}.cab p{color:var(--mut);margin:.7rem 0 0;font-size:1.15rem}
+.cab .voltar{font:500 .85rem 'Inter',sans-serif;text-decoration:none;color:var(--mut)}
+article{max-width:40rem;margin:0 auto 4rem}
+article h1{display:none}
+article h2{font-size:1.7rem;margin:2.4em 0 .6em}article h3{font-size:1.3rem}
+article blockquote{margin:1.6em 0;padding:.9rem 1.3rem;border-left:3px solid var(--ac);background:var(--bg2);border-radius:0 14px 14px 0;color:var(--mut)}
+article blockquote p{margin:.2em 0}
+article ul{padding-left:1.2rem}article li{margin:.35em 0}article li::marker{color:var(--ac)}
+article em{color:var(--mut)}
+.mini{font:600 .8rem 'Inter',sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--mut);margin:3rem 0 1rem}
+/* linha do tempo */
+.tl{position:relative;margin:1.6rem 0 2rem;padding-left:2.2rem}
+.tl::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--ac),var(--bd))}
+.tl-item{position:relative;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:1.1rem 1.3rem;margin:0 0 1rem;box-shadow:var(--sh)}
+.tl-item::before{content:"";position:absolute;left:-2.03rem;top:1.45rem;width:.9rem;height:.9rem;border-radius:50%;background:var(--ac);border:3px solid var(--bg)}
+.tl-item h3{margin:0 0 .4rem;font-size:1.15rem;text-transform:capitalize}
+.tl-item ul{margin:.2rem 0 .4rem}.tl-item p{margin:.3rem 0}
+.tl-item.vazio{background:transparent;border-style:dashed;box-shadow:none;padding:.8rem 1.3rem}
+.tl-item.vazio::before{background:var(--bg);border:2px solid var(--bd)}.tl-item.vazio h3{margin:0;color:var(--mut);font-size:1rem}
+.tl-item.vazio p{display:none}
+.tl-item p>em:only-child{font-size:.92rem}
+.reflexoes ul{list-style:none;padding:0;display:grid;gap:.7rem}
+.reflexoes li{position:relative;margin:0;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:1rem 1.2rem;box-shadow:var(--sh);transition:transform .2s,border-color .2s}
+.reflexoes li:hover{transform:translateY(-2px);border-color:var(--ac)}
+.reflexoes li a{font:600 1.05rem 'Fraunces',Georgia,serif;text-decoration:none;color:var(--fg)}
+.reflexoes li a::after{content:"";position:absolute;inset:0}
+.reflexoes li::after{content:"→";position:absolute;right:1.1rem;top:1rem;color:var(--ac);font-family:'Inter',sans-serif}
+.reflexoes li{padding-right:2.6rem}
+/* lista de entradas */
+.entradas{display:grid;gap:.7rem;margin:1rem 0}
+.entrada{display:flex;justify-content:space-between;gap:1rem;text-decoration:none;color:var(--fg);background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:.85rem 1.1rem}
+.entrada:hover{border-color:var(--ac)}.entrada small{font:500 .8rem 'Inter',sans-serif;color:var(--mut);white-space:nowrap}
+.cofre{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:1.6rem;margin:2rem 0;text-align:center}
+.cofre input{font:inherit;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--bd);background:var(--bg);color:var(--fg);margin:.4rem 0}
+.cofre button{border:0;cursor:pointer}.cofre .erro{color:var(--ac);min-height:1.4em;margin:.2rem 0 0;font:500 .9rem 'Inter',sans-serif}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:3rem 1rem}
+.aviso{background:var(--ac);color:#fff;text-align:center;font:600 .8rem 'Inter',sans-serif;padding:.4rem}
+"""
+
+
+ITER = 200000
+_senha = None
+
+def desc(meta, padrao=""):
+    if meta.get("senha", "").lower() in ("sim", "s", "true"):
+        return "Conteúdo pesado, protegido por senha."
+    return meta.get("descricao", padrao)
+
+def proteger(meta, corpo):
+    """Se a página tiver 'senha: sim', criptografa o texto (AES-GCM) e deixa só um cadeado na página."""
+    global _senha
+    if meta.get("senha", "").lower() not in ("sim", "s", "true"):
+        return corpo
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    if _senha is None:
+        _senha = os.environ.get("SENHA_SITE") or getpass.getpass("Senha das páginas protegidas: ")
+    salt, iv = os.urandom(16), os.urandom(12)
+    chave = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=salt, iterations=ITER).derive(_senha.encode())
+    dados = base64.b64encode(salt + iv + AESGCM(chave).encrypt(iv, corpo.encode(), None)).decode()
+    js = """(async()=>{const el=document.querySelector('.cofre');const d=Uint8Array.from(atob(el.dataset.c),c=>c.charCodeAt(0));
+const salt=d.slice(0,16),iv=d.slice(16,28),ct=d.slice(28);const f=el.querySelector('form'),er=el.querySelector('.erro');
+async function abrir(s){const k0=await crypto.subtle.importKey('raw',new TextEncoder().encode(s),'PBKDF2',false,['deriveKey']);
+const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:%d,hash:'SHA-256'},k0,{name:'AES-GCM',length:256},false,['decrypt']);
+const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv},k,ct);sessionStorage.setItem('s',s);el.outerHTML=new TextDecoder().decode(pt);}
+f.addEventListener('submit',async e=>{e.preventDefault();er.textContent='';try{await abrir(f.s.value)}catch(x){er.textContent='Senha incorreta.'}});
+const s=sessionStorage.getItem('s');if(s){try{await abrir(s)}catch(x){}}})();""" % ITER
+    return (f'<div class="cofre" data-c="{dados}"><p><strong>Este conteúdo é pesado e está protegido por senha.</strong></p>'
+            f'<form><input type="password" name="s" placeholder="Senha" autocomplete="off" autofocus> <button class="btn" type="submit">Abrir</button></form>'
+            f'<p class="erro"></p></div><script>{js}</script>')
+
+def ler(p):
+    t = p.read_text(encoding="utf-8")
+    meta = {}
+    m = re.match(r"^---\n(.*?)\n---\n", t, re.S)
+    if m:
+        for l in m.group(1).splitlines():
+            if ":" in l:
+                k, v = l.split(":", 1); meta[k.strip()] = v.strip()
+        t = t[m.end():]
+    h = re.search(r"^# (.+)$", t, re.M)
+    titulo = meta.get("titulo") or (h.group(1) if h else p.stem)
+    return meta, t, titulo
+
+def esc(s): return html.escape(s)
+
+def arquivos(h):
+    """Links para pastas viram links para o index.html (funciona abrindo direto do disco)."""
+    h = re.sub(r'href="([^"#:]*/)"', r'href="\1index.html"', h)
+    return h.replace('href=""', 'href="index.html"')
+
+def pagina(titulo, corpo, prof=0):
+    pre = "../" * prof
+    links = "".join(f'<a href="{pre}{s}/">{n}</a>' for s, n, _, _ in SECOES)
+    aviso = ""
+    return arquivos(f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#c2542d">
+<title>{esc(titulo)}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{pre}estilo.css"></head><body>{aviso}
+<header class="top"><nav><a class="logo" href="{pre}">Minha <span>vida</span></a>{links}</nav></header>
+{corpo}
+<footer>Escrito por mim, para mim.</footer></body></html>""")
+
+def cabecalho(titulo, sub="", voltar=None):
+    v = f'<a class="voltar" href="{voltar[0]}">← {esc(voltar[1])}</a><br><br>' if voltar else ""
+    s = f"<p>{esc(sub)}</p>" if sub else ""
+    return f'<div class="cab"><div class="wrap">{v}<h1>{esc(titulo)}</h1>{s}</div></div>'
+
+def linha_do_tempo(corpo):
+    """Transforma os <h3> da seção 'Linha do tempo' em cartões numa linha vertical."""
+    m = re.search(r'(<h2[^>]*>Linha do tempo</h2>)(.*?)(?=<h2|\Z)', corpo, re.S)
+    if not m: return corpo
+    partes = re.split(r'(?=<h3)', m.group(2))
+    itens = []
+    for p in partes:
+        if not p.strip().startswith("<h3"): continue
+        miolo = re.sub(r'^<h3[^>]*>.*?</h3>', '', p, flags=re.S)
+        vazio = re.fullmatch(r'\s*<p><em>[^<]*</em></p>\s*', miolo) is not None
+        itens.append(f'<div class="tl-item{" vazio" if vazio else ""}">{p}</div>')
+    novo = m.group(1) + '<div class="tl">' + "".join(itens) + "</div>"
+    return corpo[:m.start()] + novo + corpo[m.end():]
+
+def excerto(texto):
+    m = re.search(r"## O que aconteceu\s*\n(.*?)(?=\n## |\Z)", texto, re.S)
+    if not m: return ""
+    for l in m.group(1).splitlines():
+        l = l.strip()
+        if l.startswith("- "):
+            return re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", l[2:]).split(". ")[0].rstrip(".") + "."
+    return ""
+
+def data_bonita(nome):
+    m = re.match(r"(\d{4})-(\d{2})-(\d{2})", nome)
+    return f"{int(m.group(3))} de {MESES[int(m.group(2))-1]}" if m else ""
+
+def main():
+    if SAIDA.exists():
+        try:
+            shutil.rmtree(SAIDA)
+        except PermissionError:
+            print("Aviso: não consegui apagar docs/ antes; vou só sobrescrever os arquivos.")
+    SAIDA.mkdir(exist_ok=True)
+    (SAIDA / "estilo.css").write_text(CSS, encoding="utf-8")
+    (SAIDA / ".nojekyll").write_text("")
+    md = markdown.Markdown(extensions=["extra", "sane_lists"])
+    def render(t):
+        md.reset(); return re.sub(r'href="([^"#:]+)\.md"', r'href="\1.html"', md.convert(t))
+
+    destaques, contagem, cartoes_secao = [], {}, {}
+    anos = {}
+
+    # ---- diário: uma página por ano
+    for pasta_ano in sorted((RAIZ / "diario").iterdir()):
+        if not (pasta_ano.is_dir() and pasta_ano.name.isdigit()): continue
+        ano = pasta_ano.name
+        resumo_txt, resumo_meta, entradas, outras = "", {}, [], []
+        for p in sorted(pasta_ano.glob("*.md")):
+            meta, texto, titulo = ler(p)
+            if p.name == "resumo.md":
+                resumo_meta, resumo_txt = meta, texto; continue
+            destino = SAIDA / "diario" / ano / (p.stem + ".html")
+            destino.parent.mkdir(parents=True, exist_ok=True)
+            corpo = render(texto)
+            if meta.get("tipo") == "linha": corpo = linha_do_tempo(corpo)
+            d = data_bonita(p.name)
+            destino.write_text(pagina(titulo, cabecalho(titulo, desc(meta, d), (f"./", f"Diário de {ano}")) + f'<div class="wrap"><article>{proteger(meta, corpo)}</article></div>', 2), encoding="utf-8")
+            item = (p.stem + ".html", titulo, desc(meta), d)
+            (outras if not re.match(r"\d{4}-\d{2}-\d{2}", p.name) else entradas).append(item)
+            if meta.get("destaque", "").lower() in ("sim", "s", "true"):
+                destaques.append((f"diario/{ano}/{p.stem}.html", titulo, desc(meta), "Diário · " + ano))
+        ex = excerto(resumo_txt)
+        anos[ano] = ex
+        corpo = render(resumo_txt) if resumo_txt else ""
+        extra = ""
+        if outras:
+            extra += '<p class="mini">Histórias deste ano</p><div class="grade">' + "".join(
+                f'<a class="card" href="{u}"><h3>{esc(t)}</h3><p>{esc(d or "Ler")}</p></a>' for u, t, d, _ in outras) + "</div>"
+        if entradas:
+            extra += '<p class="mini">Entradas</p><div class="entradas">' + "".join(
+                f'<a class="entrada" href="{u}"><span>{esc(t)}</span><small>{esc(d)}</small></a>' for u, t, _, d in entradas) + "</div>"
+        sub = ex or "Um ano ainda em branco, esperando eu contar."
+        (SAIDA / "diario" / ano).mkdir(parents=True, exist_ok=True)
+        (SAIDA / "diario" / ano / "index.html").write_text(pagina(f"Diário de {ano}",
+            cabecalho(ano, sub, ("../", "Diário")) + f'<div class="wrap"><article>{corpo}{extra}</article></div>', 2), encoding="utf-8")
+
+    cards = ""
+    for ano in sorted(anos, reverse=True):
+        ex = anos[ano]
+        cards += (f'<a class="card{"" if ex else " vazio"}" href="{ano}/"><span class="ano">{ano}</span>'
+                  f'<p>{esc(ex) if ex else "Ainda em branco."}</p></a>')
+    (SAIDA / "diario").mkdir(exist_ok=True)
+    (SAIDA / "diario" / "index.html").write_text(pagina("Diário",
+        cabecalho("Diário", "O que aconteceu, ano a ano.") + f'<div class="wrap"><div class="grade">{cards}</div><p></p></div>', 1), encoding="utf-8")
+    contagem["diario"] = sum(1 for v in anos.values() if v)
+
+    # ---- artigos, histórias, dicas
+    for pasta, nome, sub, convite in SECOES[1:]:
+        itens = []
+        for p in sorted((RAIZ / pasta).rglob("*.md")):
+            meta, texto, titulo = ler(p)
+            corpo = render(texto)
+            if meta.get("tipo") == "linha": corpo = linha_do_tempo(corpo)
+            rel = p.relative_to(RAIZ / pasta)
+            destino = SAIDA / pasta / rel.with_suffix(".html")
+            destino.parent.mkdir(parents=True, exist_ok=True)
+            sub_pagina = len(rel.parts) > 1
+            voltar = (f"../{rel.parts[0]}.html", "Voltar ao artigo") if sub_pagina else ("./", nome)
+            destino.write_text(pagina(titulo,
+                cabecalho(titulo, desc(meta), voltar) + f'<div class="wrap"><article>{proteger(meta, corpo)}</article></div>', len(rel.parts)), encoding="utf-8")
+            if sub_pagina: continue
+            itens.append((f"{p.stem}.html", titulo, desc(meta)))
+            if meta.get("destaque", "").lower() in ("sim", "s", "true"):
+                destaques.append((f"{pasta}/{p.stem}.html", titulo, desc(meta), nome))
+        contagem[pasta] = len(itens)
+        cartoes_secao[pasta] = itens
+        if itens:
+            g = '<div class="grade">' + "".join(f'<a class="card" href="{u}"><h3>{esc(t)}</h3><p>{esc(d or "Ler")}</p></a>' for u, t, d in itens) + "</div>"
+        else:
+            g = f'<div class="convite"><strong>Ainda não tem nada aqui</strong>{esc(convite)}</div>'
+        (SAIDA / pasta).mkdir(exist_ok=True)
+        (SAIDA / pasta / "index.html").write_text(pagina(nome, cabecalho(nome, sub) + f'<div class="wrap">{g}</div>', 1), encoding="utf-8")
+
+    # ---- capa
+    dest = "".join(f'<a class="destaque" href="{u}"><p class="eyebrow">{esc(k)}</p><h3>{esc(t)}</h3><p>{esc(d)}</p><span class="seta">Ler →</span></a>' for u, t, d, k in destaques[:2])
+    bloco_dest = f'<section class="bloco"><div class="wrap"><h2>Em destaque</h2><p class="sub">O que mais me marca agora.</p><div style="display:grid;gap:1rem">{dest}</div></div></section>' if dest else ""
+    anos_html = "".join(
+        f'<a class="card{"" if anos[a] else " vazio"}" href="diario/{a}/"><span class="ano">{a}</span><p>{esc(anos[a]) if anos[a] else "Ainda em branco."}</p></a>'
+        for a in sorted(anos, reverse=True))
+    sec_html = ""
+    for pasta, nome, sub, convite in SECOES[1:]:
+        n = contagem.get(pasta, 0)
+        pill = f'<span class="pill">{n} {"texto" if n == 1 else "textos"}</span>' if n else '<span class="pill">Em breve</span>'
+        sec_html += f'<a class="card{"" if n else " vazio"}" href="{pasta}/">{pill}<h3>{nome}</h3><p>{esc(sub if n else convite)}</p></a>'
+    capa = f"""<section class="hero"><div class="wrap">
+<p class="eyebrow">Meu espaço pessoal</p><h1>Minha <em>vida</em>, contada por mim.</h1>
+<p class="lead">O que aconteceu, o que aprendi e para onde eu vou. Escrito para eu ler hoje e daqui a muitos anos.</p>
+<div class="cta"><a class="btn" href="diario/">Abrir o diário</a><a class="btn sec" href="dicas/">Dicas para mim</a></div></div></section>
+{bloco_dest}
+<section class="bloco"><div class="wrap"><h2>Ano a ano</h2><p class="sub">Cada ano tem a sua página.</p><div class="grade">{anos_html}</div></div></section>
+<section class="bloco"><div class="wrap"><h2>Para ler e escrever</h2><p class="sub">Textos que são só meus.</p><div class="grade">{sec_html}</div></div></section>"""
+    (SAIDA / "index.html").write_text(pagina("Minha vida", capa, 0), encoding="utf-8")
+    print(f"Site gerado em {SAIDA.name}/ -> {contagem}")
+
+main()

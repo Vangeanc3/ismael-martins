@@ -4,6 +4,10 @@
 
 ## O que aconteceu
 
+- O Banco do Pará me chamou para estagiar. Foi em março, ou um mês antes de junho (não tenho certeza).
+- Comecei a namorar a menina que eu conheci em 2021, a primeira pessoa de quem eu gostei na vida. Mas não sei se eu gostava dela de verdade.
+- Foi um ano bom.
+
 
 ## O que aprendi
 

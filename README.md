@@ -12,13 +12,12 @@ Escrito para eu mesmo ler, hoje e daqui a muitos anos.
 | [`diario/`](diario/) | O que aconteceu, por ano. Cada ano tem um `resumo.md` e as entradas do dia. |
 | [`artigos/`](artigos/) | Textos que eu escrevo para mim: reflexões, ideias, coisas que pensei a fundo. |
 | [`historias/`](historias/) | Histórias da minha vida contadas com detalhe. |
-| [`dicas/`](dicas/) | Dicas para mim mesmo: relacionamentos, o que fazer e o que não fazer. |
+| [`dicas/`](dicas/) | Dicas para mim mesmo: relacionamentos, o que fazer e o que não fazer. Comece por [quando-eu-estiver-mal](dicas/quando-eu-estiver-mal.md). |
 | [`proximos-passos.md`](proximos-passos.md) | Para onde eu quero ir agora. |
 | [`sobre-mim.md`](sobre-mim.md) | Quem eu sou, em resumo. A IA lê isso para saber como me ajudar. |
 
 ## Anos
 
-- [2020](diario/2020/resumo.md)
 - [2021](diario/2021/resumo.md)
 - [2022](diario/2022/resumo.md)
 - [2023](diario/2023/resumo.md)
@@ -39,3 +38,16 @@ No terminal, dentro desta pasta:
 ```
 
 O script cria o arquivo já com um modelo e abre para você escrever.
+
+## O site
+
+Os textos em Markdown viram um site bonito, na pasta `docs/` (o formato padrão do GitHub Pages).
+
+```bash
+pip3 install markdown   # só na primeira vez
+python3 build.py        # gera/atualiza o site em docs/
+```
+
+Para ver no computador, abra `docs/index.html` no navegador.
+Opções no topo de um arquivo: `titulo:`, `descricao:`, `tipo: linha` (linha do tempo) e `destaque: sim` (aparece na capa).
+
