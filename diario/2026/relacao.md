@@ -105,6 +105,9 @@ _Ainda não contei._
 - **Manhã de 11 de dezembro:** acordei mal de novo e hoje está doendo bastante. Entrei no TikTok dela e não tinha nada demais. Faz 1 mês e 11 dias que a gente não se fala. Eu ainda sinto saudade dela, e o fato de ela estar conversando com outra pessoa também me deixa mal. Eu não entendo por que está doendo, nem por que eu gosto dela, nem por que estou chateado com a situação. É uma mistura de tudo.
 - **Outras pessoas:** eu comecei a conversar com outras garotas e já marquei de sair com uma. Mas emocionalmente eu não estou disponível para ninguém. Ainda não quero fazer esse encontro, porque estou sem dinheiro para isso.
 - **Do que eu sinto falta (palavras dele):** eu gostava muito do jeito dela. Era um jeito simples, legal. E eu gostava de como eu me sentia quando estava com ela: eu me sentia bem.
+- **Será que ela sempre foi assim?** Eu lembrei de um influenciador que diz que a pessoa se revela depois do término. Eu fiquei pensando: será que a Flávia sempre foi assim, do jeito que ela me tratou no finalzinho?
+- **O que eu não aceito:** eu nunca aceitaria alguém me tratar como ela me tratou no final. Jamais. É inaceitável, e eu não vou aceitar de novo. Quem errou durante o relacionamento fui eu. Mas no final, quando a gente já tinha acabado, ela meio que se vingou de mim. Não sei se ela se vingou, mas deu a entender que conseguiu.
+- **Ela me observando:** eu sei que ela está me observando. Eu acho que ela entra no meu perfil e deve ver meus seguidores.
 
 ## O que eu contei, ainda sem mês
 
