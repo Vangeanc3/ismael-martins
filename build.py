@@ -313,6 +313,14 @@ def main():
 <section class="bloco"><div class="wrap"><h2>Ano a ano</h2><p class="sub">Cada ano tem a sua página.</p><div class="grade">{anos_html}</div></div></section>
 <section class="bloco"><div class="wrap"><h2>Para ler e escrever</h2><p class="sub">Textos que são só meus.</p><div class="grade">{sec_html}</div></div></section>"""
     (SAIDA / "index.html").write_text(pagina("Minha vida", capa, 0), encoding="utf-8")
+    # Se o GitHub Pages estiver apontando para a raiz (e não para docs/), a raiz leva para o site.
+    (RAIZ / ".nojekyll").write_text("")
+    (RAIZ / "index.html").write_text(
+        '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">'
+        '<meta http-equiv="refresh" content="0; url=docs/index.html">'
+        '<title>Minha vida</title></head><body>'
+        '<p><a href="docs/index.html">Abrir o site</a></p>'
+        '<script>location.replace("docs/index.html")</script></body></html>', encoding="utf-8")
     print(f"Site gerado em {SAIDA.name}/ -> {contagem}")
 
 main()
