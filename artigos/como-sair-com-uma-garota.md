@@ -11,6 +11,14 @@ descricao: Um roteiro leve para o meu próximo encontro, e dicas de conversa par
 - Que ela sinta que foi bom estar comigo e queira me ver de novo. Interesse se cria com conforto, não com pressão.
 - Construir aos poucos uma relação tranquila.
 
+## Como a gente se conheceu
+
+- A gente ficou numa festa, há um tempo. Tinha bastante intimidade e a gente conversava muito.
+- Depois ela me chamou para ir na casa dela, mas eu tinha uma viagem com a família e acabei indo na viagem. Confesso que eu queria ter ido.
+- Faz tempo que a gente não conversa.
+- Ela acabou de terminar o TCC e se formou em uma engenharia ligada à área rural. Deve estar muito feliz, e agora quer curtir.
+- **Ideia de abertura:** dar os parabéns pela formatura e chamar para sair, para comemorar. É um jeito natural e leve de voltar a falar com ela.
+
 ## Regra para mim agora
 
 - Emocionalmente, eu não estou disponível para ninguém. Se eu me envolver agora, eu vou acabar iludindo a pessoa.
@@ -21,7 +29,7 @@ descricao: Um roteiro leve para o meu próximo encontro, e dicas de conversa par
 ## O roteiro
 
 1. **Antes (esta semana):** voltar a conversar com ela de um jeito simples, sem pressa. Perguntar como ela está, comentar algo do dia. Faz tempo que a gente não fala, então o primeiro passo é só reaproximar.
-2. **O convite:** chamar com antecedência, de forma direta e leve. Por exemplo: "Faz tempo que a gente não se fala. Quer tomar alguma coisa na sexta ou no sábado?" Deixar ela escolher o dia ou o lugar entre duas opções, para ela se sentir à vontade.
+2. **O convite:** chamar com antecedência, de forma direta e leve. Por exemplo: "Parabéns pela formatura! Faz tempo que a gente não se fala. Quer tomar alguma coisa na sexta ou no sábado para comemorar?" Deixar ela escolher o dia ou o lugar entre duas opções, para ela se sentir à vontade.
 3. **O lugar:** um bar tranquilo, onde dê para conversar. Eu pensei em beber algo para ela se soltar. A dica é: beber é opcional, com moderação, e para os dois ficarem à vontade, não para baixar a guarda dela. Se ela preferir algo sem álcool ou outro lugar, tudo bem. Como eu estou sem dinheiro, escolher um lugar que caiba no meu bolso e dividir ou combinar antes é melhor do que passar aperto.
 4. **No encontro:** chegar no horário, de banho tomado, celular guardado. Começar leve (como foi a semana, o que ela gosta de fazer), depois ir mais fundo.
 5. **No final:** dizer com sinceridade que foi bom e que eu quero repetir. Se ela quiser, ótimo. Se não, agradecer e respeitar.

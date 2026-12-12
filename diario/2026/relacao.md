@@ -108,6 +108,7 @@ _Ainda não contei._
 - **Será que ela sempre foi assim?** Eu lembrei de um influenciador que diz que a pessoa se revela depois do término. Eu fiquei pensando: será que a Flávia sempre foi assim, do jeito que ela me tratou no finalzinho?
 - **O que eu não aceito:** eu nunca aceitaria alguém me tratar como ela me tratou no final. Jamais. É inaceitável, e eu não vou aceitar de novo. Quem errou durante o relacionamento fui eu. Mas no final, quando a gente já tinha acabado, ela meio que se vingou de mim. Não sei se ela se vingou, mas deu a entender que conseguiu.
 - **Ela me observando:** eu sei que ela está me observando. Eu acho que ela entra no meu perfil e deve ver meus seguidores.
+- **12 de dezembro (por volta das 15h):** a Flávia me mandou uma mensagem: "Oi, boa tarde, podemos conversar?". Eu perguntei se posso responder "oi, o que você quer conversar?". Antes de responder, eu quero pensar no que eu quero dessa conversa (voltar, fechamento ou só ouvir). Eu mesmo disse que emocionalmente não estou disponível agora.
 
 ## O que eu contei, ainda sem mês
 
