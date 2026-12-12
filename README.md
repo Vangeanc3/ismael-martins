@@ -12,7 +12,7 @@ Escrito para eu mesmo ler, hoje e daqui a muitos anos.
 | [`diario/`](diario/) | O que aconteceu, por ano. Cada ano tem um `resumo.md` e as entradas do dia. |
 | [`artigos/`](artigos/) | Textos que eu escrevo para mim: reflexões, ideias, coisas que pensei a fundo. |
 | [`historias/`](historias/) | Histórias da minha vida contadas com detalhe. |
-| [`dicas/`](dicas/) | Dicas para mim mesmo: relacionamentos, o que fazer e o que não fazer. Comece por [quando-eu-estiver-mal](dicas/quando-eu-estiver-mal.md). |
+| [`dicas/`](dicas/) | Dicas para mim mesmo: relacionamentos, o que fazer e o que não fazer. Comece por [quando-eu-estiver-mal](dicas/quando-eu-estiver-mal.md). Também: [o que falar com uma garota](dicas/o-que-falar-num-encontro.md). |
 | [`proximos-passos.md`](proximos-passos.md) | Para onde eu quero ir agora. |
 | [`sobre-mim.md`](sobre-mim.md) | Quem eu sou, em resumo. A IA lê isso para saber como me ajudar. |
 
