@@ -109,6 +109,7 @@ _Ainda não contei._
 - **O que eu não aceito:** eu nunca aceitaria alguém me tratar como ela me tratou no final. Jamais. É inaceitável, e eu não vou aceitar de novo. Quem errou durante o relacionamento fui eu. Mas no final, quando a gente já tinha acabado, ela meio que se vingou de mim. Não sei se ela se vingou, mas deu a entender que conseguiu.
 - **Ela me observando:** eu sei que ela está me observando. Eu acho que ela entra no meu perfil e deve ver meus seguidores.
 - **12 de dezembro (por volta das 15h):** a Flávia me mandou uma mensagem: "Oi, boa tarde, podemos conversar?". Eu perguntei se posso responder "oi, o que você quer conversar?". Antes de responder, eu quero pensar no que eu quero dessa conversa (voltar, fechamento ou só ouvir). Eu mesmo disse que emocionalmente não estou disponível agora.
+- **12 de dezembro, depois (ainda pensando, sem decisão):** eu falei com a Yasmin, com os meus pais e com outro amigo próximo. A Yasmin disse para eu responder. O meu amigo disse que não é para responder. Eu pensei: ela demorava muito para me responder e respondia friamente, será que eu poderia fazer a mesma coisa? Depois eu pensei: eu acho que não quero mais, acho que ela mandou a mensagem para encerrar. Meu raciocínio de agora: se eu mandar mensagem, ou ela quer continuar, ou ela quer encerrar de uma forma bonita. Eu acho que é mais a segunda do que a primeira, porque ela me bloqueou e, na primeira vez, nem deixou ter explicação. Eu acho que, desta vez, ela foi bem madura da parte dela.
 
 ## O que eu contei, ainda sem mês
 
