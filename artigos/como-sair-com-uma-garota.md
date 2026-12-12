@@ -11,6 +11,13 @@ descricao: Um roteiro leve para o meu próximo encontro, e dicas de conversa par
 - Que ela sinta que foi bom estar comigo e queira me ver de novo. Interesse se cria com conforto, não com pressão.
 - Construir aos poucos uma relação tranquila.
 
+## Regra para mim agora
+
+- Emocionalmente, eu não estou disponível para ninguém. Se eu me envolver agora, eu vou acabar iludindo a pessoa.
+- Eu acho que não é interessante me envolver emocionalmente com ninguém neste momento.
+- Então o encontro é leve, sem promessa.
+- Se a coisa escalar, eu posso chamar ela para conversar e dizer: "bora desacelerar um pouquinho, deixa eu pensar".
+
 ## O roteiro
 
 1. **Antes (esta semana):** voltar a conversar com ela de um jeito simples, sem pressa. Perguntar como ela está, comentar algo do dia. Faz tempo que a gente não fala, então o primeiro passo é só reaproximar.
