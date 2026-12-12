@@ -15,9 +15,9 @@ descricao: O que contar e o que guardar com uma garota, no primeiro encontro e d
 
 - **No começo, não falar de ex, nem da Flávia, nem desabafar sobre o término.**
 - **Não abrir coisas pesadas cedo demais.** Confiança se conta aos poucos. Isso não é esconder quem eu sou.
-- **Pegar leve na bebida.**
 
 ## Por quê (o que me ensinou isso)
 
-- Uma vez, antes de conhecer a Flávia, eu estava ficando com uma menina bem interessante. Numa festa, meio "bebo" (não bêbado), eu contei para ela que tinha traído minha antiga namorada e que me arrependo muito. Na semana seguinte ela não quis mais ficar comigo. Não doeu, mas eu estava gostando de ficar com ela.
+- Uma vez, antes de conhecer a Flávia, eu estava ficando com uma menina bem interessante. Numa festa, eu contei para ela que tinha traído minha antiga namorada e que me arrependo muito. Na semana seguinte ela não quis mais ficar comigo. Não doeu, mas eu estava gostando de ficar com ela.
+- **O passado dela importa muito para mim.** Se a gente for avançando, eu vou querer saber. Para mim o passado diz muita coisa: o que importa é com quantas pessoas ela ficou e como era. Eu não bebo e fico "doido", isso nunca aconteceu. O problema daquela vez foi contar algo pesado cedo demais.
 - A garota que eu vou encontrar já me conhece do passado, de quando a gente ficou. Mesmo assim, o que eu quero é construir uma relação tranquila, e isso vem aos poucos.
