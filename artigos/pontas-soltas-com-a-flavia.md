@@ -69,6 +69,8 @@ descricao: Todas as pontas soltas que eu quero falar e perguntar para a Flávia,
 - O que eu levo desta conversa.
 - Dizer o que eu desejo para ela.
 - Agradecer pelo que foi bom.
+- **No final, pedir para ela me bloquear**, porque eu ainda amo muito ela, de verdade.
+- **Que eu não acredito no clichê de "voltar, talvez, no futuro".** Eu acho muito difícil isso acontecer: uma hora eu vou parar de amar ela, e quando isso acontecer eu acho que não tem mais jeito. Quando ela parar de me amar também, não tem mais volta. Disso eu tenho certeza.
 
 ## Como falar (sugestão, não é regra)
 
