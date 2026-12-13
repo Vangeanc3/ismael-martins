@@ -120,6 +120,13 @@ _Ainda não contei._
   - Eu fico muito triste, de verdade, por encerrar com uma pessoa que eu amo muito. Eu te amo muito. Fiquei chateado com a forma como a gente encerrou.
   - Eu não acho que foram falhas grotescas, como tu falou. Foi uma falha de comunicação tremenda. Sabendo disso, a gente poderia começar uma nova relação. Acho que não agora, acho que tu nem queres, e talvez eu também não queira. Mas nesse tempo a gente mudou: eu amadureci e tu também.
   - Eu vou continuar a terapia e continuar focando em mim, no meu corpo e na minha mente. Eu estou bem triste. É normal: eu vou ficar de luto, a gente acabou. É ruim pensar numa coisa que poderia ter dado certo, por besteira.
+- **Mais o que eu quero dizer (madrugada de 13 de dezembro):**
+  - Eu quero conversar com a mãe dela quando eu for lá.
+  - Eu fiquei chateado porque a nossa conversa foi pouca: duas horinhas só eu e ela. Foi pouco para manter a conversa em dia. A gente vai conversar de novo amanhã.
+  - Eu fiquei muito chateado quando ela disse que eu era veneno para ela. Talvez eu fosse, talvez ela tenha me colocado no centro de tudo. Mas ela não foi isso para mim. Quando a gente estava junto, eu fazia as minhas coisas e no fim de semana a gente se via. Esse era o problema.
+  - O que mais dói em mim, de verdade, é saber que a gente poderia ter dado certo. A gente sabe por que errou e sabe o que tem que fazer para dar certo no futuro.
+  - Eu te amo e tu me ama. Eu te faço feliz e tu me faz feliz. Por que não começar a namorar de novo agora? A gente se entende, sabe que tem que mudar. Eu estou cuidando da minha cabeça e cuidando de ti.
+  - Eu não acredito em "recomeçar no futuro". Eu posso te querer hoje. Eu mudei por mim, mas também pela gente: eu comecei a fazer terapia pela gente. Se a gente sabe onde errou, por que vamos cometer o mesmo erro de novo?
 
 ## O que eu contei, ainda sem mês
 
