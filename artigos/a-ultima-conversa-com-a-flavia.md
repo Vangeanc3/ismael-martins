@@ -1,0 +1,55 @@
+---
+descricao: Tudo que aconteceu e o que eu penso dizer na minha última conversa com a Flávia, no churrasco.
+---
+# A última conversa com a Flávia
+
+> Artigo que eu pedi em 13 de dezembro de 2026 (madrugada), para ler depois. O churrasco na casa da mãe dela é no domingo, dia 13, e eu acho que vai ser a nossa última conversa. Tudo aqui é o que eu contei, com as minhas palavras. A frase sugerida no fim é só uma ideia, não é fato nem decisão.
+
+## O que aconteceu
+
+- No sábado, 12 de dezembro, por volta das 15h, a Flávia me mandou uma mensagem: "Oi, boa tarde, podemos conversar?".
+- Eu falei com a Yasmin, que disse para eu responder, com os meus pais e com outro amigo próximo, que disse para eu não responder. Eu pensei em responder com a mesma frieza e demora que ela tinha tido comigo. Depois pensei que ela mandou a mensagem para encerrar de forma bonita.
+- À noite ela veio até mim. Foi tranquilo. A gente ficou junto, conversou e encerrou da melhor maneira, sem briguinha. Eu acho que foi a melhor maneira madura de encerrar.
+- Ela conversou com a mamãe e com o papai, só para finalizar.
+- Ela me convidou para um churrasco na casa da mãe dela, para eu conhecer a mãe dela.
+- Ela disse que estava chateada com a Yasmin, nossa amiga, por algumas questões.
+
+## A frase do "veneno"
+
+- Ela disse que juntos a gente era "veneno um para o outro", e que era melhor separados.
+- Segundo ela, quando a gente estava junto ela me colocava como o centro do mundo dela: parou de focar nela e começou a focar mais em mim.
+- Eu fiquei chateado e me perguntei: será que era mesmo?
+- **O que eu penso:** pode ter sido como ela disse, mas eu continuei focando em mim. Eu nunca me perdi nela nem deixei as minhas coisas de lado por causa dela (eu ia para a usina estudar). Eu não acho que foi veneno. Eu acho que foi mais uma questão dela, de querer focar mais em mim do que nela.
+
+## O que eu penso em dizer a ela
+
+- Tu nunca foi veneno para mim. Talvez tenha sido uma coisa tua.
+- Tu tinha que saber separar a questão individual e a questão de nós dois juntos.
+- Faltou a gente conversar. Quando a gente começou a namorar, faltou conversar sobre o futuro, se eu realmente via um futuro contigo. A gente começou tudo muito imaturo. Eu disse que namorar é um prelúdio do casamento, e nessa questão eu acho que a gente foi bem maduro.
+- Não foram falhas grotescas, como tu falou. Foi uma falha de comunicação tremenda.
+- A gente mudou nesse tempo: eu amadureci e tu também.
+- Eu fico muito triste, de verdade, por encerrar com uma pessoa que eu amo muito. Eu te amo muito.
+
+## Como eu estou
+
+- Eu terminei de boa forma, tranquila, mas a saudade ainda bate. Eu gosto muito dela, e eu realmente não queria encerrar.
+- Eu acho que ainda dava para começar um novo relacionamento sabendo disso. Agora eu acho que ela nem quer, e talvez eu também não queira.
+- Eu acho que a gente ainda vai conversar de novo. Talvez ela esteja até melhor sozinha agora, para focar nas coisas dela.
+- Esse término está sendo muito doloroso para mim. É normal: eu vou ficar de luto, a gente acabou. É ruim pensar numa coisa que poderia ter dado certo por uma besteira.
+- Eu vou continuar a terapia e continuar focando em mim, no meu corpo e na minha mente. Meu objetivo é a Polícia Civil.
+
+## Uma versão curta, se eu quiser (sugestão)
+
+> "Fiquei pensando no que você disse. Para mim você nunca foi veneno. Acho que faltou a gente conversar, mas o amor foi de verdade. Estou triste de encerrar, porque te amo muito. Vou continuar cuidando de mim, e te desejo o melhor."
+
+## Para eu pensar
+
+_Uma pergunta de cada vez, no meu tempo._
+
+- O que eu quero que fique depois dessa conversa?
+- Eu quero uma resposta dela, ou só dizer o que eu penso?
+- Como eu quero me sentir quando eu sair de lá?
+
+## Depois do churrasco
+
+_Vou escrever aqui como foi._
