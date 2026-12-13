@@ -5,6 +5,14 @@ descricao: Todas as pontas soltas que eu quero falar e perguntar para a Flávia,
 
 > Criado em 13 de dezembro de 2026. Vamos conversar a noite toda, então eu juntei **todas** as pontas soltas, na ordem em que eu quero levar a conversa. Vem do que eu contei. A ordem e a parte "Como falar" são sugestão minha de organização. Veja também [A última conversa com a Flávia](a-ultima-conversa-com-a-flavia.md). Depois, eu marco o que foi resolvido.
 
+## O que eu quero dessa conversa (decidido em 13 de dezembro)
+
+- **Eu quero me sentir leve.** Não quero terminar brigado com ela.
+- **A gente precisa encerrar.** Não precisa ficar com esperança. Ontem eu fiquei com muita esperança.
+- Eu quero terminar muito leve, como eu estava antes. Eu estava bem, voltei a piorar, e quero ficar bem.
+- Eu quero focar em mim e nos meus projetos pessoais: a minha saúde, a minha vida financeira e profissional. Voltar ao controle de tudo isso.
+- Por isso, as perguntas abaixo são **opcionais**. Eu só uso as que me ajudam a fechar leve, e deixo de lado as que viram cobrança ou me deixam com esperança.
+
 ## Por que eu quero fazer isso
 
 - Parece que, no relacionamento, as coisas estavam sendo jogadas só para mim. Agora eu quero colocar também as minhas dúvidas e tudo que eu sinto.
@@ -45,7 +53,9 @@ descricao: Todas as pontas soltas que eu quero falar e perguntar para a Flávia,
 - Pensar em terminar depois de cada briga (e nunca ter falado).
 - Pedir desculpas pelo que eu sei que errei.
 
-## 5. O que eu quero perguntar a ela
+## 5. O que eu quero perguntar a ela (opcional)
+
+_Escolher só as que me ajudam a fechar leve. Se uma pergunta me deixa com raiva ou com esperança, eu deixo para lá._
 
 - **O "veneno":** eu fiquei chateado. Para mim ela nunca foi veneno. O que ela quis dizer?
 - **"Passar segurança":** o que seria, para ela? O que eu poderia ter feito diferente?
@@ -57,14 +67,16 @@ descricao: Todas as pontas soltas que eu quero falar e perguntar para a Flávia,
 - **Ela está chateada com a nossa amiga:** o que aconteceu?
 - **O que ela quer agora:** voltar, encerrar, ou ser amiga? (Em novembro ela disse que não dava para ser amigos.)
 
-## 6. O futuro
+## 6. O futuro (opcional)
 
-- **O que eu quero dizer:** eu posso te querer hoje. Eu não acredito em "recomeçar no futuro". Se a gente sabe onde errou, por que cometer o mesmo erro de novo? Eu te amo, tu me faz feliz e eu te faço feliz. Eu quero propor namorar de novo agora.
+_Eu decidi que quero encerrar leve, sem esperança. Por isso a proposta de namorar de novo (primeiro item abaixo) fica **de lado**; só volta se eu mudar de ideia. Ficam o fechamento e o que a gente combina para o contato._
+
+- **(De lado, só se eu mudar de ideia)** O que eu pensei em dizer na madrugada: eu posso te querer hoje. Eu não acredito em "recomeçar no futuro". Se a gente sabe onde errou, por que cometer o mesmo erro de novo? Eu te amo, tu me faz feliz e eu te faço feliz. Eu quero propor namorar de novo agora.
 - **E se ela disser não ou "agora não":** o que eu faço? Eu aceito e sigo em frente? O que eu preciso ouvir para fechar em paz?
 - **Se a gente voltar:** o que a gente combina para não repetir? (conversar, futuro, cada um com as suas coisas, o que eu faço quando brigamos).
 - **Se a gente não voltar:** a gente mantém contato? Ela desbloqueia as redes? Nos vemos de novo? Eu converso com a mãe dela depois?
 
-## 7. Fechar
+## 7. Fechar (o que mais importa)
 
 - O que eu levo desta conversa.
 - Dizer o que eu desejo para ela.
