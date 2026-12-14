@@ -61,4 +61,7 @@ _Uma pergunta de cada vez, no meu tempo._
 
 ## Depois do churrasco
 
-_Vou escrever aqui como foi._
+- Foi no dia 13 de dezembro. Eu conheci a mãe dela e a gente terminou muito de boa. Foi muito legal, foi incrível.
+- A gente deixou uma margem para o futuro, mas sem esperança: talvez daqui a 6 ou 8 meses, ou um ano.
+- Ela decidiu seguir sozinha por enquanto, porque precisa se cuidar. Eu também preciso me cuidar.
+- Eu estou mais leve, e feliz porque ela está feliz por mim. Ela me ensinou muita coisa, me ensinou a amar.

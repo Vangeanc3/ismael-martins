@@ -100,4 +100,5 @@ _Eu decidi que quero encerrar leve, sem esperança. Por isso a proposta de namor
 
 ## Depois da conversa
 
-_Vou marcar aqui o que foi resolvido e o que ficou._
+- Eu quis encerrar leve, e foi assim: a gente terminou muito de boa, em 13 de dezembro. Detalhes em [A última conversa com a Flávia](a-ultima-conversa-com-a-flavia.md).
+- _Quais pontas foram resolvidas e quais ficaram: vou marcar aqui quando eu contar._

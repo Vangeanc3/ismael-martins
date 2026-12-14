@@ -127,6 +127,7 @@ _Ainda não contei._
   - O que mais dói em mim, de verdade, é saber que a gente poderia ter dado certo. A gente sabe por que errou e sabe o que tem que fazer para dar certo no futuro.
   - Eu te amo e tu me ama. Eu te faço feliz e tu me faz feliz. Por que não começar a namorar de novo agora? A gente se entende, sabe que tem que mudar. Eu estou cuidando da minha cabeça e cuidando de ti.
   - Eu não acredito em "recomeçar no futuro". Eu posso te querer hoje. Eu mudei por mim, mas também pela gente: eu comecei a fazer terapia pela gente. Se a gente sabe onde errou, por que vamos cometer o mesmo erro de novo?
+- **13 de dezembro (o churrasco e a última conversa):** a gente saiu, eu conheci a mãe dela e a gente terminou muito de boa, de verdade. Foi muito legal, foi incrível. A gente deixou uma margem para o futuro, mas sem deixar esperança: talvez daqui a um ano, ou alguns meses, 6 ou 8 meses, por aí. Eu a deixei na casa dela. Ela decidiu seguir sozinha por enquanto, porque primeiro ela precisa se cuidar, e eu também preciso me cuidar. Eu estou mais leve agora, e feliz porque ela está feliz por mim. Ela me ensinou muita coisa, me ensinou a amar.
 
 ## O que eu contei, ainda sem mês
 
