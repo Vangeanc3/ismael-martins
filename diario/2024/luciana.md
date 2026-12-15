@@ -68,6 +68,11 @@ _A minha ex é a Yasmin com I, que não é a minha amiga Yasmin._
 - Passaram alguns meses e a gente continuou se seguindo no Instagram, até eu assumir a Flávia. Quando eu assumi a Flávia, a Yasmin parou de me seguir.
 
 
+## A família da Yasmin e como eu terminei com ela em 2024
+
+- A família da Yasmin montou uma "força-tarefa" para a Yasmin parar de falar comigo. Hoje a família dela me odeia. Eu vejo isso.
+- **Como eu fiz a Yasmin terminar comigo em 2024:** eu fiz com a Yasmin a mesma coisa que fiz com a Luciana. Só que a Yasmin aguentou tudo que a Luciana aguentou, e mais. Eu tratei ela mal pra caramba: não respondia, tratava ela mal. E mesmo assim ela ainda estava comigo.
+
 ## Hoje
 
 - Eu não voltaria com a Luciana. (Veja [Depois que o amor passa, o que é que fica?](../../artigos/o-que-fica-depois-que-o-amor-passa.md).)
