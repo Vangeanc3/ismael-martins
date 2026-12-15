@@ -52,14 +52,21 @@ _A minha ex é a Yasmin com I, que não é a minha amiga Yasmin._
 
 ## O meu aniversário de 2025 (8 de junho)
 
-- Eu acho que terminei com a Luciana antes do meu aniversário. A humilhação da Yasmin foi **depois** dele.
-- A minha mãe convidou a Yasmin para o aniversário. Quando eu a vi lá, eu fiquei todo errado: estava ruim entre a gente.
+- A humilhação da Yasmin foi **antes** do meu aniversário, e eu já não estava mais com a Luciana.
+- A minha mãe convidou a Yasmin, e ela apareceu de surpresa para mim. Quando eu a vi lá, eu fiquei todo errado: estava ruim entre a gente.
 - Estavam a Yasmin e a Giovana. Eu também chamei o Pedro, que eu não gostava: eu o perdoei.
 - Eu bebi muito, eu e o Pedro. A Yasmin ficou até o final do aniversário e foi embora. Eu e o Pedro fomos atrás dela, e eu a levei de moto para a casa dela.
 - No caminho eu falei uma coisa para ela que tocou no coração dela. No outro dia ela me mandou mensagem dizendo que eu falei tal coisa e que ela chorou muito. Eu disse que não era verdade.
 - Aí ela veio na minha casa para a gente conversar pessoalmente. A gente ficou junto, e voltou a ficar.
 - Só que a Giovana não gosta de mim. Quando ela descobriu que a Yasmin estava ficando comigo, a mãe da Yasmin foi na casa da Giovana, e a Giovana e a mãe dela "fizeram a minha caveira": me queimaram de todas as formas.
 - A mãe da Yasmin não queria me ver nem pintado de ouro. Foi muito canalha, muito canalha mesmo.
+
+## Como terminou com a Yasmin (2025)
+
+- Depois a gente brigou. A Yasmin disse que não dava para a gente ficar, porque a mãe dela não queria que ela falasse comigo, então não ia dar certo. Eu respondi só "tá bom", e acabou tudo.
+- A gente ficou até setembro de 2025, mais ou menos.
+- Passaram alguns meses e a gente continuou se seguindo no Instagram, até eu assumir a Flávia. Quando eu assumi a Flávia, a Yasmin parou de me seguir.
+
 
 ## Hoje
 
