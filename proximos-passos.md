@@ -17,12 +17,19 @@
 Os compromissos fixos, de segunda a sexta, para eu manter:
 
 - **Segunda:** futebol (às vezes, toda segunda).
-- **Academia:** um compromisso fixo que eu quero manter.
+- **De segunda a sexta, das 7h às 10h:** o curso Elite Concursos (Polícia Civil), de dezembro até março, mais ou menos.
+- **Academia:** um compromisso fixo que eu quero manter. Não tem horário fixo: eu vou no horário livre.
 - **Terça:** aula de dança. Eu vou continuar indo até concluir o curso da Polícia Civil e até o concurso. Quando eu passar e o edital sair, eu quero fazer aula de dança todo dia.
-- **Estudo para a Polícia Civil:** eu ainda estou precisando de uma coisa para estudar (vou dizer o que é). Eu espero que o edital saia lá pelo final do primeiro semestre de 2027, mas não sei.
+- **Estudo para a Polícia Civil:** eu ainda estou precisando de uma coisa para estudar (vou dizer o que é). O curso Elite Concursos é de segunda a sexta, das 7h às 10h. Eu espero que o edital saia lá pelo final do primeiro semestre de 2027, mas não sei.
 - **Trabalho e aplicativo:** o aplicativo é a minha maior curiosidade de 2027, e é o que me dá mais medo.
 
-_Falta eu dizer os horários e os dias de cada coisa, quando eu souber._
+### Os amigos que eu quero manter em 2027
+
+- Eu me aproximei muito de dois amigos, e de novo de um deles. Esses dois são os principais hoje, e a Yasmin também.
+- Com a Yasmin eu estou com o pé atrás agora, porque a Flávia me contou um monte de coisa dela, que está chateada com ela também. Mas eu não vou me afastar: ela é uma amiga legal.
+- Esses são os amigos que eu quero manter para 2027.
+
+_Falta eu dizer os horários do futebol e de cada coisa, quando eu souber._
 
 ## Foco do próximo ano
 
