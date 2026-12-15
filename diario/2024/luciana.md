@@ -34,6 +34,21 @@ descricao: Como eu conheci a Luciana, enquanto eu ainda namorava.
 - Quando chegou a hora de pedir ela em namoro, eu fui enrolando. Ela disse que eu tinha até certo dia para pedir, senão a gente não ia mais.
 - Chegando perto do dia, eu percebi que eu não queria esse relacionamento. Eu não sei se eu não gostava dela, se a paixão estava acabando, ou se eu não queria me prender a ninguém. Mas eu não queria me relacionar com a Luciana naquela época.
 
+## O fim com a Luciana (2025)
+
+- Quando chegou o prazo, eu comecei a tratar a Luciana mal **de propósito**. Eu já não queria mais ela, e fui tratando ela muito mal.
+- Até que chegou um momento em que ela disse que o jeito como a gente estava indo não estava legal, e pediu um tempo. Era isso que eu queria. Quando ela pediu um tempo, eu já terminei com ela.
+- A gente nunca mais se falou. Ela me bloqueou.
+
+## Depois: tentar voltar com a minha ex
+
+- Depois eu fui tentar voltar com a minha ex-namorada. Eu não sei se eu ainda gostava dela.
+- Eu falei com um amigo meu, que namorava uma prima dela. Eu perguntei se ela estava ficando com alguém, que eu estava a fim de conversar com ela. Eu contei que estava ficando com outra menina, mas que eu achava que ainda gostava da minha ex. Eu confiei nele.
+- Ele contou para a namorada dele (prima da minha ex) que eu tinha "quebrado a cara" e ficado com outra, e agora queria ficar com ela. A prima contou para a minha ex.
+- Eu mandei mensagem para a minha ex. Ela disse que já estava esperando essa mensagem, e **me humilhou**.
+- No final de tudo, eu fiquei sem nenhuma das duas. Eu me dei mal.
+- _Nesse trecho eu ainda não disse como isso se encaixa com o 8 de junho de 2025, quando a gente ficou de novo (veja [2025](../2025/resumo.md))._
+
 ## Hoje
 
 - Eu não voltaria com a Luciana. (Veja [Depois que o amor passa, o que é que fica?](../../artigos/o-que-fica-depois-que-o-amor-passa.md).)
