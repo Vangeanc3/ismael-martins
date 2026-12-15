@@ -7,10 +7,22 @@
 - Escolher entre dois empregos CLT que começam em janeiro: um com salário de R$ 3.500 e outro de R$ 5.000 mais benefícios. (Eu estou entre os dois.)
 - Lançar o aplicativo **Triunfo Fitness**, que eu estou desenvolvendo, em janeiro.
 - Publicar o meu aplicativo em janeiro ou fevereiro.
-- Começar os trabalhos do Sebrae e fazer a entrevista para o emprego que eu quero conseguir.
+- Começar os trabalhos do Sebrae e fazer a entrevista de um dos empregos de janeiro.
 - Fazer o curso preparatório para a Polícia Civil.
 - Ir à academia e seguir uma dieta.
 - Minha rotina está bem cheia. Dezembro está corrido, com outras coisas.
+
+## Minha rotina fixa (2027)
+
+Os compromissos fixos, de segunda a sexta, para eu manter:
+
+- **Segunda:** futebol (às vezes, toda segunda).
+- **Academia:** um compromisso fixo que eu quero manter.
+- **Terça:** aula de dança. Eu vou continuar indo até concluir o curso da Polícia Civil e até o concurso. Quando eu passar e o edital sair, eu quero fazer aula de dança todo dia.
+- **Estudo para a Polícia Civil:** eu ainda estou precisando da apostila/material para estudar. Eu espero que o edital saia lá pelo final do primeiro semestre de 2027, mas não sei.
+- **Trabalho e aplicativo:** o aplicativo é a minha maior curiosidade de 2027, e é o que me dá mais medo.
+
+_Falta eu dizer os horários e os dias de cada coisa, quando eu souber._
 
 ## Foco do próximo ano
 
