@@ -40,14 +40,26 @@ descricao: Como eu conheci a Luciana, enquanto eu ainda namorava.
 - Até que chegou um momento em que ela disse que o jeito como a gente estava indo não estava legal, e pediu um tempo. Era isso que eu queria. Quando ela pediu um tempo, eu já terminei com ela.
 - A gente nunca mais se falou. Ela me bloqueou.
 
-## Depois: tentar voltar com a minha ex
+## Depois: tentar voltar com a Yasmin (minha ex)
 
-- Depois eu fui tentar voltar com a minha ex-namorada. Eu não sei se eu ainda gostava dela.
-- Eu falei com um amigo meu, que namorava uma prima dela. Eu perguntei se ela estava ficando com alguém, que eu estava a fim de conversar com ela. Eu contei que estava ficando com outra menina, mas que eu achava que ainda gostava da minha ex. Eu confiei nele.
-- Ele contou para a namorada dele (prima da minha ex) que eu tinha "quebrado a cara" e ficado com outra, e agora queria ficar com ela. A prima contou para a minha ex.
-- Eu mandei mensagem para a minha ex. Ela disse que já estava esperando essa mensagem, e **me humilhou**.
+_A minha ex é a Yasmin com I, que não é a minha amiga Yasmin._
+
+- Depois eu fui tentar voltar com a Yasmin com I. Eu não sei se eu ainda gostava dela.
+- Eu falei com o meu amigo **Pedro**, que namorava a **Giovana**, prima da Yasmin. Eu perguntei se a Yasmin estava ficando com alguém, que eu estava a fim de conversar com ela. Eu contei que estava ficando com outra menina, mas que eu achava que ainda gostava da Yasmin. Eu confiei nele.
+- O Pedro contou para a Giovana que eu "quebrei a cara" e fiquei com outra, e que agora queria ficar com a Yasmin. A Giovana contou para a Yasmin.
+- Eu mandei mensagem para a Yasmin. Ela disse que já estava esperando essa mensagem, e **me humilhou**.
 - No final de tudo, eu fiquei sem nenhuma das duas. Eu me dei mal.
-- _Nesse trecho eu ainda não disse como isso se encaixa com o 8 de junho de 2025, quando a gente ficou de novo (veja [2025](../2025/))._
+
+## O meu aniversário de 2025 (8 de junho)
+
+- Eu acho que terminei com a Luciana antes do meu aniversário. A humilhação da Yasmin foi **depois** dele.
+- A minha mãe convidou a Yasmin para o aniversário. Quando eu a vi lá, eu fiquei todo errado: estava ruim entre a gente.
+- Estavam a Yasmin e a Giovana. Eu também chamei o Pedro, que eu não gostava: eu o perdoei.
+- Eu bebi muito, eu e o Pedro. A Yasmin ficou até o final do aniversário e foi embora. Eu e o Pedro fomos atrás dela, e eu a levei de moto para a casa dela.
+- No caminho eu falei uma coisa para ela que tocou no coração dela. No outro dia ela me mandou mensagem dizendo que eu falei tal coisa e que ela chorou muito. Eu disse que não era verdade.
+- Aí ela veio na minha casa para a gente conversar pessoalmente. A gente ficou junto, e voltou a ficar.
+- Só que a Giovana não gosta de mim. Quando ela descobriu que a Yasmin estava ficando comigo, a mãe da Yasmin foi na casa da Giovana, e a Giovana e a mãe dela "fizeram a minha caveira": me queimaram de todas as formas.
+- A mãe da Yasmin não queria me ver nem pintado de ouro. Foi muito canalha, muito canalha mesmo.
 
 ## Hoje
 

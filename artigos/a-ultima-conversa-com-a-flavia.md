@@ -8,7 +8,7 @@ descricao: Tudo que aconteceu e o que eu penso dizer na minha última conversa c
 ## O que aconteceu
 
 - No sábado, 12 de dezembro, por volta das 15h, a Flávia me mandou uma mensagem: "Oi, boa tarde, podemos conversar?".
-- Eu falei com a Yasmin, que disse para eu responder, com os meus pais e com outro amigo próximo, que disse para eu não responder. Eu pensei em responder com a mesma frieza e demora que ela tinha tido comigo. Depois pensei que ela mandou a mensagem para encerrar de forma bonita.
+- Eu falei com a Yasmin, que disse para eu responder, com os meus pais e com o Abner (outro amigo próximo), que disse para eu não responder. Eu pensei em responder com a mesma frieza e demora que ela tinha tido comigo. Depois pensei que ela mandou a mensagem para encerrar de forma bonita.
 - À noite ela veio até mim. Foi tranquilo. A gente ficou junto, conversou e encerrou da melhor maneira, sem briguinha. Eu acho que foi a melhor maneira madura de encerrar.
 - Ela conversou com a mamãe e com o papai, só para finalizar.
 - Ela me convidou para um churrasco na casa da mãe dela, para eu conhecer a mãe dela.
