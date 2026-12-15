@@ -37,6 +37,9 @@ _Uma pergunta de cada vez, no meu tempo._
 - O que eu já sinto que ficou, mesmo com a saudade ainda forte?
   - _Ainda sem resposta direta._ Ele respondeu comparando com outras pessoas (acima): com a Flávia ele voltaria; com as outras duas, não.
 - Por que a Flávia é diferente das outras duas para mim?
+- **O que a Flávia via em mim, e o que eu tenho a oferecer?**
+  - A gente conversava bastante, jogava junto e ficava na casa dela. A gente não saía muito, mas tinha muita coisa especial entre a gente. A gente saiu algumas vezes, e era tudo tão simples com ela. Muita coisa boa aconteceu.
+  - Ela elogiava a minha inteligência e muitas outras coisas minhas, como eu ser uma pessoa esforçada.
 - O que eu aprendi sobre amar que eu quero levar para a próxima pessoa?
 - O que eu aprendi sobre mim (as minhas atitudes, o que eu preciso melhorar)?
 - O que eu quero lembrar da Flávia daqui a um ano?
