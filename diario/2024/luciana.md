@@ -47,7 +47,7 @@ descricao: Como eu conheci a Luciana, enquanto eu ainda namorava.
 - Ele contou para a namorada dele (prima da minha ex) que eu tinha "quebrado a cara" e ficado com outra, e agora queria ficar com ela. A prima contou para a minha ex.
 - Eu mandei mensagem para a minha ex. Ela disse que já estava esperando essa mensagem, e **me humilhou**.
 - No final de tudo, eu fiquei sem nenhuma das duas. Eu me dei mal.
-- _Nesse trecho eu ainda não disse como isso se encaixa com o 8 de junho de 2025, quando a gente ficou de novo (veja [2025](../2025/resumo.md))._
+- _Nesse trecho eu ainda não disse como isso se encaixa com o 8 de junho de 2025, quando a gente ficou de novo (veja [2025](../2025/))._
 
 ## Hoje
 
