@@ -19,7 +19,7 @@ Os compromissos fixos, de segunda a sexta, para eu manter:
 - **Segunda:** futebol (às vezes, toda segunda).
 - **Academia:** um compromisso fixo que eu quero manter.
 - **Terça:** aula de dança. Eu vou continuar indo até concluir o curso da Polícia Civil e até o concurso. Quando eu passar e o edital sair, eu quero fazer aula de dança todo dia.
-- **Estudo para a Polícia Civil:** eu ainda estou precisando da apostila/material para estudar. Eu espero que o edital saia lá pelo final do primeiro semestre de 2027, mas não sei.
+- **Estudo para a Polícia Civil:** eu ainda estou precisando de uma coisa para estudar (vou dizer o que é). Eu espero que o edital saia lá pelo final do primeiro semestre de 2027, mas não sei.
 - **Trabalho e aplicativo:** o aplicativo é a minha maior curiosidade de 2027, e é o que me dá mais medo.
 
 _Falta eu dizer os horários e os dias de cada coisa, quando eu souber._
