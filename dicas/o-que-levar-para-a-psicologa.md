@@ -15,9 +15,9 @@ descricao: Os pontos que eu quero levar para a psicóloga na próxima sessão.
 
 - Muita saudade e ansiedade. Eu não sei quanto tempo isso vai durar.
 - Eu espero que a gente se encontre no futuro, mas não sei se é possível.
-- O que eu sinto sobre ela estar passando por problemas pessoais, e a minha vontade de ajudar.
+- Eu acredito que ela está com problemas pessoais, e espero que, quando resolver, ela me procure, ou eu procure ela.
 
-## O que eu quero trabalhar
+## O que eu quero trabalhar (sugestões minhas a partir do que eu já contei; eu confirmo ou tiro)
 
 - **Como não repetir as atitudes ruins** com a próxima pessoa.
 - **Como lidar com a saudade e com a vontade de olhar as redes dela.**
@@ -25,7 +25,7 @@ descricao: Os pontos que eu quero levar para a psicóloga na próxima sessão.
 - **A rotina de 2027**, que vai ser desafiadora: Polícia Civil, aplicativo, trabalho, saúde.
 - Como ter um lugar para falar quando eu me sinto sozinho, como me senti em novembro.
 
-## Para perguntar a ela
+## Para perguntar a ela (sugestão)
 
 - O que eu faço nos dias em que a saudade bater forte?
 - Como eu sei se estou me cuidando ou só me distraindo da dor?
