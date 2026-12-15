@@ -24,10 +24,10 @@ Quando uma relação termina, o amor e a saudade não somem no mesmo dia. Com o 
 
 ## Se eu voltaria (comparando)
 
-_15 de dezembro de 2026. Sem nomes de pessoas que eu não autorizei._
+_15 de dezembro de 2026._
 
 - **Com a minha ex-namorada de antes:** eu não penso em voltar, nem pensaria. Eu acho que não foi um relacionamento bom: foi bem ruim, bem tóxico.
-- **Com uma pessoa com quem eu tive quase algo:** eu não sei dizer, mas eu também não voltaria.
+- **Com a Luciana** (veja [2024: a Luciana](../diario/2024/luciana.md)): eu não sei dizer, mas eu também não voltaria.
 - **Com a Flávia:** hoje, eu voltaria sim a ter algo com ela. Eu voltaria.
 
 ## Para eu aprofundar
