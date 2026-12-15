@@ -24,6 +24,7 @@ descricao: O que contar e o que guardar com uma garota, no primeiro encontro e d
 
 ## O que eu aceito e não aceito numa relação
 
-- Eu não vou aceitar, no mínimo, que a pessoa me trate como a Flávia me tratou no final.
+- No mínimo, eu quero que a pessoa me trate tão bem quanto a Flávia me tratava.
 - Eu não vou aceitar menos que isso de uma pessoa que eu conhecer no futuro: uma pessoa bonita que me trate bem.
-- Se eu não quiser mais a relação, eu falo que não quero (e não trato mal de propósito, como eu fiz antes com a Luciana e a Yasmin).
+- Se eu não quiser mais a relação, eu falo que não quero (e não trato mal de propósito, como eu fiz antes com a Luciana e a Yasmin)
+- Eu também nunca vou aceitar que alguém me trate como a Flávia me tratou no final..

@@ -79,4 +79,4 @@ _A minha ex é a Yasmin com I, que não é a minha amiga Yasmin._
 
 - Eu não voltaria com a Luciana. (Veja [Depois que o amor passa, o que é que fica?](../../artigos/o-que-fica-depois-que-o-amor-passa.md).)
 - **O que eu faria hoje se não quisesse mais uma relação:** eu falaria que eu não quero. Mas hoje eu acho difícil me relacionar com alguém que eu não quero: a única pessoa que eu quero hoje é a Flávia.
-- **O que eu aceito e não aceito:** hoje eu sei muito bem. No mínimo, eu não vou aceitar que a pessoa me trate como a Flávia me tratou. Eu não vou aceitar menos que isso de uma pessoa que eu conhecer no futuro: uma pessoa bonita que me trate bem.
+- **O que eu aceito e não aceito:** hoje eu sei muito bem. No mínimo, eu quero que a pessoa me trate como a Flávia me tratava. Eu não vou aceitar menos que isso de uma pessoa que eu conhecer no futuro: uma pessoa bonita que me trate bem.
