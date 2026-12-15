@@ -21,3 +21,9 @@ descricao: O que contar e o que guardar com uma garota, no primeiro encontro e d
 - Uma vez, antes de conhecer a Flávia, eu estava ficando com uma menina bem interessante. Numa festa, eu contei para ela que tinha traído minha antiga namorada e que me arrependo muito. Na semana seguinte ela não quis mais ficar comigo. Não doeu, mas eu estava gostando de ficar com ela.
 - **O passado dela importa muito para mim.** Se a gente for avançando, eu vou querer saber. Para mim o passado diz muita coisa: o que importa é com quantas pessoas ela ficou e como era. Eu não bebo e fico "doido", isso nunca aconteceu. O problema daquela vez foi contar algo pesado cedo demais.
 - A garota que eu vou encontrar já me conhece do passado, de quando a gente ficou. Mesmo assim, o que eu quero é construir uma relação tranquila, e isso vem aos poucos.
+
+## O que eu aceito e não aceito numa relação
+
+- Eu não vou aceitar, no mínimo, que a pessoa me trate como a Flávia me tratou no final.
+- Eu não vou aceitar menos que isso de uma pessoa que eu conhecer no futuro: uma pessoa bonita que me trate bem.
+- Se eu não quiser mais a relação, eu falo que não quero (e não trato mal de propósito, como eu fiz antes com a Luciana e a Yasmin).
