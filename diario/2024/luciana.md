@@ -24,7 +24,7 @@ descricao: Como eu conheci a Luciana, enquanto eu ainda namorava.
 
 - Eu fui levando a Luciana até junho de 2025, mais ou menos.
 - Eu achava que estava apaixonado por ela.
-- Nesse meio tempo eu estava com a vida muito boa: ganhando bem e trabalhando em uma empresa internacional.
+- Nesse meio tempo eu estava com a vida muito boa: ganhando bem e trabalhando na Savage Global Marketing, uma empresa internacional.
 
 ## Hoje
 
