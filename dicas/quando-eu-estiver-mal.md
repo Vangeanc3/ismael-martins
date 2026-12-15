@@ -26,8 +26,8 @@ descricao: Para ler nos dias ruins.
 ## Pessoas para procurar
 
 - A Yasmin, que considero a minha melhor amiga: ela me acalma, conversa comigo e está me acolhendo bastante agora. Eu não gosto de perturbar, mas posso pedir ajuda: quem acolhe de verdade costuma querer ajudar, e pedir não é perturbar.
-- Eu já faço atendimento psicológico pelo serviço público, no hospital da minha região. A próxima sessão é no dia 15. O problema é que as consultas demoram a acontecer (a cada 10, 15 ou 20 dias), e por isso eu também escrevo aqui, no meu site, com o Claude.
-- Levar para a psicóloga (sessão do dia 15) a questão da pornografia e do sexo na relação, porque é um assunto que ela pode acompanhar.
+- Eu já faço atendimento psicológico pelo serviço público, no hospital da minha região. A próxima sessão ainda vou agendar (pode ser qualquer dia). O problema é que as consultas demoram a acontecer (a cada 10, 15 ou 20 dias), e por isso eu também escrevo aqui, no meu site, com o Claude.
+- Levar para a psicóloga (na próxima sessão) a questão da pornografia e do sexo na relação, porque é um assunto que ela pode acompanhar.
 - A minha psicóloga: comecei numa sexta-feira de desespero, no começo de novembro e consegui falar com ela, como com um amigo. Foi um bom passo, e eu posso falar com ela sobre isso.
 - **CVV, ligue 188** (gratuito, 24 horas, também por chat no site cvv.org.br). Ligar para lá foi um passo bom, e eu posso ligar de novo sempre que precisar.
 
