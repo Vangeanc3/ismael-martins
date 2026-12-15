@@ -8,7 +8,7 @@ destaque: sim
 
 ## Para amanhã (16 de dezembro)
 
-- ⬜ Entrevista de emprego às 14h. (Às 7h eu já tenho o curso.)
+- ⬜ Entrevista de emprego às 14h. (Às 19h eu tenho o curso.)
 - ⬜ Abrir a minha conta no Banco Bradesco.
 
 ## Para as festas
