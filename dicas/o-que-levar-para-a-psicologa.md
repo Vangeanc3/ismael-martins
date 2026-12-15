@@ -1,0 +1,35 @@
+---
+descricao: Os pontos que eu quero levar para a psicóloga na próxima sessão.
+---
+# O que levar para a psicóloga
+
+> Anotado em 15 de dezembro de 2026. A sessão ainda vou agendar, provavelmente na quarta-feira (16), com a minha psicóloga antiga. Os pontos vêm do que eu contei; eu posso mudar a lista antes de ir.
+
+## Atualizar tudo que aconteceu
+
+- Minha última sessão com ela foi mais ou menos quando eu mandei o áudio chorando. Depois eu agendei outra, que foi com uma psicóloga errada.
+- O que aconteceu desde então com a Flávia: o bloqueio, a mensagem dela em 12 de dezembro, a conversa e a despedida, a margem para o futuro sem esperança.
+- A frase dela de que as minhas atitudes estavam ruins, e que "às vezes a pessoa cansa".
+
+## Como eu estou agora
+
+- Muita saudade e ansiedade. Eu não sei quanto tempo isso vai durar.
+- Eu espero que a gente se encontre no futuro, mas não sei se é possível.
+- O que eu sinto sobre ela estar passando por problemas pessoais, e a minha vontade de ajudar.
+
+## O que eu quero trabalhar
+
+- **Como não repetir as atitudes ruins** com a próxima pessoa.
+- **Como lidar com a saudade e com a vontade de olhar as redes dela.**
+- **A pornografia e o sexo na relação** (já estava na minha lista).
+- **A rotina de 2027**, que vai ser desafiadora: Polícia Civil, aplicativo, trabalho, saúde.
+- Como ter um lugar para falar quando eu me sinto sozinho, como me senti em novembro.
+
+## Para perguntar a ela
+
+- O que eu faço nos dias em que a saudade bater forte?
+- Como eu sei se estou me cuidando ou só me distraindo da dor?
+
+## Depois da sessão
+
+_Vou escrever aqui o que eu levei de volta._

@@ -8,7 +8,7 @@ destaque: sim
 
 ## Para amanhã (16 de dezembro)
 
-- ⬜ Me preparar para uma entrevista de emprego.
+- ⬜ Entrevista de emprego às 14h. (Às 7h eu já tenho o curso.)
 - ⬜ Abrir a minha conta no Banco Bradesco.
 
 ## Para as festas
@@ -21,10 +21,11 @@ destaque: sim
 - ⬜ Chegar num peso legal. (Eu falei de 80 quilos, e depois disse "chegar num peso legal".)
 - ⬜ Fazer os exames que ainda faltam e saber como estão a minha garganta e o meu estômago.
 - ⬜ Concluir a minha saúde (cuidar do que falta).
-- ⬜ Psicólogo: agendar a próxima sessão.
+- ⬜ Psicólogo: agendar para quarta-feira, com a minha psicóloga antiga (a última sessão foi com a psicóloga errada). Veja [O que levar para a psicóloga](../dicas/o-que-levar-para-a-psicologa.md).
 
 ## Polícia Civil
 
+- ⬜ (Espero que o edital saia depois do carnaval.)
 - ⬜ Ficar melhor em direito e me preparar melhor para o concurso.
 - ⬜ Ter aproveitamento de 50 a 60 questões em um simulado.
 - ⬜ Melhorar a redação.
