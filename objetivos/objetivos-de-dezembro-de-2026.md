@@ -1,0 +1,45 @@
+---
+descricao: Meus objetivos de agora e os maiores. Depois eu marco se consegui ou não.
+destaque: sim
+---
+# Meus objetivos (dezembro de 2026)
+
+> Escrito em 15 de dezembro de 2026. Eu tenho muitos objetivos. Aqui eu anoto todos, e depois eu volto e registro no diário se consegui concluir ou não. Marcação: ⬜ ainda não, ✅ consegui, ❌ não consegui.
+
+## Para amanhã (16 de dezembro)
+
+- ⬜ Me preparar para uma entrevista de emprego.
+- ⬜ Abrir a minha conta no Banco Bradesco.
+
+## Para as festas
+
+- ⬜ Comprar a minha roupa de Natal.
+- ⬜ Passar o Ano Novo com os meus amigos na Ilha do Combu.
+
+## Saúde
+
+- ⬜ Chegar num peso legal. (Eu falei de 80 quilos, e depois disse "chegar num peso legal".)
+- ⬜ Fazer os exames que ainda faltam e saber como estão a minha garganta e o meu estômago.
+- ⬜ Concluir a minha saúde (cuidar do que falta).
+- ⬜ Psicólogo: agendar a próxima sessão.
+
+## Polícia Civil
+
+- ⬜ Ficar melhor em direito e me preparar melhor para o concurso.
+- ⬜ Ter aproveitamento de 50 a 60 questões em um simulado.
+- ⬜ Melhorar a redação.
+
+## Trabalho e projetos
+
+- ⬜ Meu aplicativo (Triunfo Fitness): publicar em janeiro ou fevereiro. É o que mais me dá medo e a minha maior curiosidade de 2027.
+- ⬜ Entrevista e emprego de janeiro; trabalhos do Sebrae. (Detalhes no arquivo `proximos-passos.md`.)
+
+## Como eu vou registrar
+
+- Quando eu concluir um objetivo, eu conto no diário e marco aqui com ✅.
+- Se eu não conseguir, eu marco com ❌ e escrevo o que aconteceu, sem me culpar. É informação para o próximo passo.
+- Os objetivos de agora (amanhã, festas) eu marco logo. Os maiores (peso, saúde, simulado, app) eu reviso a cada mês.
+
+## Resultado
+
+_Vou escrever aqui o que eu consegui._
