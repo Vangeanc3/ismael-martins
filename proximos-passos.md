@@ -25,7 +25,8 @@ Os compromissos fixos, de segunda a sexta, para eu manter:
 
 ### Os amigos que eu quero manter em 2027
 
-- Eu me aproximei muito de dois amigos, e de novo de um deles. Esses dois são os principais hoje, e a Yasmin também.
+- Eu me aproximei muito do Abner, e de novo do Arthur. Esses dois são os principais amigos hoje, e a Yasmin também.
+- Eu quero sair mais com os dois: seria bom nós três sairmos juntos.
 - Com a Yasmin eu estou com o pé atrás agora, porque a Flávia me contou um monte de coisa dela, que está chateada com ela também. Mas eu não vou me afastar: ela é uma amiga legal.
 - Esses são os amigos que eu quero manter para 2027.
 
