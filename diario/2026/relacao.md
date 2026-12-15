@@ -131,7 +131,9 @@ _Ainda não contei._
 - **Madrugada de 15 de dezembro (depois da despedida):** eu ainda estou pensando na Flávia. A despedida de ontem foi muito bonita, foi bem legal. Eu chorei muito e ela também chorou: foi uma mistura de sentimentos. Eu acho que a Flávia chegou na minha vida por algum motivo.
   - **Minha conclusão:** eu amava muito a Flávia. Eu acho que o amor tinha, de verdade, e tinha bastante. Eu queria ficar com ela também. Só que as minhas atitudes estavam ruins. Ela me falou isso. Às vezes a pessoa cansa de se ver pancada o tempo todo.
   - **O ano dela:** ano que vem vai ser um ano bem desafiador para ela: o TCC e arrumar um estágio. Eu acho que vai ser bom ela focar mais na carreira, nela e na saúde mental dela.
-  - _Ele ia continuar a frase sobre ele na próxima mensagem._
+  - **O meu ano:** vai ser um ano bem desafiador para mim também.
+  - **Talvez uma mensagem:** eu acho que talvez eu mande uma mensagem para ela no segundo semestre de 2027. Eu acho que até lá ela já deve ter ficado com outras pessoas, talvez, e eu também, com certeza. Eu acho que ela vai estar bem enrolada com o TCC, que ainda não está concluído. A gente prometeu que os nossos caminhos podem se cruzar no futuro.
+  - **O que ela me disse:** eu fico chateado por ela ter que cuidar da cabeça dela. Eu falei tudo que tinha que falar para ela e perguntei por que a gente não faz isso junto, eu deixo ela ter o tempo dela. Mas ela falou que precisa cuidar da cabeça dela sozinha, e que não quer me tratar mal. Eu acho que ela ainda precisa de tempo. Amor tem.
 
 ## O que eu contei, ainda sem mês
 
