@@ -133,6 +133,8 @@ _Ainda não contei._
   - **O ano dela:** ano que vem vai ser um ano bem desafiador para ela: o TCC e arrumar um estágio. Eu acho que vai ser bom ela focar mais na carreira, nela e na saúde mental dela.
   - **O meu ano:** vai ser um ano bem desafiador para mim também.
   - **Talvez uma mensagem:** eu acho que talvez eu mande uma mensagem para ela no segundo semestre de 2027. Eu acho que até lá ela já deve ter ficado com outras pessoas, talvez, e eu também, com certeza. Eu acho que ela vai estar bem enrolada com o TCC, que ainda não está concluído. A gente prometeu que os nossos caminhos podem se cruzar no futuro.
+  - **Sem marcar o tempo:** é um plano, mas eu não vou ficar marcando o tempo: eu vou viver a minha vida. Talvez até o segundo semestre de 2027 eu nem pense mais em mandar mensagem, e esteja me relacionando com outra pessoa. Não sei. Mas eu penso em um dia mandar mensagem para ela, e um dia esse dia vai chegar, ela estando disponível ou não para sair comigo. Não sei se vai ser em 2027 ou 2028.
+  - **Onde ela vai estar:** em 2027 ela ainda vai estar aqui em Belém do Pará, onde a gente mora. Em 2028 talvez ela vá embora para algum lugar, porque ela falou que não quer morar em Belém.
   - **O que ela me disse:** eu fico chateado por ela ter que cuidar da cabeça dela. Eu falei tudo que tinha que falar para ela e perguntei por que a gente não faz isso junto, eu deixo ela ter o tempo dela. Mas ela falou que precisa cuidar da cabeça dela sozinha, e que não quer me tratar mal. Eu acho que ela ainda precisa de tempo. Amor tem.
 
 ## O que eu contei, ainda sem mês
