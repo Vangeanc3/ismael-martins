@@ -15,7 +15,7 @@ descricao: Os pontos que eu quero levar para a psicóloga na próxima sessão.
 
 - O futuro está muito incerto. Ela acredita que a gente possa voltar, e eu posso acreditar também.
 - O meu medo é ela arrumar outra pessoa.
-- Quando eu falo que eu não vou ficar com ninguém, e ela também não, isso é colocar uma "sentença" nesse tempo que a gente está dando. O que eu faço com isso?
+- Quando eu falo que eu não vou ficar com ninguém, e ela também não, a Flávia disse que isso é colocar uma "sentença". O que ela quis dizer? E o que eu faço com isso? (Dúvida aberta; a próxima sessão é daqui a 35 dias, então eu posso anotar o que eu penso até lá.)
 - Eu não quero ficar preso no "se ela vai voltar ou arrumar outro". O que eu decido?
 
 ## Como eu estou agora
