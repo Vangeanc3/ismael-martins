@@ -1,9 +1,9 @@
 ---
-descricao: Tudo que aconteceu e o que eu penso dizer na minha última conversa com a Flávia, no churrasco.
+descricao: Tudo que aconteceu e o que eu penso dizer na minha última conversa com a Flávia.
 ---
 # A última conversa com a Flávia
 
-> Artigo que eu pedi em 13 de dezembro de 2026 (madrugada), para ler depois. O churrasco na casa da mãe dela é no domingo, dia 13, e eu acho que vai ser a nossa última conversa. Tudo aqui é o que eu contei, com as minhas palavras. A frase sugerida no fim é só uma ideia, não é fato nem decisão.
+> Artigo que eu pedi em 13 de dezembro de 2026 (madrugada), para ler depois. Eu achava que o churrasco na casa da mãe dela, no domingo (13), seria a nossa última conversa. O churrasco acabou não acontecendo: a última conversa foi no dia 13, no mercado de São Brás. Tudo aqui é o que eu contei, com as minhas palavras. A frase sugerida no fim é só uma ideia, não é fato nem decisão.
 
 ## O que aconteceu
 
@@ -11,7 +11,7 @@ descricao: Tudo que aconteceu e o que eu penso dizer na minha última conversa c
 - Eu falei com a Yasmin, que disse para eu responder, com os meus pais e com o Abner (outro amigo próximo), que disse para eu não responder. Eu pensei em responder com a mesma frieza e demora que ela tinha tido comigo. Depois pensei que ela mandou a mensagem para encerrar de forma bonita.
 - À noite ela veio até mim. Foi tranquilo. A gente ficou junto, conversou e encerrou da melhor maneira, sem briguinha. Eu acho que foi a melhor maneira madura de encerrar.
 - Ela conversou com a mamãe e com o papai, só para finalizar.
-- Ela me convidou para um churrasco na casa da mãe dela, para eu conhecer a mãe dela.
+- Ela me convidou para um churrasco na casa da mãe dela, para eu conhecer a mãe dela. O churrasco não rolou, mas eu já conheci a mãe dela (no mercado de São Brás, no dia 13), e eu acho que não vou mais ao churrasco.
 - Ela disse que estava chateada com a Yasmin, nossa amiga, por algumas questões.
 
 ## A frase do "veneno"
@@ -59,7 +59,7 @@ _Uma pergunta de cada vez, no meu tempo._
 - Eu quero uma resposta dela, ou só dizer o que eu penso?
 - Como eu quero me sentir quando eu sair de lá?
 
-## Depois do churrasco
+## Depois da última conversa
 
 - Foi no dia 13 de dezembro. Eu conheci a mãe dela e a gente terminou muito de boa. Foi muito legal, foi incrível.
 - A gente deixou uma margem para o futuro, mas sem esperança: talvez daqui a 6 ou 8 meses, ou um ano.
