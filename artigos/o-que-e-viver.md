@@ -14,11 +14,17 @@ descricao: "Esperar vivendo": o que isso significa para mim, na prática.
 - **Conhecer pessoas novas também pode entrar,** mas como parte da vida, não como um jeito de preencher o vazio ou de provar algo para alguém.
 - **Um jeito de testar:** se eu estou fazendo isso por mim, ou para me distrair da dor ou para mostrar a alguém.
 
+- **Algumas ideias de pensadores (só para pensar, não para seguir à risca):**
+  - **Viktor Frankl:** a vida ganha força quando tem um sentido, algo pelo qual vale a pena fazer o dia.
+  - **Aristóteles:** uma vida boa é desenvolver o melhor de si, com o tempo, e não só buscar prazer.
+  - **Thoreau:** viver com intenção, escolhendo o que importa, em vez de só deixar os dias passarem.
+
 ## Minhas palavras
 
 - Eu não sei bem o que significa viver.
 - Eu penso em sair com os meus amigos, ficar com outras pessoas, conhecer uma pessoa nova. Será que é isso que é viver?
 - A psicóloga me disse: viver não é ficar pulando de relacionamento em relacionamento. Isso não é viver. **Viver é investir em mim mesmo.**
+- Eu achei legal essa ideia de não pular de relacionamento em relacionamento: tirar o tempo para mim e não ficar o tempo todo achando que eu tenho que aprender algo com outra pessoa.
 
 ## Para eu aprofundar
 

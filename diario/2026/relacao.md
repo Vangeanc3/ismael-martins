@@ -153,6 +153,7 @@ _Ainda não contei._
   - **Esperar por ela:** por mim, eu não acharia ruim esperar por ela. Mas é muito ruim não saber quanto tempo eu ia ter que esperar.
   - **A frase da psicóloga:** "Eu vou esperar, mas eu vou esperar **vivendo**." (É até uma frase famosa.)
   - **O que é "viver"?** eu não sei o que significa viver. Eu penso em sair com os meus amigos e ficar com outras pessoas: será que é isso? A psicóloga disse: "Mas tu não tem que ficar pulando de relacionamento em relacionamento. Isso não é viver." Viver é investir em mim mesmo. Eu quero destrinchar o que é viver: veja [O que é viver?](../../artigos/o-que-e-viver.md).
+  - **Tirar o tempo para mim:** eu achei legal a ideia de não pular de relacionamento em relacionamento. Eu quero tirar o tempo para mim e não ficar o tempo todo achando que eu tenho que aprender algo com outra pessoa.
 - **Madrugada de 15 de dezembro (depois da despedida):** eu ainda estou pensando na Flávia. A despedida de ontem foi muito bonita, foi bem legal. Eu chorei muito e ela também chorou: foi uma mistura de sentimentos. Eu acho que a Flávia chegou na minha vida por algum motivo.
   - **Minha conclusão:** eu amava muito a Flávia. Eu acho que o amor tinha, de verdade, e tinha bastante. Eu queria ficar com ela também. Só que as minhas atitudes estavam ruins. Ela me falou isso. Às vezes a pessoa cansa de se ver pancada o tempo todo.
   - **O ano dela:** ano que vem vai ser um ano bem desafiador para ela: o TCC e arrumar um estágio. Eu acho que vai ser bom ela focar mais na carreira, nela e na saúde mental dela.
