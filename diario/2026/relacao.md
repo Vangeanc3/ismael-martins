@@ -139,6 +139,7 @@ _Ainda não contei._
   - **O que eu quero:** eu não quero mandar mensagem para ela. Vai ter o carnaval, janeiro, fevereiro. Se Deus quiser, eu começo a trabalhar no dia 6 de janeiro, e a partir daí vai ser um novo desafio para mim.
   - **O futuro:** o futuro é uma incógnita, eu não sei o que vai acontecer. Eu não quero ficar preso no pensamento de "se ela vai voltar, se ela vai arrumar outro". Eu tenho que tomar uma decisão.
   - **As redes:** ela ainda me segue na conta privada dela no Instagram. Eu acho que, quando ela estiver se relacionando com outra pessoa, a mãe dela vai parar de me seguir, e ela também. Isso pode acontecer daqui a 3 ou 6 meses. Vai ser ruim quando acontecer. Eu ainda estou pensando.
+  - **No dia em que ela parar de me seguir:** eu acho que não vai doer tanto assim. Eu não sei como eu vou estar até lá, porque tem muita coisa para acontecer, e em 3 meses acontece bastante coisa (o carnaval, por exemplo). O tempo vai passar muito rápido. Mas eu espero que ela, talvez, me mande uma mensagem.
   - **O que eu penso:** eu não sei se a gente vai voltar de fato. Eu não sei se a gente volta daqui a 6 meses, que é muito tempo.
   - **O churrasco:** o churrasco nem rolou, e eu acho que não vou mais. Eu já conversei com a mãe dela e já conheci.
   - **O site:** ela gostou muito do site "Nosso álbum".
