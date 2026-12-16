@@ -137,6 +137,8 @@ _Ainda não contei._
   - **A despedida:** a gente tomou outro caminho de despedida e começou a andar para o mercado de mãos dadas. Ela parecia muito, muito triste, porque estava acabando.
   - **Depois que ela disse que precisava ficar sozinha:** eu respeitei o tempo dela. A gente não descartou a possibilidade de ficar com outras pessoas. Mas eu sei que ela não é o tipo de pessoa que fica com alguém só por ficar: se ela ficar com alguém, ela vai começar a gostar da pessoa e querer conhecer. Por isso eu mesmo acho que não vai ter mais volta, porque eu acho que ela vai conhecer outra pessoa e gostar dela.
   - **O que eu quero:** eu não quero mandar mensagem para ela. Vai ter o carnaval, janeiro, fevereiro. Se Deus quiser, eu começo a trabalhar no dia 6 de janeiro, e a partir daí vai ser um novo desafio para mim.
+  - **O futuro:** o futuro é uma incógnita, eu não sei o que vai acontecer. Eu não quero ficar preso no pensamento de "se ela vai voltar, se ela vai arrumar outro". Eu tenho que tomar uma decisão.
+  - **As redes:** ela ainda me segue na conta privada dela no Instagram. Eu acho que, quando ela estiver se relacionando com outra pessoa, a mãe dela vai parar de me seguir, e ela também. Isso pode acontecer daqui a 3 ou 6 meses. Vai ser ruim quando acontecer. Eu ainda estou pensando.
   - **O que eu penso:** eu não sei se a gente vai voltar de fato. Eu não sei se a gente volta daqui a 6 meses, que é muito tempo.
   - **O churrasco:** o churrasco nem rolou, e eu acho que não vou mais. Eu já conversei com a mãe dela e já conheci.
   - **O site:** ela gostou muito do site "Nosso álbum".
