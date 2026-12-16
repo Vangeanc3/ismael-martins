@@ -33,6 +33,7 @@ destaque: sim
 ## Trabalho e projetos
 
 - ⬜ Meu aplicativo (Triunfo Fitness): publicar em janeiro ou fevereiro. É o que mais me dá medo e a minha maior curiosidade de 2027.
+- ⬜ Começar a trabalhar no dia 6 de janeiro (se Deus quiser).
 - ⬜ Entrevista e emprego de janeiro; trabalhos do Sebrae. (Detalhes no arquivo `proximos-passos.md`.)
 
 ## Como eu vou registrar

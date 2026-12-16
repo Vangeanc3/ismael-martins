@@ -135,6 +135,8 @@ _Ainda não contei._
   - **O que eu propus:** eu disse que a gente pode tentar ficar bem juntos: eu dou o espaço dela para ficar sozinha, eu não invado o espaço pessoal dela e ela não invade o meu. Eu disse que a gente podia ficar junto até ela ficar bem, fazendo as coisas aos poucos. Eu falei foda-se a opinião dos outros.
   - **A resposta dela:** ela não aceitou. Foi firme: disse que precisava desse tempo para ela mesma, sozinha. Eu não insisti mais.
   - **A despedida:** a gente tomou outro caminho de despedida e começou a andar para o mercado de mãos dadas. Ela parecia muito, muito triste, porque estava acabando.
+  - **Depois que ela disse que precisava ficar sozinha:** eu respeitei o tempo dela. A gente não descartou a possibilidade de ficar com outras pessoas. Mas eu sei que ela não é o tipo de pessoa que fica com alguém só por ficar: se ela ficar com alguém, ela vai começar a gostar da pessoa e querer conhecer. Por isso eu mesmo acho que não vai ter mais volta, porque eu acho que ela vai conhecer outra pessoa e gostar dela.
+  - **O que eu quero:** eu não quero mandar mensagem para ela. Vai ter o carnaval, janeiro, fevereiro. Se Deus quiser, eu começo a trabalhar no dia 6 de janeiro, e a partir daí vai ser um novo desafio para mim.
   - **O que eu penso:** eu não sei se a gente vai voltar de fato. Eu não sei se a gente volta daqui a 6 meses, que é muito tempo.
   - **O churrasco:** o churrasco nem rolou, e eu acho que não vou mais. Eu já conversei com a mãe dela e já conheci.
   - **O site:** ela gostou muito do site "Nosso álbum".
