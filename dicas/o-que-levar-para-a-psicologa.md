@@ -3,13 +3,20 @@ descricao: Os pontos que eu quero levar para a psicóloga na próxima sessão.
 ---
 # O que levar para a psicóloga
 
-> Anotado em 15 de dezembro de 2026. A sessão ainda vou agendar, provavelmente na quarta-feira (16), com a minha psicóloga antiga. Os pontos vêm do que eu contei; eu posso mudar a lista antes de ir.
+> Anotado em 15 de dezembro de 2026. A sessão é com a minha psicóloga antiga (em 16 de dezembro eu disse que é "amanhã"). Os pontos vêm do que eu contei; eu posso mudar a lista antes de ir.
 
 ## Atualizar tudo que aconteceu
 
 - Minha última sessão com ela foi mais ou menos quando eu mandei o áudio chorando. Depois eu agendei outra, que foi com uma psicóloga errada.
 - O que aconteceu desde então com a Flávia: o bloqueio, a mensagem dela em 12 de dezembro, a conversa e a despedida, a margem para o futuro sem esperança.
 - A frase dela de que as minhas atitudes estavam ruins, e que "às vezes a pessoa cansa".
+
+## O futuro com a Flávia (16 de dezembro)
+
+- O futuro está muito incerto. Ela acredita que a gente possa voltar, e eu posso acreditar também.
+- O meu medo é ela arrumar outra pessoa.
+- Quando eu falo que eu não vou ficar com ninguém, e ela também não, isso é colocar uma "sentença" nesse tempo que a gente está dando. O que eu faço com isso?
+- Eu não quero ficar preso no "se ela vai voltar ou arrumar outro". O que eu decido?
 
 ## Como eu estou agora
 
