@@ -150,6 +150,8 @@ _Ainda não contei._
   - **Como eu li a "sentença":** eu entendi que, se aparecer alguém melhor, ela vai ficar com a pessoa. Foi isso que deu a entender para mim. (Outra leitura possível, que eu ainda não disse que é a minha: ela só não quer prometer nada enquanto se cuida. Só ela sabe.)
   - **O que eu decidi:** eu não vou perguntar nada para a Flávia. Eu não tenho mais nada a perguntar para ela, só fiquei na dúvida sobre essa frase. A dúvida eu deixo anotada e levo para a psicóloga daqui a 35 dias. Até lá eu não vou levar nada para ela. O trabalho agora é outro.
   - **O que a psicóloga disse:** esse tempo pode ser 6 meses, ou pode ser 6 anos. "Só o tempo vai dizer." É muito tempo.
+  - **Esperar por ela:** por mim, eu não acharia ruim esperar por ela. Mas é muito ruim não saber quanto tempo eu ia ter que esperar.
+  - **A frase da psicóloga:** "Eu vou esperar, mas eu vou esperar **vivendo**." (É até uma frase famosa.)
 - **Madrugada de 15 de dezembro (depois da despedida):** eu ainda estou pensando na Flávia. A despedida de ontem foi muito bonita, foi bem legal. Eu chorei muito e ela também chorou: foi uma mistura de sentimentos. Eu acho que a Flávia chegou na minha vida por algum motivo.
   - **Minha conclusão:** eu amava muito a Flávia. Eu acho que o amor tinha, de verdade, e tinha bastante. Eu queria ficar com ela também. Só que as minhas atitudes estavam ruins. Ela me falou isso. Às vezes a pessoa cansa de se ver pancada o tempo todo.
   - **O ano dela:** ano que vem vai ser um ano bem desafiador para ela: o TCC e arrumar um estágio. Eu acho que vai ser bom ela focar mais na carreira, nela e na saúde mental dela.

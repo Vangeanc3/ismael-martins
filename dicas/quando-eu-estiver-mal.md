@@ -9,6 +9,7 @@ descricao: Para ler nos dias ruins.
 
 ## Lembrar
 
+- A frase da minha psicóloga: "eu vou esperar, mas eu vou esperar vivendo". O tempo pode ser 6 meses ou 6 anos, e só o tempo vai dizer. Enquanto isso eu vivo: trabalho, concurso, saúde, amigos.
 - Não tem mais nada pendente com a Flávia: a gente encerrou tudo no domingo (13 de dezembro). Pode bater saudade e vontade de falar com ela, mas não tem mais nada a se falar. Agora é só esperar o tempo.
 - Se eu olhar as redes dela de novo, não significa que eu falhei. Isso pode acontecer por um tempo, e acontece. Eu posso voltar a seguir em frente.
 - Gratidão e segurança são sentimentos reais, mas não são a mesma coisa que amor. Na próxima relação, vale eu me perguntar qual dos três é o mais forte.
