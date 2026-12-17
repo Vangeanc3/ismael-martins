@@ -93,6 +93,11 @@ _(Isso talvez vire outro artigo depois; por enquanto fica aqui.)_
 - **O que eu quero agora:** algo que me exija mais do meu cérebro: resolver casos, "resolver games". Eu acho que seria bem interessante.
 - **Sobre desenvolver:** eu não quero mais desenvolver nada em TI. Eu acho que o tempo de desenvolvimento já passou. O meu aplicativo é o meu **último projeto de desenvolvimento**. Eu não pretendo desenvolver nenhum sistema na Polícia Civil, mas, se aparecer, talvez eu desenvolva por hobby.
 
+### O que eu quero com o meu aplicativo
+
+- Quando ele estiver publicado, eu quero **ver pessoas utilizando**. Se tiver, no mínimo, uns **100 usuários**, eu vou ficar muito feliz.
+- Ver uma coisa que eu criei sendo **usada de verdade**, sendo **útil para as pessoas**. Eu ficaria bem feliz.
+
 - _Pergunta aberta: o que eu sou, sem dinheiro? (Veja também [O que eu procuro numa pessoa](o-que-eu-procuro-numa-pessoa.md) e [Status social](status-social.md).)_
 
 ## O que eu penso sobre isso
