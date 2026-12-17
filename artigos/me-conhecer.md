@@ -1,0 +1,47 @@
+---
+descricao: A psicóloga disse que eu não me conheço. O que eu tenho a oferecer, e o que a Flávia viu em mim.
+destaque: sim
+---
+# Me conhecer
+
+> Criado em 17 de dezembro de 2026. A psicóloga me disse que eu não me conheço. Aqui eu vou me conhecendo, uma pergunta de cada vez. A reflexão é uma ideia geral, não um veredito sobre mim. Veja também [Depois que o amor passa, o que é que fica?](o-que-fica-depois-que-o-amor-passa.md) e [O que é viver?](o-que-e-viver.md).
+
+## Reflexão
+
+Se conhecer não é um resultado, é um hábito: ir perguntando o que eu sinto, o que eu valorizo, o que eu faço bem, e comparando com o que eu faço de verdade.
+
+- **Quando alguém pergunta "o que você tem a oferecer?",** a resposta costuma ser mais ampla do que a gente imagina, porque inclui jeito, valores, hábitos e o que a gente já construiu, não só coisas "grandes".
+- **Quando a gente está mal ("quebrado"), tende a enxergar só o que falta.** O que a outra pessoa viu naquela época continua sendo verdade sobre mim, mesmo que eu não conseguisse enxergar.
+- **Um jeito prático de se conhecer:** olhar o que as pessoas de confiança dizem de mim, e os fatos (o que eu fiz, o que eu escolhi) e não só como eu me sinto num dia ruim.
+
+## O que a psicóloga me perguntou
+
+- Ela disse que eu não me conheço.
+- Ela perguntou: "Ismael, você tem alguma coisa a oferecer? O que a Flávia viu em você, que fez ela se interessar?"
+- Eu respondi que eu não sei, que a Flávia me pegou quebrado e eu não tinha nada a oferecer para ela.
+- Ela respondeu: **ninguém se relaciona com alguém se a pessoa não tem nada a oferecer.** Eu devo ter alguma coisa a oferecer.
+
+## Minhas palavras: o que eu lembro que eu tinha a oferecer
+
+- Eu conheci a Flávia no carnaval.
+- Eu sempre fui uma pessoa bem **estilosa**, sei **conversar**, sou **cheiroso** e **bonito**.
+- A gente foi se conhecendo, falando sobre mim e sobre as coisas.
+- Eu estava fazendo **pós-graduação na FPA** na época. Eu acho que isso foi um ponto positivo, e que ela gostou.
+- Por eu ser de **TI**, e meio **nerdinho**, eu acho que ela gostou também.
+- (Já escrito antes: ela elogiava a minha inteligência e o meu esforço. Veja [Depois que o amor passa](o-que-fica-depois-que-o-amor-passa.md).)
+
+## Para eu aprofundar
+
+_Uma pergunta de cada vez, no meu tempo._
+
+- Dessas coisas, qual delas eu sinto que é **realmente minha** (e não só o que eu mostrava)?
+- O que a Flávia me disse, com as palavras dela, que ela gostava em mim?
+- O que os meus amigos (o Abner, o Arthur, a Yasmin) dizem que é bom em mim?
+- O que eu faço bem, mesmo em dias ruins?
+- O que eu valorizo na vida? (o que eu não abro mão)
+- O que eu mudei neste ano, e o que eu ainda quero mudar?
+- Quando eu estava "quebrado", o que eu achava que me faltava? Isso era verdade?
+
+## O que eu penso sobre isso
+
+_Ainda não sei. Vou escrever aqui._
