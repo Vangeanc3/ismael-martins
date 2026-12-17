@@ -55,7 +55,12 @@ _Uma pergunta de cada vez, no meu tempo._
 ## Quem eu sou em poucas palavras
 
 - Eu respondi: **"um cara legal, eu acho. Eu não sei."**
-- (Foi pedido em três palavras. Ele ainda não completou a lista.)
+- Depois eu escolhi, por ordem de importância para mim:
+  1. **Inteligente.** É a característica que eu mais valorizo.
+  2. **Bom de conversa** (saber conversar).
+  3. **Estiloso.** O estilo chama atenção, mas "o que vale o estilo se a pessoa só fala besteira?"
+  4. **Esforçado.** Eu acho muito bom também.
+  5. **Bom em TI.** Também é uma boa característica.
 
 ## O que eu penso sobre isso
 
