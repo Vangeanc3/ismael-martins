@@ -40,6 +40,16 @@ destaque: sim
 - ⬜ Começar a trabalhar no dia 6 de janeiro (se Deus quiser).
 - ⬜ Entrevista e emprego de janeiro; trabalhos do Sebrae. (Detalhes no arquivo `proximos-passos.md`.)
 
+## Roteiro de feedback do app (para as 10 primeiras pessoas)
+
+Perguntas específicas costumam trazer um feedback mais sincero:
+
+1. O que você achou confuso?
+2. Qual parte você não usaria?
+3. O que faltou?
+
+_(Ideia minha, aceita por mim em 17 de dezembro. Eu posso trocar ou acrescentar perguntas.)_
+
 ## Como eu vou registrar
 
 - Quando eu concluir um objetivo, eu conto no diário e marco aqui com ✅.
