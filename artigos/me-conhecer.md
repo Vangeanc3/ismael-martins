@@ -52,6 +52,11 @@ _Uma pergunta de cada vez, no meu tempo._
 - O que eu mudei neste ano, e o que eu ainda quero mudar?
 - Quando eu estava "quebrado", o que eu achava que me faltava? Isso era verdade?
 
+## Quem eu sou em poucas palavras
+
+- Eu respondi: **"um cara legal, eu acho. Eu não sei."**
+- (Foi pedido em três palavras. Ele ainda não completou a lista.)
+
 ## O que eu penso sobre isso
 
 _Ainda não sei. Vou escrever aqui._
