@@ -80,6 +80,7 @@ _Uma pergunta de cada vez, no meu tempo._
 - Se eu não tenho dinheiro, e eu vejo que eu não tenho uma característica boa, eu me considero **"um merda"**. Se eu não tenho dinheiro a oferecer, eu me considero assim.
 - A psicóloga me disse: "relacionamento é um investimento, precisa de dinheiro."
 - Eu considero que o cara precisa ter uma graninha para sair, junto com uma característica boa. Só que esse ano eu não tive isso.
+- **Para me sentir seguro:** eu gostaria de ter, no mínimo, **R$ 10 mil por mês**, todo mês certinho. Eu ficaria feliz, e acho que ficaria satisfeito por toda a minha vida. É mais ou menos o salário da Polícia Civil no Pará hoje. Eu ficaria muito feliz.
 - _Pergunta aberta: o que eu sou, sem dinheiro? (Veja também [O que eu procuro numa pessoa](o-que-eu-procuro-numa-pessoa.md) e [Status social](status-social.md).)_
 
 ## O que eu penso sobre isso
