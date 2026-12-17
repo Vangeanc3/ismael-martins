@@ -72,6 +72,15 @@ _Uma pergunta de cada vez, no meu tempo._
 - Eu sou uma pessoa muito **engraçada**. Eu consigo fazer qualquer mulher ficar rindo.
 - Por exemplo, a **Luciana** gostava muito do meu jeito: qualquer coisa que eu falava, ela já se acabava de rir, e eu ria que nem louco. Ela falava que o meu jeito era muito legal.
 - Eu também sou muito **sacana** e **safado**: eu sou muitas coisas.
+- O **humor** também entra como muito importante para mim (eu reorganizo a lista depois). Eu sou uma pessoa bem-humorada: eu faço os outros rirem, e tem um jeito que faz as pessoas rirem pra caramba. Eu falo muita besteira, às vezes até demais. Eu tenho muitas características, muitas mesmo.
+
+### O dinheiro e a minha segurança
+
+- Para mim, hoje, a minha **maior segurança é o dinheiro**.
+- Se eu não tenho dinheiro, e eu vejo que eu não tenho uma característica boa, eu me considero **"um merda"**. Se eu não tenho dinheiro a oferecer, eu me considero assim.
+- A psicóloga me disse: "relacionamento é um investimento, precisa de dinheiro."
+- Eu considero que o cara precisa ter uma graninha para sair, junto com uma característica boa. Só que esse ano eu não tive isso.
+- _Pergunta aberta: o que eu sou, sem dinheiro? (Veja também [O que eu procuro numa pessoa](o-que-eu-procuro-numa-pessoa.md) e [Status social](status-social.md).)_
 
 ## O que eu penso sobre isso
 
