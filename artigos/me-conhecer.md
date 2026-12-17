@@ -46,6 +46,7 @@ _Uma pergunta de cada vez, no meu tempo._
   - Eu realmente não sei. Eu tenho um jeito que, eu acho, faz as pessoas gostarem de mim **naturalmente**.
   - **Exemplo, no Elite Concursos:** parece que eu chamo a atenção por onde eu vou. Eu não me considero uma pessoa muito bonita: eu me arrumo bem, não ando desarrumado e ando cheiroso. Mas um professor gosta de usar exemplos e o meu nome parece que não sai da boca dele. Ele me usa muito como exemplo, outros professores me notam também, e agora eu sou **destaque na sala**. Eu acho que tem alguma coisa em mim que chama a atenção, e eu não sei o que é.
   - **O que eu acho que o professor vê:** ele percebe o jeito que eu presto atenção na aula, que eu interajo e que eu fico achando graça. Eu acho legal quando ele usa o meu nome. Nas aulas de direito penal, ele usa muito eu como exemplo.
+  - **O que eu sinto quando sou notado:** na sala eu geralmente fico com vergonha. Quando o professor me usa como exemplo, eu fico com vergonha e meio encolhido. Mas eu acho legal.
 - O que eu valorizo na vida? (o que eu não abro mão)
 - O que eu mudei neste ano, e o que eu ainda quero mudar?
 - Quando eu estava "quebrado", o que eu achava que me faltava? Isso era verdade?
