@@ -62,6 +62,17 @@ _Uma pergunta de cada vez, no meu tempo._
   4. **Esforçado.** Eu acho muito bom também.
   5. **Bom em TI.** Também é uma boa característica.
 
+### O que a Flávia mais valorizava em mim
+
+- Eu acho que a Flávia valorizava mais a minha **inteligência**: ela me achava uma pessoa muito inteligente.
+- Depois, eu acho, o meu **esforço**, o meu **estilo** e o meu **humor**.
+
+### Eu também sou engraçado
+
+- Eu sou uma pessoa muito **engraçada**. Eu consigo fazer qualquer mulher ficar rindo.
+- Por exemplo, a **Luciana** gostava muito do meu jeito: qualquer coisa que eu falava, ela já se acabava de rir, e eu ria que nem louco. Ela falava que o meu jeito era muito legal.
+- Eu também sou muito **sacana** e **safado**: eu sou muitas coisas.
+
 ## O que eu penso sobre isso
 
 _Ainda não sei. Vou escrever aqui._
