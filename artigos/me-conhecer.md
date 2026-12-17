@@ -81,6 +81,15 @@ _Uma pergunta de cada vez, no meu tempo._
 - A psicóloga me disse: "relacionamento é um investimento, precisa de dinheiro."
 - Eu considero que o cara precisa ter uma graninha para sair, junto com uma característica boa. Só que esse ano eu não tive isso.
 - **Para me sentir seguro:** eu gostaria de ter, no mínimo, **R$ 10 mil por mês**, todo mês certinho. Eu ficaria feliz, e acho que ficaria satisfeito por toda a minha vida. É mais ou menos o salário da Polícia Civil no Pará hoje. Eu ficaria muito feliz.
+
+### O que a Polícia Civil representa para mim
+
+_(Isso talvez vire outro artigo depois; por enquanto fica aqui.)_
+
+- Eu achei bem legal e interessante o trabalho deles: investigar crimes.
+- Não é um trabalho tão perigoso quanto o da militar, por exemplo. É mais na parte de **inteligência**.
+- Eu vejo também uma oportunidade de trabalhar com **TI** dentro da Polícia Civil.
+
 - _Pergunta aberta: o que eu sou, sem dinheiro? (Veja também [O que eu procuro numa pessoa](o-que-eu-procuro-numa-pessoa.md) e [Status social](status-social.md).)_
 
 ## O que eu penso sobre isso
