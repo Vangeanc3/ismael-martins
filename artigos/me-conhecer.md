@@ -39,6 +39,12 @@ _Uma pergunta de cada vez, no meu tempo._
 - O que os meus amigos (o Abner, o Arthur, a Yasmin) dizem que é bom em mim?
   - Os meus amigos dizem que eu sou uma pessoa **muito inteligente**, muito mesmo. Também dizem que eu sou **bonito** e que eu **sei conversar**. Eles me chamam de "playboy", porque eu me arrumo bem. O que eles mais elogiam: a minha **inteligência**, o meu **estilo** e o **jeito que eu falo**.
 - O que eu faço bem, mesmo em dias ruins?
+  - Quando as pessoas me pedem ajuda, geralmente é com alguma coisa de **TI**.
+- Uma coisa difícil que eu superei este ano?
+  - Este ano eu estava doente, e eu comecei a cuidar mais da minha saúde. Eu não sei se eu superei muito: para mim este ano foi um ano ruim, e eu não consegui conquistar muita coisa. (Mas veja [2026](../diario/2026/resumo.md), onde eu escrevi que foi o meu ano de redenção.)
+- O que eu faço, sem ninguém pedir, que é o meu jeito com amigos, família e trabalho?
+  - Eu realmente não sei. Eu tenho um jeito que, eu acho, faz as pessoas gostarem de mim **naturalmente**.
+  - **Exemplo, no Elite Concursos:** parece que eu chamo a atenção por onde eu vou. Eu não me considero uma pessoa muito bonita: eu me arrumo bem, não ando desarrumado e ando cheiroso. Mas um professor gosta de usar exemplos e o meu nome parece que não sai da boca dele. Ele me usa muito como exemplo, outros professores me notam também, e agora eu sou **destaque na sala**. Eu acho que tem alguma coisa em mim que chama a atenção, e eu não sei o que é.
 - O que eu valorizo na vida? (o que eu não abro mão)
 - O que eu mudei neste ano, e o que eu ainda quero mudar?
 - Quando eu estava "quebrado", o que eu achava que me faltava? Isso era verdade?
