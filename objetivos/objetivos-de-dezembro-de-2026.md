@@ -36,7 +36,7 @@ destaque: sim
 
 - ⬜ Meu aplicativo (Triunfo Fitness): publicar em janeiro ou fevereiro.
 - ⬜ Chegar a, no mínimo, 100 usuários usando o app: ver uma coisa que eu criei sendo útil de verdade.
-- ⬜ Oferecer o app para umas 10 pessoas primeiro: o Pato, o Eduardo Aracati (que está no projeto), o Diego, o "Gordinho Maniçoba" e as pessoas da academia onde eu malho. É o que mais me dá medo e a minha maior curiosidade de 2027.
+- ⬜ Oferecer o app para umas 10 pessoas primeiro: o Pato, o Eduardo Aracati (que está no projeto), o Diego, o "Gordinho Maniçoba" e as pessoas da academia onde eu malho. Pedir um feedback sincero deles, para o app evoluir. É o que mais me dá medo e a minha maior curiosidade de 2027.
 - ⬜ Começar a trabalhar no dia 6 de janeiro (se Deus quiser).
 - ⬜ Entrevista e emprego de janeiro; trabalhos do Sebrae. (Detalhes no arquivo `proximos-passos.md`.)
 

@@ -98,6 +98,7 @@ _(Isso talvez vire outro artigo depois; por enquanto fica aqui.)_
 - Quando ele estiver publicado, eu quero **ver pessoas utilizando**. Se tiver, no mínimo, uns **100 usuários**, eu vou ficar muito feliz.
 - Ver uma coisa que eu criei sendo **usada de verdade**, sendo **útil para as pessoas**. Eu ficaria bem feliz.
 - **Como chegar nas primeiras pessoas:** eu realmente não sei para quem eu mandaria o app primeiro. Mas eu conheço alguns: o **Pato**, o **Eduardo Aracati** (que está no projeto, então vai usar obrigatoriamente), o **Diego**, o **"Gordinho Maniçoba"** e um cara da academia onde eu malho. Eu também posso oferecer para as pessoas da academia. Eu consigo oferecer para umas **10 pessoas**.
+- **O que eu quero deles:** um **feedback sincero** sobre o aplicativo, para a gente poder evoluir.
 
 - _Pergunta aberta: o que eu sou, sem dinheiro? (Veja também [O que eu procuro numa pessoa](o-que-eu-procuro-numa-pessoa.md) e [Status social](status-social.md).)_
 
