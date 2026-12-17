@@ -37,6 +37,7 @@ _Uma pergunta de cada vez, no meu tempo._
 - Dessas coisas, qual delas eu sinto que é **realmente minha** (e não só o que eu mostrava)?
 - O que a Flávia me disse, com as palavras dela, que ela gostava em mim?
 - O que os meus amigos (o Abner, o Arthur, a Yasmin) dizem que é bom em mim?
+  - Os meus amigos dizem que eu sou uma pessoa **muito inteligente**, muito mesmo. Também dizem que eu sou **bonito** e que eu **sei conversar**. Eles me chamam de "playboy", porque eu me arrumo bem. O que eles mais elogiam: a minha **inteligência**, o meu **estilo** e o **jeito que eu falo**.
 - O que eu faço bem, mesmo em dias ruins?
 - O que eu valorizo na vida? (o que eu não abro mão)
 - O que eu mudei neste ano, e o que eu ainda quero mudar?
