@@ -89,6 +89,9 @@ _(Isso talvez vire outro artigo depois; por enquanto fica aqui.)_
 - Eu achei bem legal e interessante o trabalho deles: investigar crimes.
 - Não é um trabalho tão perigoso quanto o da militar, por exemplo. É mais na parte de **inteligência**.
 - Eu vejo também uma oportunidade de trabalhar com **TI** dentro da Polícia Civil.
+- **O que me atraía em TI:** programar. Mas hoje eu não tenho mais tanto tesão em programar, depois da chegada da inteligência artificial.
+- **O que eu quero agora:** algo que me exija mais do meu cérebro: resolver casos, "resolver games". Eu acho que seria bem interessante.
+- **Sobre desenvolver:** eu não quero mais desenvolver nada em TI. Eu acho que o tempo de desenvolvimento já passou. O meu aplicativo é o meu **último projeto de desenvolvimento**. Eu não pretendo desenvolver nenhum sistema na Polícia Civil, mas, se aparecer, talvez eu desenvolva por hobby.
 
 - _Pergunta aberta: o que eu sou, sem dinheiro? (Veja também [O que eu procuro numa pessoa](o-que-eu-procuro-numa-pessoa.md) e [Status social](status-social.md).)_
 

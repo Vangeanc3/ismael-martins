@@ -7,6 +7,7 @@
 
 - Meu aniversário é 8 de junho.
 - Comecei a me interessar por programação em 2021, num curso do Banco do Pará.
+- Hoje eu não tenho mais tanto tesão em programar (por causa da inteligência artificial). O meu aplicativo é o meu último projeto de desenvolvimento. Eu quero algo que exija mais do meu cérebro, como investigar e resolver casos na Polícia Civil.
 
 ## O que é importante para mim
 
