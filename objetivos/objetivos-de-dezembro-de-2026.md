@@ -35,6 +35,8 @@ destaque: sim
 - ⬜ Chegar a, no mínimo, R$ 10 mil por mês, todo mês certinho (a minha ideia de segurança; é como o salário da Polícia Civil no Pará).
 
 - ⬜ Meu aplicativo (Triunfo Fitness): publicar em janeiro ou fevereiro.
+  - **Situação (17 de dezembro):** o app está quase pronto. Só falta publicar nas lojas de aplicativos. Estou esperando um parceiro me passar as contas das lojas. Eu já pedi e ele não passou (ou está sem tempo, eu não sei). _(Nome do parceiro: ainda a confirmar.)_
+  - **Os 100 usuários e o feedback abaixo são para janeiro**, depois que o app for publicado. A gente só vê isso no futuro.
 - ⬜ Chegar a, no mínimo, 100 usuários usando o app: ver uma coisa que eu criei sendo útil de verdade.
 - ⬜ Oferecer o app para umas 10 pessoas primeiro: o Pato, o Eduardo Aracati (que está no projeto), o Diego, o "Gordinho Maniçoba" e as pessoas da academia onde eu malho. Pedir um feedback sincero deles, para o app evoluir. É o que mais me dá medo e a minha maior curiosidade de 2027.
 - ⬜ Começar a trabalhar no dia 6 de janeiro (se Deus quiser).

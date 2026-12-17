@@ -7,6 +7,7 @@
 - Escolher entre dois empregos CLT que começam em janeiro: um com salário de R$ 3.500 e outro de R$ 5.000 mais benefícios. (Eu estou entre os dois.)
 - Lançar o aplicativo **Triunfo Fitness**, que eu estou desenvolvendo, em janeiro.
 - Publicar o meu aplicativo em janeiro ou fevereiro.
+  - O app está quase pronto: só falta publicar nas lojas. Eu estou esperando um parceiro liberar as contas das lojas (eu já pedi, e ele ainda não passou).
 - Começar os trabalhos do Sebrae e fazer a entrevista de um dos empregos de janeiro.
 - Fazer o curso preparatório para a Polícia Civil.
 - Ir à academia e seguir uma dieta.
