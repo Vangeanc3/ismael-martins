@@ -19,6 +19,7 @@ destaque: sim
 ## Saúde
 
 - ⬜ Chegar num peso legal. (Eu falei de 80 quilos, e depois disse "chegar num peso legal".)
+- ⬜ Agendar consulta com o otorrino (19 de dezembro) para a receita do "Gazer".
 - ⬜ Fazer os exames que ainda faltam e saber como estão a minha garganta e o meu estômago.
 - ⬜ Concluir a minha saúde (cuidar do que falta).
 - ⬜ Psicólogo: agendar para quarta-feira, com a minha psicóloga antiga (a última sessão foi com a psicóloga errada). Veja [O que levar para a psicóloga](../dicas/o-que-levar-para-a-psicologa.md).
