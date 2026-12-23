@@ -15,17 +15,23 @@ destaque: sim
 <div class="num alerta"><small>Dívida Nubank</small><b>Futuro</b><span>2 empréstimos, PJ e PF</span></div>
 </div>
 
-<div class="barra"><div class="c1" style="width:32.5%">R$ 1.300</div><div class="c2" style="width:20%">R$ 800</div><div class="c3" style="width:30%">R$ 1.200</div><div class="c4" style="width:17.5%">R$ 700</div></div>
+<div class="barra"><div class="c3" style="width:50%">Investimento · R$ 2.000</div><div class="c1" style="width:50%">Gastos · R$ 2.000</div></div>
 <ul class="legenda">
-<li><i class="c1"></i>Gastos do mês (transporte, suplementos, Projetivo da Triunfo, Elite, academia)<b>R$ 1.300</b></li>
-<li><i class="c2"></i>Compras à vista (carteira, computador, celular, piano)<b>R$ 800</b></li>
-<li><i class="c3"></i>Guardar para a moto 🏍️<b>R$ 1.200</b></li>
-<li><i class="c4"></i>Lazer (de R$ 600 a R$ 800)<b>R$ 700</b></li>
+<li><i class="c3"></i><span><b style="margin:0">Investimento (metade)</b> · daqui sai a moto 🏍️</span><b>R$ 2.000</b></li>
+<li><i class="c1"></i><span><b style="margin:0">Gastos (metade)</b> · tudo cabe aqui: gastos do mês, lazer e compras à vista</span><b>R$ 2.000</b></li>
 </ul>
+
+**Dentro dos R$ 2.000 de gastos (proposta, vou ajustar quando souber o transporte):**
+
+<div class="painel">
+<div class="num"><small>Gastos do mês</small><b>~R$ 800</b><span>transporte, suplementos, Triunfo, Elite, academia</span></div>
+<div class="num"><small>Lazer</small><b>~R$ 600</b><span>se eu tiver tempo</span></div>
+<div class="num"><small>Compras à vista</small><b>~R$ 600</b><span>o que sobrar vai para cá</span></div>
+</div>
 
 ## 🏍️ A moto · O foco agora
 
-- Os **R$ 1.200 por mês** (e depois mais R$ 800, quando acabarem as compras) vão para uma conta separada, só para a moto (pode ser uma caixinha do Nubank ou um CDB com liquidez diária, que rende um pouco enquanto guardo).
+- **Metade do salário (R$ 2.000 por mês) vai para investimento.** É desse dinheiro que sai a moto. Fica numa conta separada (pode ser uma caixinha do Nubank ou um CDB com liquidez diária, que rende enquanto guardo).
 - Ainda falta definir: **qual moto** e **quanto custa**. Com isso dá para saber em quantos meses eu compro.
 - Lembrete: para pilotar, também preciso **tirar a carteira** (A). Já está nas minhas metas de 2027.
 
@@ -38,23 +44,22 @@ destaque: sim
   - **Projetivo da Triunfo:** vai ser um investimento em mim, com um gasto todo mês.
   - **Lazer:** uns **R$ 600 a R$ 800** por mês. Isso se eu tiver tempo para lazer.
 - **Compras de uma vez só** (veja o cartão Compras): carteira de motorista, consertar o computador, celular novo (o meu está quase morrendo) e um piano.
-- **Regra:** nada pode passar do orçamento.
+- **Regra:** metade do salário é investimento e metade é gasto. Gastos do mês, lazer e compras: tudo tem que caber nos **R$ 2.000**.
 
 ## 🛒 Compras · Carteira, computador, celular e piano
 
 **Regra:** eu vou juntando o dinheiro e pago **à vista, numa lapada só**. Uma compra de cada vez, nesta ordem de prioridade:
 
 <div class="painel">
-<div class="num"><small>1. Carteira de motorista</small><b>R$ 2.000</b><span>pronta em uns 2 meses e meio</span></div>
-<div class="num"><small>2. Consertar o computador</small><b>R$ 2.000</b><span>pronto em uns 5 meses</span></div>
-<div class="num"><small>3. Celular novo (iPhone)</small><b>R$ 5.000</b><span>pronto em uns 11 meses</span></div>
+<div class="num"><small>1. Carteira de motorista</small><b>R$ 2.000</b><span>pronta em uns 3 meses e meio</span></div>
+<div class="num"><small>2. Consertar o computador</small><b>R$ 2.000</b><span>pronto em uns 7 meses</span></div>
+<div class="num"><small>3. Celular novo (iPhone)</small><b>R$ 5.000</b><span>pronto em uns 15 meses</span></div>
 <div class="num"><small>4. Piano</small><b>?</b><span>valor a ver</span></div>
 </div>
 
-- Os **R$ 800 por mês** de compras vão para uma caixinha separada.
+- As compras saem dos **R$ 2.000 de gastos**, nunca do investimento. Com uns **R$ 600 por mês** para compras, os prazos ficam como nos cartões acima. Se eu gastar menos no mês, sobra mais e as compras saem antes.
 - Juntou o valor da compra da vez, eu pago à vista e começo a juntar para a próxima.
 - As três primeiras somam **R$ 9.000**, mais o piano. Os valores são o que eu acho; vou confirmar os preços.
-- Quando as compras acabarem, esses R$ 800 passam a ir para a moto.
 
 ## 🏠 Depois de 3 meses · Ar-condicionado e reforma
 
@@ -142,7 +147,7 @@ Com esses papéis, um defensor ou advogado vê se os juros estão acima da médi
 - ⬜ Descobrir quanto vou gastar de transporte por mês (ainda não sei).
 - ⬜ Ver o preço do Projetivo da Triunfo e dos suplementos.
 - ⬜ Confirmar o preço da carteira, do conserto do computador, do iPhone e do piano.
-- ⬜ Anotar os meus gastos fixos de verdade (para ver se cabem nos R$ 1.300).
+- ⬜ Anotar os meus gastos fixos de verdade (para ver se cabem nos R$ 2.000 de gastos).
 - ⬜ Ver o primeiro contracheque e acertar os números.
 
 Veja também: [Minha rotina](rotina.md).
