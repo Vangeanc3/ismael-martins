@@ -111,20 +111,29 @@ th,td{padding:.6rem .9rem;text-align:left;border-bottom:1px solid var(--bd)}th{f
 .painel{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1.5rem 0}
 .num{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:1rem 1.1rem;box-shadow:var(--sh)}
 .num small{display:block;font:600 .75rem 'Inter',sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
-.num b{display:block;font:600 1.6rem 'Fraunces',serif;color:var(--fg);margin:.2rem 0}.num span{font-size:.85rem;color:var(--mut)}
+.num b{display:block;font:600 1.4rem 'Fraunces',serif;white-space:nowrap;color:var(--fg);margin:.2rem 0}.num span{font-size:.85rem;color:var(--mut)}
 .num.alerta b{color:var(--ac)}
 .barra{display:flex;height:46px;border-radius:14px;overflow:hidden;margin:1.4rem 0 .6rem;box-shadow:var(--sh)}
 .barra div{display:flex;align-items:center;justify-content:center;color:#fff;font:600 .85rem 'Inter',sans-serif}
 .c1{background:#5b7f6e}.c2{background:#c2542d}.c3{background:#d99a3d}.c4{background:#7a6aa8}
 .legenda{display:grid;gap:.5rem;margin:.4rem 0 1.6rem;padding:0;list-style:none}
 .legenda li{display:flex;align-items:center;gap:.6rem;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:.55rem .9rem}
-.legenda i{width:14px;height:14px;border-radius:4px;flex:none}.legenda b{margin-left:auto;font-family:'Inter',sans-serif}
+.legenda i{width:14px;height:14px;border-radius:4px;flex:none}.legenda b{margin-left:auto;font-family:'Inter',sans-serif;white-space:nowrap}
 .dia{display:grid;gap:.5rem;margin:1.4rem 0}
 .bloco{display:grid;grid-template-columns:6.5rem 1fr;gap:.9rem;align-items:center;background:var(--card);border:1px solid var(--bd);border-left:6px solid var(--c,var(--ac));border-radius:12px;padding:.7rem 1rem}
 .bloco small{font:600 .85rem 'Inter',sans-serif;color:var(--mut)}.bloco b{font-weight:600}
 .semana{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem;margin:1.4rem 0}
 .semana div{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:1rem 1.1rem}
 .semana h4{margin:0 0 .4rem;font-family:'Fraunces',serif}.semana p{margin:.2rem 0;font-size:.95rem}
+.cartoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.9rem;margin:2rem 0}
+.cartao{background:var(--card);border:1px solid var(--bd);border-radius:18px;box-shadow:var(--sh);transition:border-color .2s,transform .2s}
+.cartao:hover{border-color:var(--ac);transform:translateY(-2px)}
+.cartao summary{list-style:none;cursor:pointer;padding:1.1rem 2.6rem 1.1rem 1.2rem;position:relative;display:block}
+.cartao summary::-webkit-details-marker{display:none}
+.cartao summary b{display:block;font:600 1.15rem 'Fraunces',serif}.cartao summary small{display:block;color:var(--mut);font-size:.9rem;margin-top:.25rem}
+.cartao summary i{position:absolute;right:1rem;top:1rem;font:600 1.3rem 'Inter',sans-serif;font-style:normal;color:var(--ac);transition:transform .2s}
+.cartao[open]{grid-column:1/-1;transform:none;border-color:var(--ac)}.cartao[open] summary i{transform:rotate(45deg)}
+.cartao .dentro{padding:0 1.3rem 1.2rem;border-top:1px solid var(--bd)}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:3rem 1rem}
 .aviso{background:var(--ac);color:#fff;text-align:center;font:600 .8rem 'Inter',sans-serif;padding:.4rem}
 """
@@ -202,6 +211,18 @@ def cabecalho(titulo, sub="", voltar=None):
     s = f"<p>{esc(sub)}</p>" if sub else ""
     return f'<div class="cab"><div class="wrap">{v}<h1>{esc(titulo)}</h1>{s}</div></div>'
 
+def cartoes(corpo):
+    """Transforma cada <h2> em um cartão clicável (abre e fecha)."""
+    partes = re.split(r'(?=<h2)', corpo)
+    topo, cards = partes[0], []
+    for p in partes[1:]:
+        m = re.match(r'<h2[^>]*>(.*?)</h2>(.*)', p, re.S)
+        if not m: topo += p; continue
+        titulo, sub = (m.group(1).split(" · ", 1) + [""])[:2]
+        cards.append(f'<details class="cartao"><summary><b>{titulo}</b><small>{sub}</small><i>+</i></summary><div class="dentro">{m.group(2)}</div></details>')
+    return topo + '<div class="cartoes">' + "".join(cards) + '</div>'
+
+
 def linha_do_tempo(corpo):
     """Transforma os <h3> da seção 'Linha do tempo' em cartões numa linha vertical."""
     m = re.search(r'(<h2[^>]*>Linha do tempo</h2>)(.*?)(?=<h2|\Z)', corpo, re.S)
@@ -258,6 +279,7 @@ def main():
             destino.parent.mkdir(parents=True, exist_ok=True)
             corpo = render(texto)
             if meta.get("tipo") == "linha": corpo = linha_do_tempo(corpo)
+            if meta.get("tipo") == "cartoes": corpo = cartoes(corpo)
             d = data_bonita(p.name)
             destino.write_text(pagina(titulo, cabecalho(titulo, desc(meta, d), (f"./", f"Diário de {ano}")) + f'<div class="wrap"><article>{proteger(meta, corpo)}</article></div>', 2), encoding="utf-8")
             item = (p.stem + ".html", titulo, desc(meta), d)
@@ -296,6 +318,7 @@ def main():
             meta, texto, titulo = ler(p)
             corpo = render(texto)
             if meta.get("tipo") == "linha": corpo = linha_do_tempo(corpo)
+            if meta.get("tipo") == "cartoes": corpo = cartoes(corpo)
             rel = p.relative_to(RAIZ / pasta)
             destino = SAIDA / pasta / rel.with_suffix(".html")
             destino.parent.mkdir(parents=True, exist_ok=True)
