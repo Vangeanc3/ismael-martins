@@ -14,6 +14,7 @@ Escrito para eu mesmo ler, hoje e daqui a muitos anos.
 | [`historias/`](historias/) | Histórias da minha vida contadas com detalhe. |
 | [`dicas/`](dicas/) | Dicas para mim mesmo: relacionamentos, o que fazer e o que não fazer. Comece por [quando-eu-estiver-mal](dicas/quando-eu-estiver-mal.md). Também: [o que falar com uma garota](dicas/o-que-falar-num-encontro.md). |
 | [`objetivos/`](objetivos/) | O que eu quero conquistar. Depois eu marco se consegui ou não. |
+| [`organizacao/`](organizacao/) | Dinheiro e rotina: como eu me organizo. |
 | [`proximos-passos.md`](proximos-passos.md) | Para onde eu quero ir agora. |
 | [`sobre-mim.md`](sobre-mim.md) | Quem eu sou, em resumo. A IA lê isso para saber como me ajudar. |
 

@@ -40,7 +40,7 @@ destaque: sim
   - **Os 100 usuários e o feedback abaixo são para janeiro**, depois que o app for publicado. A gente só vê isso no futuro.
 - ⬜ Chegar a, no mínimo, 100 usuários usando o app: ver uma coisa que eu criei sendo útil de verdade.
 - ⬜ Oferecer o app para umas 10 pessoas primeiro: o Pato, o Eduardo Aracati (que está no projeto), o Diego, o "Gordinho Maniçoba" e as pessoas da academia onde eu malho. Pedir um feedback sincero deles, para o app evoluir. É o que mais me dá medo e a minha maior curiosidade de 2027.
-- ⬜ Começar a trabalhar no dia 6 de janeiro (se Deus quiser).
+- ⬜ Começar a trabalhar na Agropalma no dia 4 de janeiro (se Deus quiser). Antes era 6 de janeiro; mudou. Veja [Minha rotina](../organizacao/rotina.md) e [Minhas finanças](../organizacao/financas.md).
 - ⬜ Entrevista e emprego de janeiro; trabalhos do Sebrae. (Detalhes no arquivo `proximos-passos.md`.)
 
 ## Roteiro de feedback do app (para as 10 primeiras pessoas)

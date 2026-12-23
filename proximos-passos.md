@@ -43,3 +43,7 @@ _Falta eu dizer os horários do futebol e de cada coisa, quando eu souber._
 
 - Quando eu conseguir emprego: comprar um piano, aprender a tocar bem e postar vídeos no Instagram.
 
+
+## Organização (dinheiro e rotina)
+
+- A partir de 4 de janeiro de 2027 eu trabalho na Agropalma. A proposta de rotina e de finanças está em `organizacao/rotina.md` e `organizacao/financas.md`.
