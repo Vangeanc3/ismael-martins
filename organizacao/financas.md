@@ -17,8 +17,8 @@ destaque: sim
 
 <div class="barra"><div class="c1" style="width:32.5%">R$ 1.300</div><div class="c2" style="width:20%">R$ 800</div><div class="c3" style="width:30%">R$ 1.200</div><div class="c4" style="width:17.5%">R$ 700</div></div>
 <ul class="legenda">
-<li><i class="c1"></i>Gastos do mês (transporte, suplementos, Projetivo da Triunfo, Elite, academia, celular)<b>R$ 1.300</b></li>
-<li><i class="c2"></i>Compras que eu preciso (celular novo, consertar o computador, carteira de motorista)<b>R$ 800</b></li>
+<li><i class="c1"></i>Gastos do mês (transporte, suplementos, Projetivo da Triunfo, Elite, academia)<b>R$ 1.300</b></li>
+<li><i class="c2"></i>Compras que eu preciso (total de R$ 9.000)<b>R$ 800</b></li>
 <li><i class="c3"></i>Guardar para a moto 🏍️<b>R$ 1.200</b></li>
 <li><i class="c4"></i>Lazer (de R$ 600 a R$ 800)<b>R$ 700</b></li>
 </ul>
@@ -45,11 +45,25 @@ destaque: sim
   - **Tirar a carteira de motorista.**
 - **Regra:** nada pode passar do orçamento.
 
-## Como as compras cabem no orçamento
+## As compras que eu preciso fazer
 
-- Os **R$ 800 por mês** de "compras que eu preciso" vão para uma caixinha separada.
-- Ordem proposta: **1) celular** (está morrendo), **2) carteira de motorista** (preciso para a moto), **3) computador**.
-- Quando as três compras acabarem, esses R$ 800 passam a ir para a moto.
+<div class="painel">
+<div class="num"><small>1. Celular novo</small><b>R$ 5.000</b><span>um iPhone novo (vou ver o preço)</span></div>
+<div class="num"><small>2. Carteira de motorista</small><b>R$ 2.000</b><span>valor que eu acho</span></div>
+<div class="num"><small>3. Consertar o computador</small><b>R$ 2.000</b><span>valor que eu acho</span></div>
+<div class="num alerta"><small>Total</small><b>R$ 9.000</b><span>~11 meses com R$ 800/mês</span></div>
+</div>
+
+- Os **R$ 800 por mês** de compras vão para uma caixinha separada.
+- Com R$ 800 por mês: o celular sai em uns **6 meses**, a carteira em mais **2 meses e meio** e o computador em mais **2 meses e meio**. Tudo em uns **11 meses**.
+- Quando as compras acabarem, esses R$ 800 passam a ir para a moto.
+
+## Depois de 3 meses (quando eu tiver estabilidade no emprego)
+
+*Só depois, sem pressa. Ainda sem valor.*
+
+- ⬜ **Ar-condicionado** aqui em casa.
+- ⬜ **Reformar a minha casa.**
 
 O vale alimentação (R$ 450) fica só para comida.
 
@@ -124,7 +138,8 @@ Com esses papéis, um defensor ou advogado vê se os juros estão acima da médi
 - ⬜ Abrir a conta ou caixinha só para a moto.
 - ⬜ (Futuro) Juntar contratos, comprovantes e extrato dos dois empréstimos.
 - ⬜ Descobrir quanto vou gastar de transporte por mês (ainda não sei).
-- ⬜ Ver o preço do Projetivo da Triunfo, dos suplementos, do celular, do conserto do computador e da carteira.
+- ⬜ Ver o preço do Projetivo da Triunfo e dos suplementos.
+- ⬜ Confirmar o preço do iPhone, da carteira e do conserto do computador.
 - ⬜ Anotar os meus gastos fixos de verdade (para ver se cabem nos R$ 1.300).
 - ⬜ Ver o primeiro contracheque e acertar os números.
 
