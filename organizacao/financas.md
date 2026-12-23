@@ -15,11 +15,14 @@ destaque: sim
 <div class="num alerta"><small>Dívida Nubank</small><b>Futuro</b><span>2 empréstimos, PJ e PF</span></div>
 </div>
 
-> **A ideia:** eu vivo **como se ganhasse R$ 2.000 por mês**. Os outros R$ 2.000 ficam guardados na reserva.
+> **A ideia:** eu vivo **como se ganhasse R$ 2.000 por mês**. Os outros R$ 2.000 vão para dois lugares: **R$ 1.000 para investimento** e **R$ 1.000 para a reserva de emergência**.
+>
+> **Sobrou?** O que eu não gastar dos R$ 2.000, quando cair o próximo salário, vai para a **reserva de emergência**. E assim vai indo.
 
-<div class="barra"><div class="c3" style="width:50%">Reserva · R$ 2.000</div><div class="c1" style="width:50%">Gastos · R$ 2.000</div></div>
+<div class="barra"><div class="c3" style="width:25%">Investimento · R$ 1.000</div><div class="c4" style="width:25%">Reserva · R$ 1.000</div><div class="c1" style="width:50%">Gastos · R$ 2.000</div></div>
 <ul class="legenda">
-<li><i class="c3"></i><span><b style="margin:0">Reserva e investimento (metade)</b> · não mexo; daqui sai a moto 🏍️</span><b>R$ 2.000</b></li>
+<li><i class="c3"></i><span><b style="margin:0">Investimento</b> · para crescer; daqui sai a moto 🏍️</span><b>R$ 1.000</b></li>
+<li><i class="c4"></i><span><b style="margin:0">Reserva de emergência</b> · para imprevistos, mais o que sobrar do mês</span><b>R$ 1.000 + sobra</b></li>
 <li><i class="c1"></i><span><b style="margin:0">Gastos (metade)</b> · tudo cabe aqui: gastos do mês, lazer e compras à vista</span><b>R$ 2.000</b></li>
 </ul>
 
@@ -28,12 +31,14 @@ destaque: sim
 <div class="painel">
 <div class="num"><small>Gastos do mês</small><b>~R$ 800</b><span>transporte, suplementos, Triunfo, Elite, academia</span></div>
 <div class="num"><small>Lazer</small><b>~R$ 600</b><span>se eu tiver tempo</span></div>
-<div class="num"><small>Compras à vista</small><b>~R$ 600</b><span>o que sobrar vai para cá</span></div>
+<div class="num"><small>Compras à vista</small><b>~R$ 600</b><span>juntando para a compra da vez</span></div>
 </div>
 
 ## 🏍️ A moto · O foco agora
 
-- **Metade do salário (R$ 2.000 por mês) vai para investimento.** É desse dinheiro que sai a moto. Fica numa conta separada (pode ser uma caixinha do Nubank ou um CDB com liquidez diária, que rende enquanto guardo).
+- **R$ 1.000 por mês vão para investimento.** É desse dinheiro que sai a moto.
+- **R$ 1.000 por mês vão para a reserva de emergência**, mais o que sobrar dos gastos. A reserva é só para imprevistos: fica numa caixinha do Nubank ou num CDB com liquidez diária, para eu poder tirar na hora.
+- O investimento pode ficar num lugar que rende mais (Tesouro Selic, CDB), porque eu não vou precisar dele de repente.
 - Ainda falta definir: **qual moto** e **quanto custa**. Com isso dá para saber em quantos meses eu compro.
 - Lembrete: para pilotar, também preciso **tirar a carteira** (A). Já está nas minhas metas de 2027.
 
@@ -59,7 +64,7 @@ destaque: sim
 <div class="num"><small>4. Piano</small><b>?</b><span>valor a ver</span></div>
 </div>
 
-- As compras saem dos **R$ 2.000 de gastos**, nunca do investimento. Com uns **R$ 600 por mês** para compras, os prazos ficam como nos cartões acima. Se eu gastar menos no mês, sobra mais e as compras saem antes.
+- As compras saem dos **R$ 2.000 de gastos**, nunca do investimento. Com uns **R$ 600 por mês** para compras, os prazos ficam como nos cartões acima. O que sobrar no fim do mês vai para a reserva de emergência.
 - Juntou o valor da compra da vez, eu pago à vista e começo a juntar para a próxima.
 - As três primeiras somam **R$ 9.000**, mais o piano. Os valores são o que eu acho; vou confirmar os preços.
 
