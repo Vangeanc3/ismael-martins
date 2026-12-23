@@ -46,6 +46,13 @@ destaque: sim
 
 ## 🪪 Carteira de motorista · Prioridade 1: como tirar em Belém
 
+**O que eu já fiz:**
+
+- Já dei entrada em algumas coisas.
+- Fiz as **aulas teóricas pela Foca**.
+- Acho que já **comprei as aulas práticas** (preciso confirmar).
+- Faltam algumas coisinhas. Vou me informar melhor nas próximas semanas. **Não é o foco agora.**
+
 **Quando eu vou ver:** segunda 28, terça 29 ou quarta 30 de dezembro (dia 24 e 25 é Natal, 26 e 27 é fim de semana, 31 é Ano Novo).
 
 **Como funciona hoje (pesquisado em 23/12/2026):**
