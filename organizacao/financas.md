@@ -15,11 +15,12 @@ destaque: sim
 <div class="num alerta"><small>Dívida Nubank</small><b>2 empréstimos</b><span>PJ e PF, R$ 10 mil cada · fica para o futuro</span></div>
 </div>
 
-<div class="barra"><div class="c1" style="width:50%">50%</div><div class="c3" style="width:40%">40%</div><div class="c4" style="width:10%">10%</div></div>
+<div class="barra"><div class="c1" style="width:32.5%">R$ 1.300</div><div class="c2" style="width:20%">R$ 800</div><div class="c3" style="width:30%">R$ 1.200</div><div class="c4" style="width:17.5%">R$ 700</div></div>
 <ul class="legenda">
-<li><i class="c1"></i>Gastos do mês (casa, transporte, celular, academia, Elite)<b>R$ 2.000</b></li>
-<li><i class="c3"></i>Guardar para a moto 🏍️<b>R$ 1.600</b></li>
-<li><i class="c4"></i>Lazer (sair, roupa, presentes)<b>R$ 400</b></li>
+<li><i class="c1"></i>Gastos do mês (transporte, suplementos, Projetivo da Triunfo, Elite, academia, celular)<b>R$ 1.300</b></li>
+<li><i class="c2"></i>Compras que eu preciso (celular novo, consertar o computador, carteira de motorista)<b>R$ 800</b></li>
+<li><i class="c3"></i>Guardar para a moto 🏍️<b>R$ 1.200</b></li>
+<li><i class="c4"></i>Lazer (de R$ 600 a R$ 800)<b>R$ 700</b></li>
 </ul>
 
 ## O que eu sei hoje
@@ -29,6 +30,26 @@ destaque: sim
 - **Depois dos descontos:** acho que fica em **uns R$ 4.000 e pouco** líquido.
 - **Dívida:** entre **R$ 10 mil e R$ 15 mil** no Nubank (o que falta pagar). São dois empréstimos de R$ 10 mil: um na minha conta **PJ** e outro na minha conta **pessoa física**. Eu adiantei algumas parcelas.
 - **Quero:** investir uma parte do que ganho.
+
+## Meus gastos (contado em 23/12)
+
+- **Hoje eu não tenho gasto nenhum.** Como vou trabalhar longe, os gastos vão aumentar.
+- **Todo mês:**
+  - **Transporte:** acho que vai ser um gasto grande. Ainda não sei quanto.
+  - **Suplementos** de saúde.
+  - **Projetivo da Triunfo:** vai ser um investimento em mim, com um gasto todo mês.
+  - **Lazer:** uns **R$ 600 a R$ 800** por mês. Isso se eu tiver tempo para lazer.
+- **Compras de uma vez só:**
+  - **Celular novo:** o meu está quase morrendo.
+  - **Consertar o computador.**
+  - **Tirar a carteira de motorista.**
+- **Regra:** nada pode passar do orçamento.
+
+## Como as compras cabem no orçamento
+
+- Os **R$ 800 por mês** de "compras que eu preciso" vão para uma caixinha separada.
+- Ordem proposta: **1) celular** (está morrendo), **2) carteira de motorista** (preciso para a moto), **3) computador**.
+- Quando as três compras acabarem, esses R$ 800 passam a ir para a moto.
 
 O vale alimentação (R$ 450) fica só para comida.
 
@@ -93,7 +114,7 @@ Com esses papéis, um defensor ou advogado vê se os juros estão acima da médi
 
 ## O foco agora: a moto 🏍️
 
-- Os **R$ 1.600 por mês** vão para uma conta separada, só para a moto (pode ser uma caixinha do Nubank ou um CDB com liquidez diária, que rende um pouco enquanto guardo).
+- Os **R$ 1.200 por mês** (e depois mais R$ 800, quando acabarem as compras) vão para uma conta separada, só para a moto (pode ser uma caixinha do Nubank ou um CDB com liquidez diária, que rende um pouco enquanto guardo).
 - Ainda falta definir: **qual moto** e **quanto custa**. Com isso dá para saber em quantos meses eu compro.
 - Lembrete: para pilotar, também preciso **tirar a carteira** (A). Já está nas minhas metas de 2027.
 
@@ -103,7 +124,8 @@ Com esses papéis, um defensor ou advogado vê se os juros estão acima da médi
 - ⬜ Abrir a conta ou caixinha só para a moto.
 - ⬜ (Futuro) Juntar contratos, comprovantes e extrato dos dois empréstimos.
 - ⬜ Descobrir quanto vou gastar de transporte por mês (ainda não sei).
-- ⬜ Anotar os meus gastos fixos de verdade (para ver se cabem nos R$ 2.000).
+- ⬜ Ver o preço do Projetivo da Triunfo, dos suplementos, do celular, do conserto do computador e da carteira.
+- ⬜ Anotar os meus gastos fixos de verdade (para ver se cabem nos R$ 1.300).
 - ⬜ Ver o primeiro contracheque e acertar os números.
 
 Veja também: [Minha rotina](rotina.md).
