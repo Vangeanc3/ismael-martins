@@ -18,7 +18,7 @@ destaque: sim
 <div class="barra"><div class="c1" style="width:32.5%">R$ 1.300</div><div class="c2" style="width:20%">R$ 800</div><div class="c3" style="width:30%">R$ 1.200</div><div class="c4" style="width:17.5%">R$ 700</div></div>
 <ul class="legenda">
 <li><i class="c1"></i>Gastos do mês (transporte, suplementos, Projetivo da Triunfo, Elite, academia)<b>R$ 1.300</b></li>
-<li><i class="c2"></i>Compras que eu preciso (total de R$ 9.000)<b>R$ 800</b></li>
+<li><i class="c2"></i>Compras à vista (carteira, computador, celular, piano)<b>R$ 800</b></li>
 <li><i class="c3"></i>Guardar para a moto 🏍️<b>R$ 1.200</b></li>
 <li><i class="c4"></i>Lazer (de R$ 600 a R$ 800)<b>R$ 700</b></li>
 </ul>
@@ -37,23 +37,23 @@ destaque: sim
   - **Suplementos** de saúde.
   - **Projetivo da Triunfo:** vai ser um investimento em mim, com um gasto todo mês.
   - **Lazer:** uns **R$ 600 a R$ 800** por mês. Isso se eu tiver tempo para lazer.
-- **Compras de uma vez só:**
-  - **Celular novo:** o meu está quase morrendo.
-  - **Consertar o computador.**
-  - **Tirar a carteira de motorista.**
+- **Compras de uma vez só** (veja o cartão Compras): carteira de motorista, consertar o computador, celular novo (o meu está quase morrendo) e um piano.
 - **Regra:** nada pode passar do orçamento.
 
-## 🛒 Compras · Celular, carteira e computador: R$ 9.000
+## 🛒 Compras · Carteira, computador, celular e piano
+
+**Regra:** eu vou juntando o dinheiro e pago **à vista, numa lapada só**. Uma compra de cada vez, nesta ordem de prioridade:
 
 <div class="painel">
-<div class="num"><small>1. Celular novo</small><b>R$ 5.000</b><span>um iPhone novo (vou ver o preço)</span></div>
-<div class="num"><small>2. Carteira de motorista</small><b>R$ 2.000</b><span>valor que eu acho</span></div>
-<div class="num"><small>3. Consertar o computador</small><b>R$ 2.000</b><span>valor que eu acho</span></div>
-<div class="num alerta"><small>Total</small><b>R$ 9.000</b><span>~11 meses com R$ 800/mês</span></div>
+<div class="num"><small>1. Carteira de motorista</small><b>R$ 2.000</b><span>pronta em uns 2 meses e meio</span></div>
+<div class="num"><small>2. Consertar o computador</small><b>R$ 2.000</b><span>pronto em uns 5 meses</span></div>
+<div class="num"><small>3. Celular novo (iPhone)</small><b>R$ 5.000</b><span>pronto em uns 11 meses</span></div>
+<div class="num"><small>4. Piano</small><b>?</b><span>valor a ver</span></div>
 </div>
 
 - Os **R$ 800 por mês** de compras vão para uma caixinha separada.
-- Com R$ 800 por mês: o celular sai em uns **6 meses**, a carteira em mais **2 meses e meio** e o computador em mais **2 meses e meio**. Tudo em uns **11 meses**.
+- Juntou o valor da compra da vez, eu pago à vista e começo a juntar para a próxima.
+- As três primeiras somam **R$ 9.000**, mais o piano. Os valores são o que eu acho; vou confirmar os preços.
 - Quando as compras acabarem, esses R$ 800 passam a ir para a moto.
 
 ## 🏠 Depois de 3 meses · Ar-condicionado e reforma
@@ -141,7 +141,7 @@ Com esses papéis, um defensor ou advogado vê se os juros estão acima da médi
 - ⬜ (Futuro) Juntar contratos, comprovantes e extrato dos dois empréstimos.
 - ⬜ Descobrir quanto vou gastar de transporte por mês (ainda não sei).
 - ⬜ Ver o preço do Projetivo da Triunfo e dos suplementos.
-- ⬜ Confirmar o preço do iPhone, da carteira e do conserto do computador.
+- ⬜ Confirmar o preço da carteira, do conserto do computador, do iPhone e do piano.
 - ⬜ Anotar os meus gastos fixos de verdade (para ver se cabem nos R$ 1.300).
 - ⬜ Ver o primeiro contracheque e acertar os números.
 
