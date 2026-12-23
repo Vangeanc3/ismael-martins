@@ -18,25 +18,26 @@ destaque: sim
 
 ## Proposta de dia de semana (segunda a sexta)
 
-| Hora | O quê |
-|---|---|
-| 6h às 7h | Academia |
-| 7h às 7h45 | Banho, café, ir para o trabalho |
-| 8h às 18h | Agropalma |
-| No almoço | 20 a 30 minutos de questões no aplicativo |
-| 18h às 19h | Comer alguma coisa e ir para o Elite |
-| 19h às 22h | Elite Concursos |
-| 22h às 23h | Jantar e descansar (sem estudar) |
+<div class="dia">
+<div class="bloco" style="--c:#5b7f6e"><small>6h – 7h</small><b>Academia</b></div>
+<div class="bloco" style="--c:#a0958a"><small>7h – 7h45</small><span>Banho, café, ir para o trabalho</span></div>
+<div class="bloco" style="--c:#c2542d"><small>8h – 18h</small><span><b>Agropalma</b> · no almoço, 20 a 30 min de questões no app</span></div>
+<div class="bloco" style="--c:#a0958a"><small>18h – 19h</small><span>Comer e ir para o Elite</span></div>
+<div class="bloco" style="--c:#7a6aa8"><small>19h – 22h</small><b>Elite Concursos (Polícia Civil)</b></div>
+<div class="bloco" style="--c:#d99a3d"><small>22h – 23h</small><span>Jantar e descansar (sem estudar)</span></div>
+</div>
 
 ## Proposta de fim de semana
 
-| Dia | O quê |
-|---|---|
-| Sábado de manhã | Estudo em casa (2 a 3 horas): revisar a semana e fazer questões |
-| Sábado à tarde e à noite | Livre: amigos, sair, descansar |
-| Domingo de manhã | Academia ou futebol, e organizar a semana (dinheiro e estudo) |
-| Domingo à tarde | Estudo leve (1 a 2 horas) ou simulado |
-| Domingo à noite | Livre |
+<div class="semana">
+<div><h4>Sábado</h4><p>☀️ Manhã: estudo em casa (2 a 3 h), revisar e fazer questões</p><p>🌙 Tarde e noite: livre</p></div>
+<div><h4>Domingo</h4><p>☀️ Manhã: academia ou futebol, organizar a semana</p><p>📚 Tarde: estudo leve (1 a 2 h) ou simulado</p><p>🌙 Noite: livre</p></div>
+</div>
+
+## O que eu não abro mão (23/12)
+
+- **Elite Concursos.** Não vou desistir.
+- **Academia.** É a minha saúde.
 
 ## Pontos para eu decidir
 

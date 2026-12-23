@@ -7,6 +7,21 @@ destaque: sim
 
 *Criado em 23 de dezembro de 2026. É uma proposta: vou ajustando com os números de verdade.*
 
+<div class="painel">
+<div class="num"><small>Salário bruto</small><b>R$ 5.200</b><span>CLT, Agropalma</span></div>
+<div class="num"><small>Líquido (estimado)</small><b>~R$ 4.000</b><span>depois dos descontos</span></div>
+<div class="num"><small>Vale alimentação</small><b>R$ 450</b><span>só para comida</span></div>
+<div class="num alerta"><small>Dívida Nubank</small><b>R$ 10–15 mil</b><span>valor exato a ver</span></div>
+</div>
+
+<div class="barra"><div class="c1" style="width:50%">50%</div><div class="c2" style="width:30%">30%</div><div class="c3" style="width:10%">10%</div><div class="c4" style="width:10%">10%</div></div>
+<ul class="legenda">
+<li><i class="c1"></i>Gastos do mês (casa, transporte, celular, academia, Elite)<b>R$ 2.000</b></li>
+<li><i class="c2"></i>Pagar a dívida do Nubank<b>R$ 1.200</b></li>
+<li><i class="c3"></i>Reserva / investimento<b>R$ 400</b></li>
+<li><i class="c4"></i>Lazer (sair, roupa, presentes)<b>R$ 400</b></li>
+</ul>
+
 ## O que eu sei hoje
 
 - **Trabalho:** Agropalma, a partir de 4 de janeiro de 2027.
@@ -14,15 +29,6 @@ destaque: sim
 - **Depois dos descontos:** acho que fica em **uns R$ 4.000 e pouco** líquido.
 - **Dívida:** entre **R$ 10 mil e R$ 15 mil** no Nubank.
 - **Quero:** investir uma parte do que ganho.
-
-## Proposta de divisão (com R$ 4.000 líquidos)
-
-| Para onde | % | Valor por mês |
-|---|---|---|
-| Gastos do mês (casa, transporte, celular, academia, Elite) | 50% | R$ 2.000 |
-| Pagar a dívida do Nubank | 30% | R$ 1.200 |
-| Reserva / investimento | 10% | R$ 400 |
-| Lazer (sair, roupa, presentes) | 10% | R$ 400 |
 
 O vale alimentação (R$ 450) fica só para comida.
 
@@ -37,6 +43,7 @@ O vale alimentação (R$ 450) fica só para comida.
 
 - ⬜ Ver no app do Nubank o valor exato da dívida e quanto de juros eu pago.
 - ⬜ Perguntar ao Nubank se dá para renegociar (às vezes tem desconto para quitar ou parcelar com juros menores).
+- ⬜ Descobrir quanto vou gastar de transporte por mês (ainda não sei).
 - ⬜ Anotar os meus gastos fixos de verdade (para ver se cabem nos R$ 2.000).
 - ⬜ Ver o primeiro contracheque e acertar os números.
 

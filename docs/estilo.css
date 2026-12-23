@@ -75,5 +75,25 @@ article em{color:var(--mut)}
 .cofre{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:1.6rem;margin:2rem 0;text-align:center}
 .cofre input{font:inherit;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--bd);background:var(--bg);color:var(--fg);margin:.4rem 0}
 .cofre button{border:0;cursor:pointer}.cofre .erro{color:var(--ac);min-height:1.4em;margin:.2rem 0 0;font:500 .9rem 'Inter',sans-serif}
+/* organização: tabelas, painéis e barras */
+table{width:100%;border-collapse:separate;border-spacing:0;margin:1.2rem 0;background:var(--card);border:1px solid var(--bd);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:.6rem .9rem;text-align:left;border-bottom:1px solid var(--bd)}th{font:600 .8rem 'Inter',sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);background:var(--bg2)}tr:last-child td{border-bottom:0}
+.painel{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1.5rem 0}
+.num{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:1rem 1.1rem;box-shadow:var(--sh)}
+.num small{display:block;font:600 .75rem 'Inter',sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.num b{display:block;font:600 1.6rem 'Fraunces',serif;color:var(--fg);margin:.2rem 0}.num span{font-size:.85rem;color:var(--mut)}
+.num.alerta b{color:var(--ac)}
+.barra{display:flex;height:46px;border-radius:14px;overflow:hidden;margin:1.4rem 0 .6rem;box-shadow:var(--sh)}
+.barra div{display:flex;align-items:center;justify-content:center;color:#fff;font:600 .85rem 'Inter',sans-serif}
+.c1{background:#5b7f6e}.c2{background:#c2542d}.c3{background:#d99a3d}.c4{background:#7a6aa8}
+.legenda{display:grid;gap:.5rem;margin:.4rem 0 1.6rem;padding:0;list-style:none}
+.legenda li{display:flex;align-items:center;gap:.6rem;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:.55rem .9rem}
+.legenda i{width:14px;height:14px;border-radius:4px;flex:none}.legenda b{margin-left:auto;font-family:'Inter',sans-serif}
+.dia{display:grid;gap:.5rem;margin:1.4rem 0}
+.bloco{display:grid;grid-template-columns:6.5rem 1fr;gap:.9rem;align-items:center;background:var(--card);border:1px solid var(--bd);border-left:6px solid var(--c,var(--ac));border-radius:12px;padding:.7rem 1rem}
+.bloco small{font:600 .85rem 'Inter',sans-serif;color:var(--mut)}.bloco b{font-weight:600}
+.semana{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem;margin:1.4rem 0}
+.semana div{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:1rem 1.1rem}
+.semana h4{margin:0 0 .4rem;font-family:'Fraunces',serif}.semana p{margin:.2rem 0;font-size:.95rem}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:3rem 1rem}
 .aviso{background:var(--ac);color:#fff;text-align:center;font:600 .8rem 'Inter',sans-serif;padding:.4rem}
