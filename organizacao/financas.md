@@ -19,6 +19,8 @@ destaque: sim
 >
 > **Sobrou?** O que eu não gastar dos R$ 2.000, quando cair o próximo salário, vai para a **reserva de emergência**. E assim vai indo.
 
+> **Janeiro:** eu já começo com **R$ 1.000 a mais**, de um serviço que eu fiz. *(Proposta: usar para começar a carteira de motorista.)*
+
 <div class="barra"><div class="c3" style="width:25%">Investimento · R$ 1.000</div><div class="c4" style="width:25%">Reserva · R$ 1.000</div><div class="c1" style="width:50%">Gastos · R$ 2.000</div></div>
 <ul class="legenda">
 <li><i class="c3"></i><span><b style="margin:0">Investimento</b> · para crescer; daqui sai a moto 🏍️</span><b>R$ 1.000</b></li>
@@ -42,6 +44,31 @@ destaque: sim
 - Ainda falta definir: **qual moto** e **quanto custa**. Com isso dá para saber em quantos meses eu compro.
 - Lembrete: para pilotar, também preciso **tirar a carteira** (A). Já está nas minhas metas de 2027.
 
+## 🪪 Carteira de motorista · Prioridade 1: como tirar em Belém
+
+**Quando eu vou ver:** segunda 28, terça 29 ou quarta 30 de dezembro (dia 24 e 25 é Natal, 26 e 27 é fim de semana, 31 é Ano Novo).
+
+**Como funciona hoje (pesquisado em 23/12/2026):**
+
+- A autoescola **não é mais obrigatória**. Tudo começa no app **CNH do Brasil**, entrando com a conta gov.br (nível prata ou ouro).
+- O **curso teórico é online e de graça**, no próprio app.
+- As **aulas práticas** têm mínimo de **2 horas**. Pode ser na autoescola ou com um **instrutor autônomo** credenciado no Detran-PA (uns R$ 100 a R$ 150 por aula).
+- **Exames:** médico, psicológico e toxicológico.
+- A biometria, os exames e as provas são no **Detran-PA**, em Belém.
+- Leva de **2 a 6 meses** no total.
+
+<div class="painel">
+<div class="num"><small>Taxa do Detran-PA</small><b>R$ 301</b><span>provas e emissão</span></div>
+<div class="num"><small>Exames</small><b>~R$ 310</b><span>médico, psicológico, toxicológico</span></div>
+<div class="num"><small>2 aulas práticas</small><b>~R$ 300</b><span>instrutor autônomo</span></div>
+<div class="num alerta"><small>Total sem autoescola</small><b>~R$ 900–1.100</b><span>com autoescola: R$ 1.300 a 1.600</span></div>
+</div>
+
+- Ou seja: pode sair **mais barato que os R$ 2.000** que eu tinha pensado.
+- **CNH Pai D'égua** (CNH de graça do Pará): é para quem está no **CadÚnico**. As inscrições estão **fechadas** e não tem data para a próxima.
+- Os valores vêm de sites de guia, não do Detran. Vou confirmar no Detran-PA.
+- Fontes: [Estuda CNH: quanto custa no PA](https://www.estudacnh.com.br/blog/quanto-custa-cnh-pa), [Estuda CNH: como tirar no PA](https://www.estudacnh.com.br/blog/como-tirar-cnh-pa), [CNH Pai D'égua](https://consultadeplaca.net/blog/cnh-pai-degua).
+
 ## 💸 Meus gastos · O que eu vou gastar todo mês
 
 - **Hoje eu não tenho gasto nenhum.** Como vou trabalhar longe, os gastos vão aumentar.
@@ -58,7 +85,7 @@ destaque: sim
 **Regra:** eu vou juntando o dinheiro e pago **à vista, numa lapada só**. Uma compra de cada vez, nesta ordem de prioridade:
 
 <div class="painel">
-<div class="num"><small>1. Carteira de motorista</small><b>R$ 2.000</b><span>pronta em uns 3 meses e meio</span></div>
+<div class="num"><small>1. Carteira de motorista</small><b>até R$ 2.000</b><span>talvez R$ 900 a 1.100 sem autoescola</span></div>
 <div class="num"><small>2. Consertar o computador</small><b>R$ 2.000</b><span>pronto em uns 7 meses</span></div>
 <div class="num"><small>3. Celular novo (iPhone)</small><b>R$ 5.000</b><span>pronto em uns 15 meses</span></div>
 <div class="num"><small>4. Piano</small><b>?</b><span>valor a ver</span></div>
@@ -148,6 +175,7 @@ Com esses papéis, um defensor ou advogado vê se os juros estão acima da médi
 
 ## ✅ Próximos passos · O que eu preciso fazer
 
+- ⬜ **28, 29 ou 30/12:** ver a carteira de motorista (baixar o app CNH do Brasil, ver o preço no Detran-PA e de instrutor ou autoescola).
 - ⬜ Escolher a moto e ver o preço.
 - ⬜ Abrir a conta ou caixinha só para a moto.
 - ⬜ (Futuro) Juntar contratos, comprovantes e extrato dos dois empréstimos.
