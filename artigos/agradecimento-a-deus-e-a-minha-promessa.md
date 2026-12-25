@@ -17,6 +17,12 @@ destaque: sim
 - Eu estou registrando isso aqui. Eu estou falando com uma máquina agora, mas eu sei que Deus está me ouvindo também. E isso é fato.
 - Eu tenho que agradecer muito a Deus pelo emprego.
 
+## O ano de 2026
+
+- Eu digo que 2026 foi um ano ruim, mas eu levo como **aprendizado**.
+- Eu agradeço muito por este ano. Apesar de ter sido ruim, foi um ano de **redenção do personagem**.
+- É um ano que eu acho que **nunca vou esquecer** na minha vida.
+
 ## A minha promessa
 
 > Eu prometo para mim: nos próximos **3 meses** na empresa, eu vou me dedicar e vou me tornar **o melhor funcionário** da empresa. **O mais produtivo.**
