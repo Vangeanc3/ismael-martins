@@ -23,6 +23,7 @@ SECOES = [
     ("artigos", "Artigos", "Textos para pensar a fundo.", "Ideias e reflexões que eu quero guardar. Ainda não escrevi nenhum."),
     ("historias", "Histórias", "Momentos contados com detalhe.", "As histórias que fizeram quem eu sou. Ainda não escrevi nenhuma."),
     ("dicas", "Dicas", "Conselhos de mim para mim.", "O que fazer e o que não fazer."),
+    ("saude", "Saúde e treino", "Treino, saúde e as minhas dúvidas.", "O que eu aprendo sobre treino e saúde."),
     ("organizacao", "Organização", "Dinheiro e rotina, tudo no lugar.", "Como eu organizo o meu dinheiro e a minha semana."),
     ("objetivos", "Objetivos", "O que eu quero conquistar, e se eu consegui.", "Meus objetivos e o resultado de cada um."),
 ]
