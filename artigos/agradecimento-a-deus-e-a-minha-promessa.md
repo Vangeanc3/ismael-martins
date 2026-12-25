@@ -23,6 +23,20 @@ destaque: sim
 - Eu agradeço muito por este ano. Apesar de ter sido ruim, foi um ano de **redenção do personagem**.
 - É um ano que eu acho que **nunca vou esquecer** na minha vida.
 
+**Por que foi a redenção do personagem:**
+
+- Eu fazia academia, mas **não cuidava da minha alimentação**.
+- Eu cuidava do meu corpo, mas **não cuidava da minha saúde mental**.
+- Eu namorava, mas **não sabia o que era amar uma pessoa de verdade**. Eu só amei quando eu perdi.
+- **Termino o ano de cabeça levantada.**
+
+**A conquista dos meus amigos:**
+
+- Eu agradeço muito também pela conquista dos meus amigos.
+- O **João**, meu primo e meu melhor amigo, **comprou uma moto para ele**. Eu fico muito feliz com essa conquista dele.
+- Eu fico feliz com a conquista de todos os meus amigos, que são pobres e cresceram comigo. Eu espero muito ver eles bem.
+- Mas eu também quero ficar bem. Não importa se eles forem melhores que eu ou não: eu quero estar bem, no **mesmo patamar** que eles. Hoje eu não estou, e eu tenho que ficar. **Pegar esse respeito de volta.**
+
 ## A minha promessa
 
 > Eu prometo para mim: nos próximos **3 meses** na empresa, eu vou me dedicar e vou me tornar **o melhor funcionário** da empresa. **O mais produtivo.**
