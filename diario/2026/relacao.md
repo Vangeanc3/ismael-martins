@@ -153,6 +153,10 @@ _Ainda não contei._
   - **Sem esperança:** mas não tem esperança. A gente realmente precisa de um tempo um para o outro, de verdade.
   - **Por quê:** porque não está bacana. A gente ainda se ama muito.
   - **O que eu decidi:** precisa de no mínimo uns **3 meses** de **contato zero**. No mínimo.
+  - **Tirar esse tempo para a gente:** a gente realmente precisa desse tempo. A gente ainda se ama muito, mas precisa desse tempo.
+  - **Quando o amor passar:** eu penso assim: quando esse amor que eu sinto por ela passar, a gente toma uma decisão mais racional entre mim e ela.
+  - **O futuro:** só o Ismael e a Flávia do futuro vão saber o que eles vão decidir, quando esse amor passar.
+  - **A pergunta que ficou:** quanto tempo o amor leva para passar? Eu realmente não sei.
 - **18 de dezembro:** sobre a Flávia, eu realmente não estou sentindo tanta saudade. Que estranho. Às vezes eu sinto, outras vezes não. Eu estou com uma dor na barriga, mas não estou sentindo tanto assim. Eu acho que, daqui a um mês, eu tenho que reconsiderar se a gente volta ou não. Eu acho muito estranho. (Depois eu conto como foi o domingo.)
   - **Saúde:** eu acho que vou ao médico qualquer dia. Amanhã eu vou agendar uma consulta com o gastro. Ele é um médico bem requisitado aqui. Eu só quero a receita do remédio ("do gás", como eu falei; antes saiu "Gazer"): só me passa o remédio e é isso. Eu acho que estou precisando dele de novo. Eu vou colocar isso agora no aplicativo.
   - **O Gustavo (com as minhas palavras, é o meu diário):** eu quero destacar um amigo meu chamado Gustavo. Ele tem nanismo. Eu acho que ele não bate muito bem da cabeça. Ele é uma pessoa extremamente obsessiva, vingativa, e tem inveja de algumas coisas, pelas coisas que a gente fala. Eu fico conversando com ele praticamente a madrugada toda, jogando conversa fora, e eu acho isso legal. Só que essas conversas não produzem nada: a gente só fala besteira, literalmente. Nada que vai acrescentar em mim.
