@@ -10,12 +10,12 @@
 <p><em>Salário líquido de uns R$ 4.445. Clique em cada cartão para ver os detalhes.</em></p>
 <div class="potes">
 <div class="pote" style="--c:#c2542d"><div class="topo"><span class="ic">💸</span><span class="pct">45%</span></div><small>Gastos</small><b>R$ 2.000</b><p>Casa, mês, lazer, compras</p><div class="trilho"><i style="width:45%"></i></div></div>
-<div class="pote" style="--c:#4f7a65"><div class="topo"><span class="ic">📈</span><span class="pct">22%</span></div><small>Investimento</small><b>R$ 1.000</b><p>Daqui sai a moto 🏍️</p><div class="trilho"><i style="width:22%"></i></div></div>
+<div class="pote" style="--c:#4f7a65"><div class="topo"><span class="ic">📈</span><span class="pct">22%</span></div><small>Investimento</small><b>R$ 1.000</b><p>Só investir</p><div class="trilho"><i style="width:22%"></i></div></div>
 <div class="pote" style="--c:#3f6ea5"><div class="topo"><span class="ic">🛟</span><span class="pct">22%</span></div><small>Reserva de emergência</small><b>R$ 1.000</b><p>Para imprevistos</p><div class="trilho"><i style="width:22%"></i></div></div>
 <div class="pote" style="--c:#b08a2e"><div class="topo"><span class="ic">➕</span><span class="pct">10%</span></div><small>Sobra</small><b>~R$ 445</b><p>Vai para a reserva</p><div class="trilho"><i style="width:10%"></i></div></div>
 </div>
 
-<div class="cartoes"><details class="cartao"><summary><b>💡 A ideia</b><small>Viver com R$ 2.000</small><i>+</i></summary><div class="dentro">
+<div class="cartoes"><button type="button" class="cartao" data-m="m0"><b>💡 A ideia</b><small>Viver com R$ 2.000</small><i>+</i></button><dialog class="modal" id="m0" aria-label="💡 A ideia"><header><div><b>💡 A ideia</b><small>Viver com R$ 2.000</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <ul>
 <li>Eu vivo <strong>como se ganhasse R$ 2.000 por mês</strong>.</li>
 <li>Do resto: <strong>R$ 1.000 para investimento</strong> e <strong>R$ 1.000 para a reserva de emergência</strong>.</li>
@@ -23,7 +23,7 @@
 <li><strong>Sobrou dos R$ 2.000?</strong> Quando cair o próximo salário, o que eu não gastei vai para a <strong>reserva</strong>. E assim vai indo.</li>
 <li><strong>Janeiro:</strong> eu começo com <strong>R$ 1.000 a mais</strong>, de um serviço que eu fiz.</li>
 </ul>
-</div></details><details class="cartao"><summary><b>📅 Primeiro salário</b><small>O que fazer em fevereiro</small><i>+</i></summary><div class="dentro">
+</div></dialog><button type="button" class="cartao" data-m="m1"><b>📅 Primeiro salário</b><small>O que fazer em fevereiro</small><i>+</i></button><dialog class="modal" id="m1" aria-label="📅 Primeiro salário"><header><div><b>📅 Primeiro salário</b><small>O que fazer em fevereiro</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <p><em>Eu começo em 4 de janeiro. O primeiro salário deve cair no começo de fevereiro (confirmar a data com a empresa).</em></p>
 <p><strong>Janeiro (antes do salário):</strong></p>
 <ul>
@@ -39,7 +39,7 @@
    - Lazer com o que sobrar, sem passar dos R$ 2.000.</li>
 <li>Ver o <strong>contracheque</strong> e acertar os números deste site.</li>
 </ol>
-</div></details><details class="cartao"><summary><b>💸 Gastos</b><small>Dentro dos R$ 2.000</small><i>+</i></summary><div class="dentro">
+</div></dialog><button type="button" class="cartao" data-m="m2"><b>💸 Gastos</b><small>Dentro dos R$ 2.000</small><i>+</i></button><dialog class="modal" id="m2" aria-label="💸 Gastos"><header><div><b>💸 Gastos</b><small>Dentro dos R$ 2.000</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <p><em>Proposta. Vou ajustar quando souber o transporte e quanto ajudar em casa.</em></p>
 <div class="mini">
 <div><span>🏠 Ajudar em casa</span><b>R$ 400</b></div>
@@ -57,15 +57,12 @@
 <li><strong>Cartão multibenefícios</strong> (até R$ 350): se eu usar, sai daqui.</li>
 <li><strong>Hoje eu não tenho gasto nenhum.</strong> Como vou trabalhar longe, os gastos vão aumentar.</li>
 </ul>
-</div></details><details class="cartao"><summary><b>🏍️ A moto</b><small>O foco agora</small><i>+</i></summary><div class="dentro">
+</div></dialog><button type="button" class="cartao" data-m="m3"><b>📈 Investimento e reserva</b><small>Só guardar e investir</small><i>+</i></button><dialog class="modal" id="m3" aria-label="📈 Investimento e reserva"><header><div><b>📈 Investimento e reserva</b><small>Só guardar e investir</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <ul>
-<li><strong>R$ 1.000 por mês vão para investimento.</strong> É desse dinheiro que sai a moto.</li>
-<li><strong>R$ 1.000 por mês vão para a reserva de emergência</strong>, mais a sobra do líquido e o que sobrar dos gastos. A reserva é só para imprevistos: fica numa caixinha do Nubank ou num CDB com liquidez diária, para eu poder tirar na hora.</li>
-<li>O investimento pode ficar num lugar que rende mais (Tesouro Selic, CDB), porque eu não vou precisar dele de repente.</li>
-<li>Ainda falta definir: <strong>qual moto</strong> e <strong>quanto custa</strong>. Com isso dá para saber em quantos meses eu compro.</li>
-<li>Lembrete: para pilotar, também preciso <strong>tirar a carteira</strong> (A). Já está nas minhas metas de 2027.</li>
+<li><strong>R$ 1.000 por mês para investimento.</strong> Por enquanto é só investir. Pode ficar no Tesouro Selic ou num CDB, porque eu não vou precisar dele de repente.</li>
+<li><strong>R$ 1.000 por mês para a reserva de emergência</strong>, mais a sobra do líquido (uns R$ 445) e o que sobrar dos gastos. A reserva é só para imprevistos: fica numa caixinha do Nubank ou num CDB com liquidez diária, para eu poder tirar na hora.</li>
 </ul>
-</div></details><details class="cartao"><summary><b>🪪 Carteira de motorista</b><small>Prioridade 1: como tirar em Belém</small><i>+</i></summary><div class="dentro">
+</div></dialog><button type="button" class="cartao" data-m="m4"><b>🪪 Carteira de motorista</b><small>Prioridade 1: como tirar em Belém</small><i>+</i></button><dialog class="modal" id="m4" aria-label="🪪 Carteira de motorista"><header><div><b>🪪 Carteira de motorista</b><small>Prioridade 1: como tirar em Belém</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <p><strong>O que eu já fiz:</strong></p>
 <ul>
 <li>Já dei entrada em algumas coisas.</li>
@@ -96,7 +93,7 @@
 <li>Os valores vêm de sites de guia, não do Detran. Vou confirmar no Detran-PA.</li>
 <li>Fontes: <a href="https://www.estudacnh.com.br/blog/quanto-custa-cnh-pa">Estuda CNH: quanto custa no PA</a>, <a href="https://www.estudacnh.com.br/blog/como-tirar-cnh-pa">Estuda CNH: como tirar no PA</a>, <a href="https://consultadeplaca.net/blog/cnh-pai-degua">CNH Pai D'égua</a>.</li>
 </ul>
-</div></details><details class="cartao"><summary><b>🛒 Compras</b><small>Carteira, computador, celular e piano</small><i>+</i></summary><div class="dentro">
+</div></dialog><button type="button" class="cartao" data-m="m5"><b>🛒 Compras</b><small>Carteira, computador, celular e piano</small><i>+</i></button><dialog class="modal" id="m5" aria-label="🛒 Compras"><header><div><b>🛒 Compras</b><small>Carteira, computador, celular e piano</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <p><strong>Regra:</strong> eu vou juntando o dinheiro e pago <strong>à vista, numa lapada só</strong>. Uma compra de cada vez, nesta ordem de prioridade:</p>
 <div class="painel">
 <div class="num"><small>1. Carteira de motorista</small><b>até R$ 2.000</b><span>talvez R$ 900 a 1.100 sem autoescola</span></div>
@@ -110,14 +107,14 @@
 <li>Juntou o valor da compra da vez, eu pago à vista e começo a juntar para a próxima.</li>
 <li>As três primeiras somam <strong>R$ 9.000</strong>, mais o piano. Os valores são o que eu acho; vou confirmar os preços.</li>
 </ul>
-</div></details><details class="cartao"><summary><b>🏠 Depois de 3 meses</b><small>Ar-condicionado e reforma</small><i>+</i></summary><div class="dentro">
+</div></dialog><button type="button" class="cartao" data-m="m6"><b>🏠 Depois de 3 meses</b><small>Ar-condicionado e reforma</small><i>+</i></button><dialog class="modal" id="m6" aria-label="🏠 Depois de 3 meses"><header><div><b>🏠 Depois de 3 meses</b><small>Ar-condicionado e reforma</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <p><em>Só depois, sem pressa. Ainda sem valor.</em></p>
 <ul>
 <li>⬜ <strong>Ar-condicionado</strong> aqui em casa.</li>
 <li>⬜ <strong>Reformar a minha casa.</strong></li>
 </ul>
 <p>O vale alimentação (R$ 410) fica só para comida.</p>
-</div></details><details class="cartao"><summary><b>💼 Salário e contracheque</b><small>Do bruto ao líquido</small><i>+</i></summary><div class="dentro">
+</div></dialog><button type="button" class="cartao" data-m="m7"><b>💼 Salário e contracheque</b><small>Do bruto ao líquido</small><i>+</i></button><dialog class="modal" id="m7" aria-label="💼 Salário e contracheque"><header><div><b>💼 Salário e contracheque</b><small>Do bruto ao líquido</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <ul>
 <li><strong>Trabalho:</strong> Agropalma, <strong>Analista de Sistemas Pleno</strong>. Começo em <strong>4 de janeiro de 2027</strong>.</li>
 <li><strong>Salário bruto:</strong> <strong>R$ 5.180</strong> (sem periculosidade, insalubridade ou adicional noturno).</li>
@@ -176,17 +173,17 @@
 <li>Fontes: <a href="https://benway.com.br/blog/tabela-inss-irrf-2027">Benway: tabelas INSS e IRRF 2027</a>, <a href="https://www.otempo.com.br/economia/2026/12/16/a-isencao-do-ir-ate-r-5-mil-chega-a-declaracao-de-2027-mas-nem-todo-mundo-que-ganha-ate">O Tempo: isenção do IR</a>.</li>
 </ul>
 <p><strong>A dívida:</strong> entre <strong>R$ 10 mil e R$ 15 mil</strong> no Nubank (o que falta pagar). São dois empréstimos de R$ 10 mil: um na conta <strong>PJ</strong> e outro na conta <strong>pessoa física</strong>. Eu adiantei algumas parcelas. Fica para o futuro.</p>
-</div></details><details class="cartao"><summary><b>🏦 Dívida do Nubank</b><small>Fica para o futuro</small><i>+</i></summary><div class="dentro">
+</div></dialog><button type="button" class="cartao" data-m="m8"><b>🏦 Dívida do Nubank</b><small>Fica para o futuro</small><i>+</i></button><dialog class="modal" id="m8" aria-label="🏦 Dívida do Nubank"><header><div><b>🏦 Dívida do Nubank</b><small>Fica para o futuro</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <h3>O que eu decidi (23/12)</h3>
 <ul>
 <li><strong>Não vou pagar a dívida por enquanto.</strong></li>
 <li>Vou tentar quitar com o <strong>programa do governo (Desenrola)</strong>, com até 90% de desconto.</li>
 <li>Também vou alegar os <strong>juros abusivos</strong> do Nubank.</li>
 <li>O dinheiro que iria para a dívida vai <strong>todo para investimento</strong>.</li>
-<li><strong>Atualizado (23/12):</strong> a dívida eu vou acertar <strong>só no futuro</strong>. Por enquanto o meu foco é <strong>guardar dinheiro para comprar uma moto</strong>.</li>
+<li><strong>Atualizado (23/12):</strong> a dívida eu vou acertar <strong>só no futuro</strong>. Por enquanto o meu foco é <strong>guardar e investir</strong>.</li>
 </ul>
 <h3>Para o futuro: onde reclamar e negociar</h3>
-<p><em>Isso fica para depois. Agora o foco é a moto.</em></p>
+<p><em>Isso fica para depois. Agora o foco é guardar e investir.</em></p>
 <p><strong>Tudo de graça, nesta ordem:</strong></p>
 <ol>
 <li><strong>Ouvidoria do Nubank</strong> (no app). É o primeiro passo e costuma render uma proposta melhor.</li>
@@ -212,7 +209,7 @@
 <p>Com esses papéis, um defensor ou advogado vê se os juros estão acima da média do Banco Central. É isso que define se os juros são abusivos.</p>
 <h3>Pontos de atenção</h3>
 <ul>
-<li>Enquanto não pago, os <strong>juros continuam correndo</strong> e o nome pode ficar <strong>negativado</strong>. Isso pode atrapalhar crédito (por exemplo, financiar a moto).</li>
+<li>Enquanto não pago, os <strong>juros continuam correndo</strong> e o nome pode ficar <strong>negativado</strong>. Isso pode atrapalhar crédito (por exemplo, conseguir um financiamento).</li>
 <li>Por isso o investimento fica <strong>separado e guardado</strong>. Assim, quando aparecer uma boa proposta de desconto, eu tenho o dinheiro para quitar à vista.</li>
 </ul>
 <h3>O que é o Desenrola 3.0 (pesquisado em 23/12/2026)</h3>
@@ -232,11 +229,10 @@
 <li>Mesmo para quem entra, <strong>não tem inscrição</strong>: é o banco que decide se vende a carteira de dívidas para o governo. Os acordos devem começar em fevereiro de 2027.</li>
 <li>Fontes: <a href="https://www.jb.com.br/editorias/2026/10/11/desenrola-3-renegociar-dividas.html">Jornal do Brasil</a> e <a href="https://escritoriosouzaadvogados.com.br/como-participar-do-desenrola-30-por-que-nao-existe-inscricao-e-o-que-fazer-agora/">Souza Advogados</a>.</li>
 </ul>
-</div></details><details class="cartao"><summary><b>✅ Próximos passos</b><small>O que eu preciso fazer</small><i>+</i></summary><div class="dentro">
+</div></dialog><button type="button" class="cartao" data-m="m9"><b>✅ Próximos passos</b><small>O que eu preciso fazer</small><i>+</i></button><dialog class="modal" id="m9" aria-label="✅ Próximos passos"><header><div><b>✅ Próximos passos</b><small>O que eu preciso fazer</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <ul>
 <li>⬜ <strong>28, 29 ou 30/12:</strong> ver a carteira de motorista (baixar o app CNH do Brasil, ver o preço no Detran-PA e de instrutor ou autoescola).</li>
-<li>⬜ Escolher a moto e ver o preço.</li>
-<li>⬜ Abrir a conta ou caixinha só para a moto.</li>
+<li>⬜ Abrir a caixinha da reserva e escolher onde investir.</li>
 <li>⬜ (Futuro) Juntar contratos, comprovantes e extrato dos dois empréstimos.</li>
 <li>⬜ Descobrir quanto vou gastar de transporte por mês (ainda não sei).</li>
 <li>⬜ Ver o preço do Projetivo da Triunfo e dos suplementos.</li>
@@ -244,5 +240,5 @@
 <li>⬜ Anotar os meus gastos fixos de verdade (para ver se cabem nos R$ 2.000 de gastos).</li>
 <li>⬜ Ver o primeiro contracheque e acertar os números.</li>
 </ul>
-<p>Veja também: <a href="rotina.html">Minha rotina</a>.</p></div></details></div></article></div>
+<p>Veja também: <a href="rotina.html">Minha rotina</a>.</p></div></dialog></div><script>document.querySelectorAll('.cartao').forEach(function(c){var d=document.getElementById(c.dataset.m);c.addEventListener('click',function(){d.showModal();d.scrollTop=0});d.querySelector('.fechar').addEventListener('click',function(){d.close()});d.addEventListener('click',function(e){if(e.target===d)d.close()})})</script></article></div>
 <footer>Escrito por mim, para mim.</footer></body></html>

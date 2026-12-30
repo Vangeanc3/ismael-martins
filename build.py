@@ -127,14 +127,16 @@ th,td{padding:.6rem .9rem;text-align:left;border-bottom:1px solid var(--bd)}th{f
 .semana div{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:1rem 1.1rem}
 .semana h4{margin:0 0 .4rem;font-family:'Fraunces',serif}.semana p{margin:.2rem 0;font-size:.95rem}
 .cartoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.9rem;margin:2rem 0}
-.cartao{background:var(--card);border:1px solid var(--bd);border-radius:18px;box-shadow:var(--sh);transition:border-color .2s,transform .2s}
+.cartao{display:block;width:100%;text-align:left;font:inherit;color:inherit;position:relative;cursor:pointer;padding:1.1rem 2.6rem 1.1rem 1.2rem;background:var(--card);border:1px solid var(--bd);border-radius:18px;box-shadow:var(--sh);transition:border-color .2s,transform .2s}
 .cartao:hover{border-color:var(--ac);transform:translateY(-2px)}
-.cartao summary{list-style:none;cursor:pointer;padding:1.1rem 2.6rem 1.1rem 1.2rem;position:relative;display:block}
-.cartao summary::-webkit-details-marker{display:none}
-.cartao summary b{display:block;font:600 1.15rem 'Fraunces',serif}.cartao summary small{display:block;color:var(--mut);font-size:.9rem;margin-top:.25rem}
-.cartao summary i{position:absolute;right:1rem;top:1rem;font:600 1.3rem 'Inter',sans-serif;font-style:normal;color:var(--ac);transition:transform .2s}
-.cartao[open]{grid-column:1/-1;transform:none;border-color:var(--ac)}.cartao[open] summary i{transform:rotate(45deg)}
-.cartao .dentro{padding:0 1.3rem 1.2rem;border-top:1px solid var(--bd)}
+.cartao b,.modal header b{display:block;font:600 1.15rem 'Fraunces',serif}.cartao small,.modal header small{display:block;color:var(--mut);font-size:.9rem;margin-top:.25rem}
+.cartao i{position:absolute;right:1rem;top:1rem;font:600 1.3rem 'Inter',sans-serif;font-style:normal;color:var(--ac)}
+.modal{width:min(720px,calc(100vw - 1.5rem));max-height:88vh;padding:0;border:1px solid var(--bd);border-radius:20px;background:var(--card);color:var(--fg);box-shadow:0 30px 80px -20px rgba(0,0,0,.45);overscroll-behavior:contain}
+.modal::backdrop{background:rgba(30,20,14,.55);backdrop-filter:blur(3px)}
+.modal header{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;padding:1.1rem 1.3rem;background:var(--card);border-bottom:1px solid var(--bd)}
+.modal .fechar{flex:none;width:2.2rem;height:2.2rem;border-radius:999px;border:1px solid var(--bd);background:var(--bg);color:var(--fg);font:600 1.3rem 'Inter',sans-serif;line-height:1;cursor:pointer}
+.modal .dentro{padding:0 1.3rem 1.2rem}
+body:has(.modal[open]){overflow:hidden}
 .potes{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.7rem;margin:1.6rem 0 2rem}
 .pote{position:relative;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:1rem .95rem 1.05rem;box-shadow:var(--sh);overflow:hidden}
 .pote::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c)}
@@ -226,15 +228,21 @@ def cabecalho(titulo, sub="", voltar=None):
     return f'<div class="cab"><div class="wrap">{v}<h1>{esc(titulo)}</h1>{s}</div></div>'
 
 def cartoes(corpo):
-    """Transforma cada <h2> em um cartão clicável (abre e fecha)."""
+    """Transforma cada <h2> em um cartão que abre uma janela (modal)."""
     partes = re.split(r'(?=<h2)', corpo)
     topo, cards = partes[0], []
-    for p in partes[1:]:
+    for n, p in enumerate(partes[1:]):
         m = re.match(r'<h2[^>]*>(.*?)</h2>(.*)', p, re.S)
         if not m: topo += p; continue
         titulo, sub = (m.group(1).split(" · ", 1) + [""])[:2]
-        cards.append(f'<details class="cartao"><summary><b>{titulo}</b><small>{sub}</small><i>+</i></summary><div class="dentro">{m.group(2)}</div></details>')
-    return topo + '<div class="cartoes">' + "".join(cards) + '</div>'
+        cards.append(f'<button type="button" class="cartao" data-m="m{n}"><b>{titulo}</b><small>{sub}</small><i>+</i></button>'
+                     f'<dialog class="modal" id="m{n}" aria-label="{re.sub("<[^>]+>", "", titulo)}"><header><div><b>{titulo}</b><small>{sub}</small></div>'
+                     f'<button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">{m.group(2)}</div></dialog>')
+    js = ("<script>document.querySelectorAll('.cartao').forEach(function(c){var d=document.getElementById(c.dataset.m);"
+          "c.addEventListener('click',function(){d.showModal();d.scrollTop=0});"
+          "d.querySelector('.fechar').addEventListener('click',function(){d.close()});"
+          "d.addEventListener('click',function(e){if(e.target===d)d.close()})})</script>")
+    return topo + '<div class="cartoes">' + "".join(cards) + '</div>' + js
 
 
 def linha_do_tempo(corpo):

@@ -10,7 +10,7 @@ destaque: sim
 
 <div class="potes">
 <div class="pote" style="--c:#c2542d"><div class="topo"><span class="ic">💸</span><span class="pct">45%</span></div><small>Gastos</small><b>R$ 2.000</b><p>Casa, mês, lazer, compras</p><div class="trilho"><i style="width:45%"></i></div></div>
-<div class="pote" style="--c:#4f7a65"><div class="topo"><span class="ic">📈</span><span class="pct">22%</span></div><small>Investimento</small><b>R$ 1.000</b><p>Daqui sai a moto 🏍️</p><div class="trilho"><i style="width:22%"></i></div></div>
+<div class="pote" style="--c:#4f7a65"><div class="topo"><span class="ic">📈</span><span class="pct">22%</span></div><small>Investimento</small><b>R$ 1.000</b><p>Só investir</p><div class="trilho"><i style="width:22%"></i></div></div>
 <div class="pote" style="--c:#3f6ea5"><div class="topo"><span class="ic">🛟</span><span class="pct">22%</span></div><small>Reserva de emergência</small><b>R$ 1.000</b><p>Para imprevistos</p><div class="trilho"><i style="width:22%"></i></div></div>
 <div class="pote" style="--c:#b08a2e"><div class="topo"><span class="ic">➕</span><span class="pct">10%</span></div><small>Sobra</small><b>~R$ 445</b><p>Vai para a reserva</p><div class="trilho"><i style="width:10%"></i></div></div>
 </div>
@@ -60,13 +60,10 @@ destaque: sim
 - **Cartão multibenefícios** (até R$ 350): se eu usar, sai daqui.
 - **Hoje eu não tenho gasto nenhum.** Como vou trabalhar longe, os gastos vão aumentar.
 
-## 🏍️ A moto · O foco agora
+## 📈 Investimento e reserva · Só guardar e investir
 
-- **R$ 1.000 por mês vão para investimento.** É desse dinheiro que sai a moto.
-- **R$ 1.000 por mês vão para a reserva de emergência**, mais a sobra do líquido e o que sobrar dos gastos. A reserva é só para imprevistos: fica numa caixinha do Nubank ou num CDB com liquidez diária, para eu poder tirar na hora.
-- O investimento pode ficar num lugar que rende mais (Tesouro Selic, CDB), porque eu não vou precisar dele de repente.
-- Ainda falta definir: **qual moto** e **quanto custa**. Com isso dá para saber em quantos meses eu compro.
-- Lembrete: para pilotar, também preciso **tirar a carteira** (A). Já está nas minhas metas de 2027.
+- **R$ 1.000 por mês para investimento.** Por enquanto é só investir. Pode ficar no Tesouro Selic ou num CDB, porque eu não vou precisar dele de repente.
+- **R$ 1.000 por mês para a reserva de emergência**, mais a sobra do líquido (uns R$ 445) e o que sobrar dos gastos. A reserva é só para imprevistos: fica numa caixinha do Nubank ou num CDB com liquidez diária, para eu poder tirar na hora.
 
 ## 🪪 Carteira de motorista · Prioridade 1: como tirar em Belém
 
@@ -168,11 +165,11 @@ O vale alimentação (R$ 410) fica só para comida.
 - Vou tentar quitar com o **programa do governo (Desenrola)**, com até 90% de desconto.
 - Também vou alegar os **juros abusivos** do Nubank.
 - O dinheiro que iria para a dívida vai **todo para investimento**.
-- **Atualizado (23/12):** a dívida eu vou acertar **só no futuro**. Por enquanto o meu foco é **guardar dinheiro para comprar uma moto**.
+- **Atualizado (23/12):** a dívida eu vou acertar **só no futuro**. Por enquanto o meu foco é **guardar e investir**.
 
 ### Para o futuro: onde reclamar e negociar
 
-*Isso fica para depois. Agora o foco é a moto.*
+*Isso fica para depois. Agora o foco é guardar e investir.*
 
 **Tudo de graça, nesta ordem:**
 
@@ -201,7 +198,7 @@ Com esses papéis, um defensor ou advogado vê se os juros estão acima da médi
 
 ### Pontos de atenção
 
-- Enquanto não pago, os **juros continuam correndo** e o nome pode ficar **negativado**. Isso pode atrapalhar crédito (por exemplo, financiar a moto).
+- Enquanto não pago, os **juros continuam correndo** e o nome pode ficar **negativado**. Isso pode atrapalhar crédito (por exemplo, conseguir um financiamento).
 - Por isso o investimento fica **separado e guardado**. Assim, quando aparecer uma boa proposta de desconto, eu tenho o dinheiro para quitar à vista.
 
 ### O que é o Desenrola 3.0 (pesquisado em 23/12/2026)
@@ -224,8 +221,7 @@ Com esses papéis, um defensor ou advogado vê se os juros estão acima da médi
 ## ✅ Próximos passos · O que eu preciso fazer
 
 - ⬜ **28, 29 ou 30/12:** ver a carteira de motorista (baixar o app CNH do Brasil, ver o preço no Detran-PA e de instrutor ou autoescola).
-- ⬜ Escolher a moto e ver o preço.
-- ⬜ Abrir a conta ou caixinha só para a moto.
+- ⬜ Abrir a caixinha da reserva e escolher onde investir.
 - ⬜ (Futuro) Juntar contratos, comprovantes e extrato dos dois empréstimos.
 - ⬜ Descobrir quanto vou gastar de transporte por mês (ainda não sei).
 - ⬜ Ver o preço do Projetivo da Triunfo e dos suplementos.
