@@ -6,17 +6,39 @@ destaque: sim
 
 # Minhas finanças (a partir de janeiro de 2027)
 
-*Salário líquido de uns R$ 4.445. Clique em cada cartão para ver os detalhes.*
+<div class="sec">Resumo do mês <span>salário líquido de uns R$ 4.445</span></div>
 
-<div class="potes">
-<div class="pote" style="--c:#c2542d"><div class="topo"><span class="ic">💸</span><span class="pct">45%</span></div><small>Gastos</small><b>R$ 2.000</b><p>Casa, mês, lazer, compras</p><div class="trilho"><i style="width:45%"></i></div></div>
-<div class="pote" style="--c:#4f7a65"><div class="topo"><span class="ic">📈</span><span class="pct">22%</span></div><small>Investimento</small><b>R$ 1.000</b><p>Só investir</p><div class="trilho"><i style="width:22%"></i></div></div>
-<div class="pote" style="--c:#3f6ea5"><div class="topo"><span class="ic">🛟</span><span class="pct">22%</span></div><small>Reserva de emergência</small><b>R$ 1.000</b><p>Para imprevistos</p><div class="trilho"><i style="width:22%"></i></div></div>
-<div class="pote" style="--c:#b08a2e"><div class="topo"><span class="ic">➕</span><span class="pct">10%</span></div><small>Sobra</small><b>~R$ 445</b><p>Vai para a reserva</p><div class="trilho"><i style="width:10%"></i></div></div>
-<div class="pote" style="--c:#7a6aa8"><div class="topo"><span class="ic">🍽️</span><span class="pct">à parte</span></div><small>Vale alimentação</small><b>R$ 410</b><p>Vou definir como gastar</p></div>
+<div class="gastos">
+<div class="gtotal"><small>Gastos do mês</small><b>R$ 2.000</b><p>Eu vivo com esse valor</p></div>
+<ul>
+<li><span>🏠 Ajudar em casa <em>sugestão</em></span><b>R$ 400</b></li>
+<li><span>🚌 Transporte, academia, Elite, suplementos, Triunfo</span><b>R$ 700</b></li>
+<li><span>🎉 Lazer</span><b>R$ 500</b></li>
+<li><span>🛒 Compras à vista</span><b>R$ 400</b></li>
+</ul>
 </div>
 
-## 💡 A ideia · Viver com R$ 2.000
+<div class="faixa">
+<div style="--c:#4f7a65"><small>Investimento</small><b>R$ 1.000</b><p>Só investir</p></div>
+<div style="--c:#3f6ea5"><small>Reserva de emergência</small><b>R$ 1.000</b><p>Para imprevistos</p></div>
+<div style="--c:#b08a2e"><small>Sobra</small><b>~R$ 445</b><p>Vai para a reserva</p></div>
+<div style="--c:#7a6aa8"><small>Vale alimentação</small><b>R$ 410</b><p>À parte. Vou definir como gastar</p></div>
+</div>
+
+<div class="sec">Primeiro salário <span>fevereiro (confirmar a data)</span></div>
+
+<ol class="passos">
+<li><b>Separar no mesmo dia</b><p>R$ 1.000 para investimento e R$ 1.445 para a reserva.</p></li>
+<li><b>Ajudar em casa</b><p>R$ 400 (sugestão, vou combinar em casa).</p></li>
+<li><b>Pagar o mês</b><p>Transporte, Elite, academia, suplementos, Triunfo. Juntar para a carteira de motorista.</p></li>
+<li><b>Conferir o contracheque</b><p>E acertar os números deste site.</p></li>
+</ol>
+
+<p class="nota">O salário é só o da Agropalma. Os R$ 1.000 do serviço de janeiro são extra (uma ideia: usar na carteira de motorista).</p>
+
+<div class="sec">Detalhes <span>clique para abrir</span></div>
+
+## 💡 A ideia · Viver com R$ 2.000 e os gastos
 
 - Eu vivo **como se ganhasse R$ 2.000 por mês**.
 - Do resto: **R$ 1.000 para investimento** e **R$ 1.000 para a reserva de emergência**.
@@ -24,35 +46,7 @@ destaque: sim
 - **Sobrou dos R$ 2.000?** Quando cair o próximo salário, o que eu não gastei vai para a **reserva**. E assim vai indo.
 - **Extra:** os **R$ 1.000** de um serviço, em janeiro, são **à parte**. Não entram no salário nem nesta divisão.
 
-## 📅 Primeiro salário · O que fazer em fevereiro
-
-*Eu começo em 4 de janeiro. O primeiro salário deve cair no começo de fevereiro (confirmar a data com a empresa).*
-
-**O salário é só o da Agropalma.** Os R$ 1.000 do serviço de janeiro são **extra** e não entram nesta conta.
-
-**Fevereiro (quando cair o salário, uns R$ 4.445):**
-
-1. **No mesmo dia**, separar os potes: **R$ 1.000** para investimento, **R$ 1.000 + R$ 445** para a reserva. Assim eu não gasto sem querer.
-2. Dos **R$ 2.000** de gastos:
-   - **R$ 400** para ajudar em casa.
-   - Pagar o **transporte** e o que for do mês (Elite, academia, suplementos, Triunfo).
-   - **Compras:** juntar para a **carteira de motorista** (prioridade 1).
-   - Lazer com o que sobrar, sem passar dos R$ 2.000.
-3. Ver o **contracheque** e acertar os números deste site.
-
-**Extra de janeiro (fora do salário):** R$ 1.000 do serviço. Uma ideia é usar na carteira de motorista.
-
-## 💸 Gastos · Dentro dos R$ 2.000
-
-*Proposta. Vou ajustar quando souber o transporte e quanto ajudar em casa.*
-
-<div class="mini">
-<div><span>🏠 Ajudar em casa</span><b>R$ 400</b></div>
-<div><span>🚌 Gastos do mês</span><b>R$ 700</b></div>
-<div><span>🎉 Lazer</span><b>R$ 500</b></div>
-<div><span>🛒 Compras à vista</span><b>R$ 400</b></div>
-<div class="total"><span>Total</span><b>R$ 2.000</b></div>
-</div>
+### Sobre os gastos
 
 - **Ajudar em casa:** eu ainda não sei com o quê. Sugestão: uns **R$ 400** por mês (conta de luz, internet ou mercado). Vou combinar em casa.
 - **Gastos do mês:** transporte (acho que vai ser grande), suplementos, Projetivo da Triunfo, Elite e academia.
