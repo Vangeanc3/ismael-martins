@@ -13,6 +13,7 @@ destaque: sim
 <div class="pote" style="--c:#4f7a65"><div class="topo"><span class="ic">📈</span><span class="pct">22%</span></div><small>Investimento</small><b>R$ 1.000</b><p>Só investir</p><div class="trilho"><i style="width:22%"></i></div></div>
 <div class="pote" style="--c:#3f6ea5"><div class="topo"><span class="ic">🛟</span><span class="pct">22%</span></div><small>Reserva de emergência</small><b>R$ 1.000</b><p>Para imprevistos</p><div class="trilho"><i style="width:22%"></i></div></div>
 <div class="pote" style="--c:#b08a2e"><div class="topo"><span class="ic">➕</span><span class="pct">10%</span></div><small>Sobra</small><b>~R$ 445</b><p>Vai para a reserva</p><div class="trilho"><i style="width:10%"></i></div></div>
+<div class="pote" style="--c:#7a6aa8"><div class="topo"><span class="ic">🍽️</span><span class="pct">à parte</span></div><small>Vale alimentação</small><b>R$ 410</b><p>Vou definir como gastar</p></div>
 </div>
 
 ## 💡 A ideia · Viver com R$ 2.000
