@@ -22,15 +22,13 @@ destaque: sim
 - Do resto: **R$ 1.000 para investimento** e **R$ 1.000 para a reserva de emergência**.
 - O líquido deve ficar em uns **R$ 4.445**, então sobram uns **R$ 445**. Essa sobra vai para a **reserva**.
 - **Sobrou dos R$ 2.000?** Quando cair o próximo salário, o que eu não gastei vai para a **reserva**. E assim vai indo.
-- **Janeiro:** eu começo com **R$ 1.000 a mais**, de um serviço que eu fiz.
+- **Extra:** os **R$ 1.000** de um serviço, em janeiro, são **à parte**. Não entram no salário nem nesta divisão.
 
 ## 📅 Primeiro salário · O que fazer em fevereiro
 
 *Eu começo em 4 de janeiro. O primeiro salário deve cair no começo de fevereiro (confirmar a data com a empresa).*
 
-**Janeiro (antes do salário):**
-
-- Tenho os **R$ 1.000** do serviço. Proposta: usar para **começar a carteira de motorista** (prioridade 1). Se sobrar, vai para os gastos de janeiro (transporte até o salário cair).
+**O salário é só o da Agropalma.** Os R$ 1.000 do serviço de janeiro são **extra** e não entram nesta conta.
 
 **Fevereiro (quando cair o salário, uns R$ 4.445):**
 
@@ -38,9 +36,11 @@ destaque: sim
 2. Dos **R$ 2.000** de gastos:
    - **R$ 400** para ajudar em casa.
    - Pagar o **transporte** e o que for do mês (Elite, academia, suplementos, Triunfo).
-   - **Compras:** terminar de pagar a **carteira de motorista**, se ainda faltar.
+   - **Compras:** juntar para a **carteira de motorista** (prioridade 1).
    - Lazer com o que sobrar, sem passar dos R$ 2.000.
 3. Ver o **contracheque** e acertar os números deste site.
+
+**Extra de janeiro (fora do salário):** R$ 1.000 do serviço. Uma ideia é usar na carteira de motorista.
 
 ## 💸 Gastos · Dentro dos R$ 2.000
 
