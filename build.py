@@ -147,6 +147,9 @@ body:has(.modal[open]){overflow:hidden}
 .pote b{display:block;font:600 1.45rem 'Fraunces',serif;margin:.15rem 0 .1rem;white-space:nowrap}
 .pote p{margin:0 0 .8rem;font-size:.9rem;color:var(--mut);line-height:1.35}
 .pote .trilho{height:6px;border-radius:999px;background:var(--bg2)}.pote .trilho i{display:block;height:100%;border-radius:999px;background:var(--c)}
+@media(min-width:760px){.potes{grid-template-columns:repeat(5,minmax(0,1fr));width:min(960px,calc(100vw - 2.5rem));margin-left:50%;transform:translateX(-50%)}
+.potes .pote{display:flex;flex-direction:column;padding:.95rem .85rem 1rem}.potes .pote p{flex:1}.potes .pote small{min-height:2.6em;font-size:.7rem}}
+@media(max-width:759px){.potes{grid-template-columns:repeat(2,minmax(0,1fr))}.potes .pote:last-child:nth-child(odd){grid-column:1/-1}}
 .mini{display:grid;gap:0;margin:1rem 0 1.2rem;border:1px solid var(--bd);border-radius:14px;overflow:hidden;background:var(--bg)}
 .mini div{display:flex;justify-content:space-between;padding:.6rem .95rem;border-bottom:1px solid var(--bd)}.mini div:last-child{border-bottom:0}
 .mini b{font-family:'Inter',sans-serif}.mini .total{background:var(--bg2);font-weight:600}
