@@ -6,26 +6,26 @@ destaque: sim
 
 # Minhas finanças (a partir de janeiro de 2027)
 
-*Criado em 23 de dezembro de 2026. É uma proposta: vou ajustando com os números de verdade. Clique em cada cartão para ver os detalhes.*
+*Criado em 23 de dezembro de 2026. Atualizado em 30/12 com a proposta oficial da Agropalma. É uma proposta: vou ajustando com os números de verdade. Clique em cada cartão para ver os detalhes.*
 
 <div class="painel">
-<div class="num"><small>Salário bruto</small><b>R$ 5.200</b><span>CLT, Agropalma</span></div>
-<div class="num"><small>Líquido</small><b>R$ 4.000</b><span>estimado, depois dos descontos</span></div>
-<div class="num"><small>Vale alimentação</small><b>R$ 450</b><span>só para comida</span></div>
+<div class="num"><small>Salário bruto</small><b>R$ 5.180</b><span>CLT, Agropalma</span></div>
+<div class="num"><small>Líquido</small><b>~R$ 4.450</b><span>estimado, já com INSS, IR, plano e refeitório</span></div>
+<div class="num"><small>Vale alimentação</small><b>R$ 410</b><span>sem custo, só para comida</span></div>
 <div class="num alerta"><small>Dívida Nubank</small><b>Futuro</b><span>2 empréstimos, PJ e PF</span></div>
 </div>
 
-> **A ideia:** eu vivo **como se ganhasse R$ 2.000 por mês**. Os outros R$ 2.000 vão para dois lugares: **R$ 1.000 para investimento** e **R$ 1.000 para a reserva de emergência**.
+> **A ideia:** eu vivo **como se ganhasse R$ 2.000 por mês**. O resto (uns **R$ 2.450**) vai para dois lugares: **R$ 1.200 para investimento** e **R$ 1.250 para a reserva de emergência**.
 >
 > **Sobrou?** O que eu não gastar dos R$ 2.000, quando cair o próximo salário, vai para a **reserva de emergência**. E assim vai indo.
 
 > **Janeiro:** eu já começo com **R$ 1.000 a mais**, de um serviço que eu fiz. *(Proposta: usar para começar a carteira de motorista.)*
 
-<div class="barra"><div class="c3" style="width:25%">Investimento · R$ 1.000</div><div class="c4" style="width:25%">Reserva · R$ 1.000</div><div class="c1" style="width:50%">Gastos · R$ 2.000</div></div>
+<div class="barra"><div class="c3" style="width:27%">Investimento · R$ 1.200</div><div class="c4" style="width:28%">Reserva · R$ 1.250</div><div class="c1" style="width:45%">Gastos · R$ 2.000</div></div>
 <ul class="legenda">
-<li><i class="c3"></i><span><b style="margin:0">Investimento</b> · para crescer; daqui sai a moto 🏍️</span><b>R$ 1.000</b></li>
-<li><i class="c4"></i><span><b style="margin:0">Reserva de emergência</b> · para imprevistos, mais o que sobrar do mês</span><b>R$ 1.000 + sobra</b></li>
-<li><i class="c1"></i><span><b style="margin:0">Gastos (metade)</b> · tudo cabe aqui: gastos do mês, lazer e compras à vista</span><b>R$ 2.000</b></li>
+<li><i class="c3"></i><span><b style="margin:0">Investimento</b> · para crescer; daqui sai a moto 🏍️</span><b>R$ 1.200</b></li>
+<li><i class="c4"></i><span><b style="margin:0">Reserva de emergência</b> · para imprevistos, mais o que sobrar do mês</span><b>R$ 1.250 + sobra</b></li>
+<li><i class="c1"></i><span><b style="margin:0">Gastos</b> · tudo cabe aqui: gastos do mês, lazer e compras à vista</span><b>R$ 2.000</b></li>
 </ul>
 
 **Dentro dos R$ 2.000 de gastos (proposta, vou ajustar quando souber o transporte):**
@@ -109,15 +109,43 @@ destaque: sim
 - ⬜ **Ar-condicionado** aqui em casa.
 - ⬜ **Reformar a minha casa.**
 
-O vale alimentação (R$ 450) fica só para comida.
+O vale alimentação (R$ 410) fica só para comida.
 
-## 💼 Salário e trabalho · O que eu sei hoje
+## 💼 Salário e contracheque · Do bruto ao líquido
 
-- **Trabalho:** Agropalma, a partir de 4 de janeiro de 2027.
-- **Salário:** uns R$ 5.200 CLT, mais R$ 450 de vale alimentação, mais outras coisas.
-- **Depois dos descontos:** acho que fica em **uns R$ 4.000 e pouco** líquido.
-- **Dívida:** entre **R$ 10 mil e R$ 15 mil** no Nubank (o que falta pagar). São dois empréstimos de R$ 10 mil: um na minha conta **PJ** e outro na minha conta **pessoa física**. Eu adiantei algumas parcelas.
-- **Quero:** investir uma parte do que ganho.
+- **Trabalho:** Agropalma, **Analista de Sistemas Pleno**. Começo em **4 de janeiro de 2027**.
+- **Salário bruto:** **R$ 5.180** (sem periculosidade, insalubridade ou adicional noturno).
+
+**Conta do mês (estimativa):**
+
+| | Valor |
+|---|---|
+| Salário bruto | R$ 5.180,00 |
+| INSS | − R$ 515,48 |
+| Imposto de Renda | − R$ 64,46 |
+| Plano de saúde (Unimed, 30% meu) | − R$ 108,36 |
+| Refeitório da empresa | − R$ 46,08 |
+| **Líquido que cai na conta** | **≈ R$ 4.445** |
+
+- **Vale alimentação:** mais **R$ 410** por mês, sem custo. Fica só para comida.
+- **Almoço:** o refeitório da empresa tem preço subsidiado (o desconto é de R$ 46,08 por mês; se eu faltar sem justificar, sobe para R$ 74,22).
+
+**Opcionais (só descontam se eu usar):**
+
+- **Cartão multibenefícios:** até R$ 350 por mês, descontado do salário **só se eu usar**. Se usar, sai dos meus R$ 2.000 de gastos.
+- **Plano odontológico** (Bradesco Dental): 100% pago por mim, se eu quiser.
+- **Wellhub** (academias, apps): descontado no contracheque se eu quiser. Pode ser bom para a academia.
+
+**De graça:** seguro de vida (R$ 50 mil) e o **Programa de Apoio Psicossocial** 24 horas (psicológico, social, jurídico e financeiro). Esse programa pode me ajudar com a psicóloga e até com a dívida.
+
+**Como fiz a conta:**
+
+- **INSS:** usei as alíquotas de 7,5%, 9%, 12% e 14%, com o salário mínimo de 2027 (R$ 1.743). As outras faixas de 2027 ainda são **previsão** (a tabela oficial sai em janeiro). Pode mudar alguns reais.
+- **Imposto de Renda:** em 2026 entrou a lei que zera o IR até R$ 5.000 e **reduz** até R$ 7.350. Como eu ganho R$ 5.180, pago só um pouquinho (uns R$ 64).
+- Vou confirmar tudo no **primeiro contracheque**.
+- Fontes: [Benway: tabelas INSS e IRRF 2027](https://benway.com.br/blog/tabela-inss-irrf-2027), [O Tempo: isenção do IR](https://www.otempo.com.br/economia/2026/12/16/a-isencao-do-ir-ate-r-5-mil-chega-a-declaracao-de-2027-mas-nem-todo-mundo-que-ganha-ate).
+
+**A dívida:** entre **R$ 10 mil e R$ 15 mil** no Nubank (o que falta pagar). São dois empréstimos de R$ 10 mil: um na conta **PJ** e outro na conta **pessoa física**. Eu adiantei algumas parcelas. Fica para o futuro.
 
 ## 🏦 Dívida do Nubank · Fica para o futuro
 
