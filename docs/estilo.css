@@ -116,7 +116,8 @@ body:has(.modal[open]){overflow:hidden}
 .pote b{display:block;font:600 1.45rem 'Fraunces',serif;margin:.15rem 0 .1rem;white-space:nowrap}
 .pote p{margin:0 0 .8rem;font-size:.9rem;color:var(--mut);line-height:1.35}
 .pote .trilho{height:6px;border-radius:999px;background:var(--bg2)}.pote .trilho i{display:block;height:100%;border-radius:999px;background:var(--c)}
-@media(min-width:760px){.potes{grid-template-columns:repeat(5,minmax(0,1fr));width:min(960px,calc(100vw - 2.5rem));margin-left:50%;transform:translateX(-50%)}
+@media(min-width:760px){.potes{grid-template-columns:repeat(5,minmax(0,1fr));margin-bottom:1rem}
+article:has(.cartoes){max-width:none}.cartoes{grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem;margin:1rem 0 2rem}.cartao{display:flex;flex-direction:column;justify-content:flex-start;padding:1rem 1.8rem 1rem 1rem}.cartao small{line-height:1.45}
 .potes .pote{display:flex;flex-direction:column;padding:.95rem .85rem 1rem}.potes .pote p{flex:1}.potes .pote small{min-height:2.6em;font-size:.7rem}}
 @media(max-width:759px){.potes{grid-template-columns:repeat(2,minmax(0,1fr))}.potes .pote:last-child:nth-child(odd){grid-column:1/-1}}
 .mini{display:grid;gap:0;margin:1rem 0 1.2rem;border:1px solid var(--bd);border-radius:14px;overflow:hidden;background:var(--bg)}
