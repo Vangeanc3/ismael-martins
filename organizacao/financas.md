@@ -6,40 +6,64 @@ destaque: sim
 
 # Minhas finanças (a partir de janeiro de 2027)
 
-*Criado em 23 de dezembro de 2026. Atualizado em 30/12 com a proposta oficial da Agropalma. É uma proposta: vou ajustando com os números de verdade. Clique em cada cartão para ver os detalhes.*
+*Salário líquido de uns R$ 4.445. Clique em cada cartão para ver os detalhes.*
 
-<div class="painel">
-<div class="num"><small>Salário bruto</small><b>R$ 5.180</b><span>CLT, Agropalma</span></div>
-<div class="num"><small>Líquido</small><b>~R$ 4.450</b><span>estimado, já com INSS, IR, plano e refeitório</span></div>
-<div class="num"><small>Vale alimentação</small><b>R$ 410</b><span>sem custo, só para comida</span></div>
-<div class="num alerta"><small>Dívida Nubank</small><b>Futuro</b><span>2 empréstimos, PJ e PF</span></div>
+<div class="potes">
+<div class="pote" style="--c:#c2542d"><div class="topo"><span class="ic">💸</span><span class="pct">45%</span></div><small>Gastos</small><b>R$ 2.000</b><p>Casa, mês, lazer, compras</p><div class="trilho"><i style="width:45%"></i></div></div>
+<div class="pote" style="--c:#4f7a65"><div class="topo"><span class="ic">📈</span><span class="pct">22%</span></div><small>Investimento</small><b>R$ 1.000</b><p>Daqui sai a moto 🏍️</p><div class="trilho"><i style="width:22%"></i></div></div>
+<div class="pote" style="--c:#3f6ea5"><div class="topo"><span class="ic">🛟</span><span class="pct">22%</span></div><small>Reserva de emergência</small><b>R$ 1.000</b><p>Para imprevistos</p><div class="trilho"><i style="width:22%"></i></div></div>
+<div class="pote" style="--c:#b08a2e"><div class="topo"><span class="ic">➕</span><span class="pct">10%</span></div><small>Sobra</small><b>~R$ 445</b><p>Vai para a reserva</p><div class="trilho"><i style="width:10%"></i></div></div>
 </div>
 
-> **A ideia:** eu vivo **como se ganhasse R$ 2.000 por mês**. O resto (uns **R$ 2.450**) vai para dois lugares: **R$ 1.200 para investimento** e **R$ 1.250 para a reserva de emergência**.
->
-> **Sobrou?** O que eu não gastar dos R$ 2.000, quando cair o próximo salário, vai para a **reserva de emergência**. E assim vai indo.
+## 💡 A ideia · Viver com R$ 2.000
 
-> **Janeiro:** eu já começo com **R$ 1.000 a mais**, de um serviço que eu fiz. *(Proposta: usar para começar a carteira de motorista.)*
+- Eu vivo **como se ganhasse R$ 2.000 por mês**.
+- Do resto: **R$ 1.000 para investimento** e **R$ 1.000 para a reserva de emergência**.
+- O líquido deve ficar em uns **R$ 4.445**, então sobram uns **R$ 445**. Essa sobra vai para a **reserva**.
+- **Sobrou dos R$ 2.000?** Quando cair o próximo salário, o que eu não gastei vai para a **reserva**. E assim vai indo.
+- **Janeiro:** eu começo com **R$ 1.000 a mais**, de um serviço que eu fiz.
 
-<div class="barra"><div class="c3" style="width:27%">Investimento · R$ 1.200</div><div class="c4" style="width:28%">Reserva · R$ 1.250</div><div class="c1" style="width:45%">Gastos · R$ 2.000</div></div>
-<ul class="legenda">
-<li><i class="c3"></i><span><b style="margin:0">Investimento</b> · para crescer; daqui sai a moto 🏍️</span><b>R$ 1.200</b></li>
-<li><i class="c4"></i><span><b style="margin:0">Reserva de emergência</b> · para imprevistos, mais o que sobrar do mês</span><b>R$ 1.250 + sobra</b></li>
-<li><i class="c1"></i><span><b style="margin:0">Gastos</b> · tudo cabe aqui: gastos do mês, lazer e compras à vista</span><b>R$ 2.000</b></li>
-</ul>
+## 📅 Primeiro salário · O que fazer em fevereiro
 
-**Dentro dos R$ 2.000 de gastos (proposta, vou ajustar quando souber o transporte):**
+*Eu começo em 4 de janeiro. O primeiro salário deve cair no começo de fevereiro (confirmar a data com a empresa).*
 
-<div class="painel">
-<div class="num"><small>Gastos do mês</small><b>~R$ 800</b><span>transporte, suplementos, Triunfo, Elite, academia</span></div>
-<div class="num"><small>Lazer</small><b>~R$ 600</b><span>se eu tiver tempo</span></div>
-<div class="num"><small>Compras à vista</small><b>~R$ 600</b><span>juntando para a compra da vez</span></div>
+**Janeiro (antes do salário):**
+
+- Tenho os **R$ 1.000** do serviço. Proposta: usar para **começar a carteira de motorista** (prioridade 1). Se sobrar, vai para os gastos de janeiro (transporte até o salário cair).
+
+**Fevereiro (quando cair o salário, uns R$ 4.445):**
+
+1. **No mesmo dia**, separar os potes: **R$ 1.000** para investimento, **R$ 1.000 + R$ 445** para a reserva. Assim eu não gasto sem querer.
+2. Dos **R$ 2.000** de gastos:
+   - **R$ 400** para ajudar em casa.
+   - Pagar o **transporte** e o que for do mês (Elite, academia, suplementos, Triunfo).
+   - **Compras:** terminar de pagar a **carteira de motorista**, se ainda faltar.
+   - Lazer com o que sobrar, sem passar dos R$ 2.000.
+3. Ver o **contracheque** e acertar os números deste site.
+
+## 💸 Gastos · Dentro dos R$ 2.000
+
+*Proposta. Vou ajustar quando souber o transporte e quanto ajudar em casa.*
+
+<div class="mini">
+<div><span>🏠 Ajudar em casa</span><b>R$ 400</b></div>
+<div><span>🚌 Gastos do mês</span><b>R$ 700</b></div>
+<div><span>🎉 Lazer</span><b>R$ 500</b></div>
+<div><span>🛒 Compras à vista</span><b>R$ 400</b></div>
+<div class="total"><span>Total</span><b>R$ 2.000</b></div>
 </div>
+
+- **Ajudar em casa:** eu ainda não sei com o quê. Sugestão: uns **R$ 400** por mês (conta de luz, internet ou mercado). Vou combinar em casa.
+- **Gastos do mês:** transporte (acho que vai ser grande), suplementos, Projetivo da Triunfo, Elite e academia.
+- **Lazer:** eu pensei em R$ 600 a R$ 800, mas com a ajuda em casa fica uns R$ 500. Isso se eu tiver tempo para lazer.
+- **Compras à vista** (veja o cartão Compras): carteira, computador, celular e piano. Uma de cada vez.
+- **Cartão multibenefícios** (até R$ 350): se eu usar, sai daqui.
+- **Hoje eu não tenho gasto nenhum.** Como vou trabalhar longe, os gastos vão aumentar.
 
 ## 🏍️ A moto · O foco agora
 
 - **R$ 1.000 por mês vão para investimento.** É desse dinheiro que sai a moto.
-- **R$ 1.000 por mês vão para a reserva de emergência**, mais o que sobrar dos gastos. A reserva é só para imprevistos: fica numa caixinha do Nubank ou num CDB com liquidez diária, para eu poder tirar na hora.
+- **R$ 1.000 por mês vão para a reserva de emergência**, mais a sobra do líquido e o que sobrar dos gastos. A reserva é só para imprevistos: fica numa caixinha do Nubank ou num CDB com liquidez diária, para eu poder tirar na hora.
 - O investimento pode ficar num lugar que rende mais (Tesouro Selic, CDB), porque eu não vou precisar dele de repente.
 - Ainda falta definir: **qual moto** e **quanto custa**. Com isso dá para saber em quantos meses eu compro.
 - Lembrete: para pilotar, também preciso **tirar a carteira** (A). Já está nas minhas metas de 2027.
@@ -76,29 +100,18 @@ destaque: sim
 - Os valores vêm de sites de guia, não do Detran. Vou confirmar no Detran-PA.
 - Fontes: [Estuda CNH: quanto custa no PA](https://www.estudacnh.com.br/blog/quanto-custa-cnh-pa), [Estuda CNH: como tirar no PA](https://www.estudacnh.com.br/blog/como-tirar-cnh-pa), [CNH Pai D'égua](https://consultadeplaca.net/blog/cnh-pai-degua).
 
-## 💸 Meus gastos · O que eu vou gastar todo mês
-
-- **Hoje eu não tenho gasto nenhum.** Como vou trabalhar longe, os gastos vão aumentar.
-- **Todo mês:**
-  - **Transporte:** acho que vai ser um gasto grande. Ainda não sei quanto.
-  - **Suplementos** de saúde.
-  - **Projetivo da Triunfo:** vai ser um investimento em mim, com um gasto todo mês.
-  - **Lazer:** uns **R$ 600 a R$ 800** por mês. Isso se eu tiver tempo para lazer.
-- **Compras de uma vez só** (veja o cartão Compras): carteira de motorista, consertar o computador, celular novo (o meu está quase morrendo) e um piano.
-- **Regra:** metade do salário é investimento e metade é gasto. Gastos do mês, lazer e compras: tudo tem que caber nos **R$ 2.000**.
-
 ## 🛒 Compras · Carteira, computador, celular e piano
 
 **Regra:** eu vou juntando o dinheiro e pago **à vista, numa lapada só**. Uma compra de cada vez, nesta ordem de prioridade:
 
 <div class="painel">
 <div class="num"><small>1. Carteira de motorista</small><b>até R$ 2.000</b><span>talvez R$ 900 a 1.100 sem autoescola</span></div>
-<div class="num"><small>2. Consertar o computador</small><b>R$ 2.000</b><span>pronto em uns 7 meses</span></div>
-<div class="num"><small>3. Celular novo (iPhone)</small><b>R$ 5.000</b><span>pronto em uns 15 meses</span></div>
+<div class="num"><small>2. Consertar o computador</small><b>R$ 2.000</b><span>pronto em uns 5 meses</span></div>
+<div class="num"><small>3. Celular novo (iPhone)</small><b>R$ 5.000</b><span>pronto em uns 18 meses</span></div>
 <div class="num"><small>4. Piano</small><b>?</b><span>valor a ver</span></div>
 </div>
 
-- As compras saem dos **R$ 2.000 de gastos**, nunca do investimento. Com uns **R$ 600 por mês** para compras, os prazos ficam como nos cartões acima. O que sobrar no fim do mês vai para a reserva de emergência.
+- As compras saem dos **R$ 2.000 de gastos**, nunca do investimento. Com uns **R$ 400 por mês** para compras, os prazos ficam como nos cartões acima. O que sobrar no fim do mês vai para a reserva de emergência.
 - Juntou o valor da compra da vez, eu pago à vista e começo a juntar para a próxima.
 - As três primeiras somam **R$ 9.000**, mais o piano. Os valores são o que eu acho; vou confirmar os preços.
 

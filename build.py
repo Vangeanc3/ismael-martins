@@ -135,6 +135,19 @@ th,td{padding:.6rem .9rem;text-align:left;border-bottom:1px solid var(--bd)}th{f
 .cartao summary i{position:absolute;right:1rem;top:1rem;font:600 1.3rem 'Inter',sans-serif;font-style:normal;color:var(--ac);transition:transform .2s}
 .cartao[open]{grid-column:1/-1;transform:none;border-color:var(--ac)}.cartao[open] summary i{transform:rotate(45deg)}
 .cartao .dentro{padding:0 1.3rem 1.2rem;border-top:1px solid var(--bd)}
+.potes{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.7rem;margin:1.6rem 0 2rem}
+.pote{position:relative;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:1rem .95rem 1.05rem;box-shadow:var(--sh);overflow:hidden}
+.pote::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c)}
+.pote .topo{display:flex;justify-content:space-between;align-items:center;margin-bottom:.7rem}
+.pote .ic{width:2.4rem;height:2.4rem;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;background:color-mix(in srgb,var(--c) 14%,transparent)}
+.pote .pct{font:600 .75rem 'Inter',sans-serif;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);padding:.2rem .55rem;border-radius:999px}
+.pote small{display:block;font:600 .75rem 'Inter',sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.pote b{display:block;font:600 1.45rem 'Fraunces',serif;margin:.15rem 0 .1rem;white-space:nowrap}
+.pote p{margin:0 0 .8rem;font-size:.9rem;color:var(--mut);line-height:1.35}
+.pote .trilho{height:6px;border-radius:999px;background:var(--bg2)}.pote .trilho i{display:block;height:100%;border-radius:999px;background:var(--c)}
+.mini{display:grid;gap:0;margin:1rem 0 1.2rem;border:1px solid var(--bd);border-radius:14px;overflow:hidden;background:var(--bg)}
+.mini div{display:flex;justify-content:space-between;padding:.6rem .95rem;border-bottom:1px solid var(--bd)}.mini div:last-child{border-bottom:0}
+.mini b{font-family:'Inter',sans-serif}.mini .total{background:var(--bg2);font-weight:600}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:3rem 1rem}
 .aviso{background:var(--ac);color:#fff;text-align:center;font:600 .8rem 'Inter',sans-serif;padding:.4rem}
 """
