@@ -9,21 +9,21 @@ destaque: sim
 <div class="sec">Resumo do mês <span>salário líquido de uns R$ 4.445</span></div>
 
 <div class="gastos">
-<div class="gtotal"><small>Gastos do mês</small><b>R$ 2.410</b><p>R$ 2.000 do salário + R$ 410 de vale alimentação</p></div>
+<div class="gtotal"><small>Gastos do mês</small><b>R$ 2.000</b><p>Do salário. O vale alimentação (R$ 410) é à parte</p></div>
 <ul>
 <li><button type="button" data-m="g-casa"><span>🏠 Ajudar em casa <em>sugestão</em></span><b>R$ 400</b><i>›</i></button></li>
 <li><button type="button" data-m="g-mes"><span>🚌 Transporte, academia, Elite, Triunfo</span><b>R$ 850</b><i>›</i></button></li>
 <li><button type="button" data-m="g-lazer"><span>🎉 Lazer</span><b>R$ 480</b><i>›</i></button></li>
-<li><button type="button" data-m="g-compras"><span>🛒 Compras à vista</span><b>R$ 530</b><i>›</i></button></li>
-<li><button type="button" data-m="g-vale"><span>💊 Suplementos <em>pelo vale</em></span><b>R$ 150</b><i>›</i></button></li>
+<li><button type="button" data-m="g-compras"><span>🛒 Compras à vista</span><b>R$ 270</b><i>›</i></button></li>
+<li><button type="button" data-m="g-vale"><span>🍽️ Vale: suplementos e alimentação <em>à parte</em></span><b>R$ 410</b><i>›</i></button></li>
 </ul>
 </div>
 
 <dialog class="modal" id="g-casa" aria-label="🏠 Ajudar em casa"><header><div><b>🏠 Ajudar em casa</b><small>R$ 400 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Ainda é uma <b>sugestão</b>. Eu não sei com o que vou ajudar. Pode ser conta de luz, internet ou mercado. Vou combinar em casa.</p></div></dialog>
 <dialog class="modal" id="g-mes" aria-label="Transporte, academia, Elite, Triunfo"><header><div><b>Transporte, academia, Elite, Triunfo</b><small>R$ 850 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><div class="mini"><div><span>🚗 Transporte (Uber)</span><b>R$ 300</b></div><div><span>🏋️ Academia</span><b>R$ 150</b></div><div><span>📚 Elite Concursos</span><b>R$ 150</b></div><div><span>🚀 Triunfo</span><b>R$ 250</b></div><div class="total"><span>Total</span><b>R$ 850</b></div></div><ul><li><strong>🚗 Transporte (Uber):</strong> Gasto mensal com Uber. Vou conferir quando começar a trabalhar.</li><li><strong>🏋️ Academia:</strong> É a minha saúde, eu não abro mão.</li><li><strong>📚 Elite Concursos:</strong> Polícia Civil, de segunda a sexta, das 19h às 22h.</li><li><strong>🚀 Triunfo:</strong> O projeto da Triunfo. É um investimento em mim.</li></ul></div></dialog>
 <dialog class="modal" id="g-lazer" aria-label="🎉 Lazer"><header><div><b>🎉 Lazer</b><small>R$ 480 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Nos fins de semana, sábado e domingo. R$ 120 por fim de semana, 4 fins de semana: R$ 480.</p></div></dialog>
-<dialog class="modal" id="g-compras" aria-label="🛒 Compras à vista"><header><div><b>🛒 Compras à vista</b><small>R$ 530 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Compras para mim, pagas de uma vez: um sapato, uma roupa, e também carteira, computador, celular e piano.</p><div class="mini"><div><span>Do salário</span><b>R$ 270</b></div><div><span>Resto do vale alimentação</span><b>R$ 260</b></div><div class="total"><span>Total</span><b>R$ 530</b></div></div><p><strong>Atenção:</strong> vale alimentação normalmente só passa em mercado e lugar de comida. Se não der para comprar roupa ou sapato com ele, sobram R$ 270 para compras.</p></div></dialog>
-<dialog class="modal" id="g-vale" aria-label="💊 Suplementos e vale alimentação"><header><div><b>💊 Suplementos e vale alimentação</b><small>Vale de R$ 410 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><div class="mini"><div><span>💊 Suplementos</span><b>R$ 150</b></div><div><span>Resto, vai para compras à vista</span><b>R$ 260</b></div><div class="total"><span>Vale alimentação</span><b>R$ 410</b></div></div><p>Confirmar se dá para comprar os suplementos com o vale.</p></div></dialog>
+<dialog class="modal" id="g-compras" aria-label="🛒 Compras à vista"><header><div><b>🛒 Compras à vista</b><small>R$ 270 por mês, do salário</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Compras para mim, pagas de uma vez: um sapato, uma roupa, e também carteira, computador, celular e piano. O vale não entra aqui.</p></div></dialog>
+<dialog class="modal" id="g-vale" aria-label="🍽️ Vale alimentação"><header><div><b>🍽️ Vale alimentação</b><small>R$ 410 por mês, à parte dos R$ 2.000</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><div class="mini"><div><span>💊 Suplementos</span><b>R$ 150</b></div><div><span>🛒 Alimentação (pode ser no Formosa)</span><b>R$ 260</b></div><div class="total"><span>Total</span><b>R$ 410</b></div></div><p>Confirmar se dá para comprar os suplementos com o vale.</p></div></dialog>
 
 <div class="faixa">
 <div style="--c:#4f7a65"><small>Investimento</small><b>R$ 1.000</b><p>Só investir</p></div>
@@ -36,7 +36,7 @@ destaque: sim
 <ol class="passos">
 <li><b>Separar no mesmo dia</b><p>R$ 1.000 para investimento e R$ 1.445 para a reserva.</p></li>
 <li><b>Ajudar em casa</b><p>R$ 400 (vou combinar em casa).</p></li>
-<li><b>Pagar o mês</b><p>Transporte, academia, Elite e Triunfo (R$ 850), o lazer de R$ 480 e R$ 270 para compras. Os suplementos saem do vale.</p></li>
+<li><b>Pagar o mês</b><p>Transporte, academia, Elite e Triunfo (R$ 850), o lazer de R$ 480 e R$ 270 para compras. Os suplementos e a alimentação saem do vale.</p></li>
 <li><b>Conferir o contracheque</b><p>E acertar os números deste site.</p></li>
 </ol>
 
@@ -102,7 +102,7 @@ destaque: sim
 <div class="num"><small>4. Piano</small><b>?</b><span>valor a ver</span></div>
 </div>
 
-- As compras saem dos **R$ 2.000 de gastos**, nunca do investimento. São R$ 270 do salário, mais o que der para usar do vale (até R$ 260).
+- As compras saem dos **R$ 2.000 de gastos**, nunca do investimento. São R$ 270 por mês, do salário.
 - Juntou o valor da compra da vez, eu pago à vista e começo a juntar para a próxima.
 - As três primeiras somam **R$ 9.000**, mais o piano. Os valores são o que eu acho; vou confirmar os preços.
 
@@ -113,7 +113,7 @@ destaque: sim
 - ⬜ **Ar-condicionado** aqui em casa.
 - ⬜ **Reformar a minha casa.**
 
-O vale alimentação (R$ 410) é à parte dos R$ 2.000: suplementos (R$ 150) e o resto para compras.
+O vale alimentação (R$ 410) é à parte dos R$ 2.000: suplementos (R$ 150) e alimentação (R$ 260).
 
 ## 💼 Salário e contracheque · Do bruto ao líquido
 
@@ -131,7 +131,7 @@ O vale alimentação (R$ 410) é à parte dos R$ 2.000: suplementos (R$ 150) e o
 | Refeitório da empresa | − R$ 46,08 |
 | **Líquido que cai na conta** | **≈ R$ 4.445** |
 
-- **Vale alimentação:** mais **R$ 410** por mês, sem custo. É à parte dos R$ 2.000: suplementos e compras.
+- **Vale alimentação:** mais **R$ 410** por mês, sem custo. É à parte dos R$ 2.000: suplementos e alimentação.
 - **Almoço:** o refeitório da empresa tem preço subsidiado (o desconto é de R$ 46,08 por mês; se eu faltar sem justificar, sobe para R$ 74,22).
 
 **Opcionais (só descontam se eu usar):**
