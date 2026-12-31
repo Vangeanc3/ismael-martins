@@ -162,7 +162,7 @@ article:has(.cartoes){max-width:none}.cartoes{grid-template-columns:repeat(5,min
 .gastos ul{list-style:none;margin:0;padding:.6rem 1.6rem}.gastos li{display:flex;justify-content:space-between;gap:1rem;margin:0;padding:.65rem 0;border-bottom:1px solid var(--bd)}
 .gastos li:last-child{border-bottom:0}.gastos li::before,.gastos li::marker{content:none}.gastos li b{font-family:'Inter',sans-serif;white-space:nowrap}
 .gastos em{font:500 .75rem 'Inter',sans-serif;color:var(--mut);font-style:normal;margin-left:.4rem}
-.faixa{display:grid;grid-template-columns:repeat(4,1fr);margin-top:1.2rem}
+.faixa{display:grid;grid-template-columns:repeat(3,1fr);margin-top:1.2rem}
 .faixa>div{padding:.2rem 1.1rem;border-left:4px solid var(--c)}
 .faixa small{display:block;font:600 .72rem 'Inter',sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}.faixa b{display:block;font:600 1.6rem 'Fraunces',serif}.faixa p{margin:0;font-size:.9rem;color:var(--mut);line-height:1.35}
 ol.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;list-style:none;padding:0;margin:0;counter-reset:p}
