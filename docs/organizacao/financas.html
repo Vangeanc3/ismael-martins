@@ -10,15 +10,27 @@
 <div class="sec">Resumo do mês <span>salário líquido de uns R$ 4.445</span></div>
 
 <div class="gastos">
-<div class="gtotal"><small>Gastos do mês</small><b>R$ 2.000</b><p>Eu vivo com esse valor</p></div>
+<div class="gtotal"><small>Gastos do mês</small><b>R$ 2.000</b><p>Eu vivo com esse valor. Fixos (Uber, academia, Elite, suplementos, Triunfo): R$ 1.000. Clique num item para ver.</p></div>
 <ul>
-<li><span>🏠 Ajudar em casa <em>sugestão</em></span><b>R$ 400</b></li>
-<li><span>🚌 Transporte, academia, Elite, suplementos, Triunfo</span><b>R$ 700</b></li>
-<li><span>🎉 Lazer</span><b>R$ 500</b></li>
-<li><span>🛒 Compras à vista</span><b>R$ 400</b></li>
+<li><button type="button" data-m="g-casa"><span>🏠 Ajudar em casa</span><b>R$ 400</b><i>›</i></button></li>
+<li><button type="button" data-m="g-uber"><span>🚗 Transporte (Uber)</span><b>R$ 300</b><i>›</i></button></li>
+<li><button type="button" data-m="g-academia"><span>🏋️ Academia</span><b>R$ 150</b><i>›</i></button></li>
+<li><button type="button" data-m="g-elite"><span>📚 Elite Concursos</span><b>R$ 150</b><i>›</i></button></li>
+<li><button type="button" data-m="g-supl"><span>💊 Suplementos</span><b>R$ 150</b><i>›</i></button></li>
+<li><button type="button" data-m="g-triunfo"><span>🚀 Triunfo</span><b>R$ 250</b><i>›</i></button></li>
+<li><button type="button" data-m="g-lazer"><span>🎉 Lazer</span><b>R$ 480</b><i>›</i></button></li>
+<li><button type="button" data-m="g-compras"><span>🛒 Compras à vista</span><b>R$ 120</b><i>›</i></button></li>
 </ul>
 </div>
 
+<p><dialog class="modal" id="g-casa" aria-label="🏠 Ajudar em casa"><header><div><b>🏠 Ajudar em casa</b><small>R$ 400 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Ainda é uma <b>sugestão</b>. Eu não sei com o que vou ajudar. Pode ser conta de luz, internet ou mercado. Vou combinar em casa.</p></div></dialog>
+<dialog class="modal" id="g-uber" aria-label="🚗 Transporte (Uber)"><header><div><b>🚗 Transporte (Uber)</b><small>R$ 300 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Gasto mensal com Uber. Acho que o transporte vai ser um gasto grande, vou conferir quando começar a trabalhar.</p></div></dialog>
+<dialog class="modal" id="g-academia" aria-label="🏋️ Academia"><header><div><b>🏋️ Academia</b><small>R$ 150 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Mensalidade da academia. É a minha saúde, eu não abro mão.</p></div></dialog>
+<dialog class="modal" id="g-elite" aria-label="📚 Elite Concursos"><header><div><b>📚 Elite Concursos</b><small>R$ 150 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Curso para a Polícia Civil, de segunda a sexta, das 19h às 22h. Eu não vou desistir do Elite.</p></div></dialog>
+<dialog class="modal" id="g-supl" aria-label="💊 Suplementos"><header><div><b>💊 Suplementos</b><small>R$ 150 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Vitaminas e suplementos de saúde.</p></div></dialog>
+<dialog class="modal" id="g-triunfo" aria-label="🚀 Triunfo"><header><div><b>🚀 Triunfo</b><small>R$ 250 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>O projeto da Triunfo. É um investimento em mim.</p></div></dialog>
+<dialog class="modal" id="g-lazer" aria-label="🎉 Lazer"><header><div><b>🎉 Lazer</b><small>R$ 480 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Nos fins de semana, sábado e domingo. R$ 120 por fim de semana, 4 fins de semana: R$ 480.</p></div></dialog>
+<dialog class="modal" id="g-compras" aria-label="🛒 Compras à vista"><header><div><b>🛒 Compras à vista</b><small>R$ 120 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>É o que sobra dos R$ 2.000. São as compras pontuais, que eu junto e pago de uma vez só, sem parcelar: carteira de motorista, conserto do computador, celular novo e piano, nessa ordem. Com R$ 120 por mês vai devagar.</p></div></dialog></p>
 <div class="faixa">
 <div style="--c:#4f7a65"><small>Investimento</small><b>R$ 1.000</b><p>Só investir</p></div>
 <div style="--c:#3f6ea5"><small>Reserva de emergência</small><b>R$ 1.000</b><p>Para imprevistos</p></div>
@@ -30,8 +42,8 @@
 
 <ol class="passos">
 <li><b>Separar no mesmo dia</b><p>R$ 1.000 para investimento e R$ 1.445 para a reserva.</p></li>
-<li><b>Ajudar em casa</b><p>R$ 400 (sugestão, vou combinar em casa).</p></li>
-<li><b>Pagar o mês</b><p>Transporte, Elite, academia, suplementos, Triunfo. Juntar para a carteira de motorista.</p></li>
+<li><b>Ajudar em casa</b><p>R$ 400 (vou combinar em casa).</p></li>
+<li><b>Pagar o mês</b><p>Os fixos de R$ 1.000, o lazer de R$ 480 e guardar R$ 120 para as compras.</p></li>
 <li><b>Conferir o contracheque</b><p>E acertar os números deste site.</p></li>
 </ol>
 
@@ -45,16 +57,12 @@
 <li>Do resto: <strong>R$ 1.000 para investimento</strong> e <strong>R$ 1.000 para a reserva de emergência</strong>.</li>
 <li>O líquido deve ficar em uns <strong>R$ 4.445</strong>, então sobram uns <strong>R$ 445</strong>. Essa sobra vai para a <strong>reserva</strong>.</li>
 <li><strong>Sobrou dos R$ 2.000?</strong> Quando cair o próximo salário, o que eu não gastei vai para a <strong>reserva</strong>. E assim vai indo.</li>
-<li><strong>Extra:</strong> os <strong>R$ 1.000</strong> de um serviço, em janeiro, são <strong>à parte</strong>. Não entram no salário nem nesta divisão.</li>
-</ul>
-<h3>Sobre os gastos</h3>
-<ul>
-<li><strong>Ajudar em casa:</strong> eu ainda não sei com o quê. Sugestão: uns <strong>R$ 400</strong> por mês (conta de luz, internet ou mercado). Vou combinar em casa.</li>
-<li><strong>Gastos do mês:</strong> transporte (acho que vai ser grande), suplementos, Projetivo da Triunfo, Elite e academia.</li>
-<li><strong>Lazer:</strong> eu pensei em R$ 600 a R$ 800, mas com a ajuda em casa fica uns R$ 500. Isso se eu tiver tempo para lazer.</li>
-<li><strong>Compras à vista</strong> (veja o cartão Compras): carteira, computador, celular e piano. Uma de cada vez.</li>
-<li><strong>Cartão multibenefícios</strong> (até R$ 350): se eu usar, sai daqui.</li>
-<li><strong>Hoje eu não tenho gasto nenhum.</strong> Como vou trabalhar longe, os gastos vão aumentar.</li>
+<li>
+<p><strong>Extra:</strong> os <strong>R$ 1.000</strong> de um serviço, em janeiro, são <strong>à parte</strong>. Não entram no salário nem nesta divisão.</p>
+</li>
+<li>
+<p><strong>Cartão multibenefícios</strong> (até R$ 350): se eu usar, sai dos R$ 2.000.</p>
+</li>
 </ul>
 </div></dialog><button type="button" class="cartao" data-m="m1"><b>📈 Investimento e reserva</b><small>Só guardar e investir</small><i>+</i></button><dialog class="modal" id="m1" aria-label="📈 Investimento e reserva"><header><div><b>📈 Investimento e reserva</b><small>Só guardar e investir</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <ul>
@@ -96,13 +104,13 @@
 <p><strong>Regra:</strong> eu vou juntando o dinheiro e pago <strong>à vista, numa lapada só</strong>. Uma compra de cada vez, nesta ordem de prioridade:</p>
 <div class="painel">
 <div class="num"><small>1. Carteira de motorista</small><b>até R$ 2.000</b><span>talvez R$ 900 a 1.100 sem autoescola</span></div>
-<div class="num"><small>2. Consertar o computador</small><b>R$ 2.000</b><span>pronto em uns 5 meses</span></div>
-<div class="num"><small>3. Celular novo (iPhone)</small><b>R$ 5.000</b><span>pronto em uns 18 meses</span></div>
+<div class="num"><small>2. Consertar o computador</small><b>R$ 2.000</b><span>uns 17 meses com R$ 120</span></div>
+<div class="num"><small>3. Celular novo (iPhone)</small><b>R$ 5.000</b><span>uns 42 meses com R$ 120</span></div>
 <div class="num"><small>4. Piano</small><b>?</b><span>valor a ver</span></div>
 </div>
 
 <ul>
-<li>As compras saem dos <strong>R$ 2.000 de gastos</strong>, nunca do investimento. Com uns <strong>R$ 400 por mês</strong> para compras, os prazos ficam como nos cartões acima. O que sobrar no fim do mês vai para a reserva de emergência.</li>
+<li>As compras saem dos <strong>R$ 2.000 de gastos</strong>, nunca do investimento. Sobram <strong>R$ 120 por mês</strong> para elas, então os prazos ficam longos. Os prazos acima contam só esse valor, uma compra depois da outra.</li>
 <li>Juntou o valor da compra da vez, eu pago à vista e começo a juntar para a próxima.</li>
 <li>As três primeiras somam <strong>R$ 9.000</strong>, mais o piano. Os valores são o que eu acho; vou confirmar os preços.</li>
 </ul>
@@ -233,11 +241,11 @@
 <li>⬜ <strong>28, 29 ou 30/12:</strong> ver a carteira de motorista (baixar o app CNH do Brasil, ver o preço no Detran-PA e de instrutor ou autoescola).</li>
 <li>⬜ Abrir a caixinha da reserva e escolher onde investir.</li>
 <li>⬜ (Futuro) Juntar contratos, comprovantes e extrato dos dois empréstimos.</li>
-<li>⬜ Descobrir quanto vou gastar de transporte por mês (ainda não sei).</li>
+<li>⬜ Conferir se R$ 300 por mês de Uber dá para o transporte.</li>
 <li>⬜ Ver o preço do Projetivo da Triunfo e dos suplementos.</li>
 <li>⬜ Confirmar o preço da carteira, do conserto do computador, do iPhone e do piano.</li>
-<li>⬜ Anotar os meus gastos fixos de verdade (para ver se cabem nos R$ 2.000 de gastos).</li>
+<li>⬜ Anotar os meus gastos fixos de verdade (para ver se batem com o plano).</li>
 <li>⬜ Ver o primeiro contracheque e acertar os números.</li>
 </ul>
-<p>Veja também: <a href="rotina.html">Minha rotina</a>.</p></div></dialog></div><script>document.querySelectorAll('.cartao').forEach(function(c){var d=document.getElementById(c.dataset.m);c.addEventListener('click',function(){d.showModal();d.scrollTop=0});d.querySelector('.fechar').addEventListener('click',function(){d.close()});d.addEventListener('click',function(e){if(e.target===d)d.close()})})</script></article></div>
+<p>Veja também: <a href="rotina.html">Minha rotina</a>.</p></div></dialog></div><script>document.querySelectorAll('[data-m]').forEach(function(c){var d=document.getElementById(c.dataset.m);c.addEventListener('click',function(){d.showModal();d.scrollTop=0});d.querySelector('.fechar').addEventListener('click',function(){d.close()});d.addEventListener('click',function(e){if(e.target===d)d.close()})})</script></article></div>
 <footer>Escrito por mim, para mim.</footer></body></html>

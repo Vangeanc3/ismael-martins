@@ -144,5 +144,7 @@ article:has(.cartoes) .cartao{box-shadow:none;border-radius:12px;padding:.85rem 
 .cartao b{font-size:1rem}.cartao small{font-size:.82rem}
 article:has(.cartoes) .cartao i{content:"";top:50%;transform:translateY(-50%);font-size:0}
 article:has(.cartoes) .cartao i::after{content:"›";font:600 1.6rem 'Inter',sans-serif;color:var(--ac)}
+.gastos li{padding:0}.gastos li button{display:flex;align-items:center;gap:.8rem;width:100%;padding:.55rem .2rem;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.gastos li button span{margin-right:auto}.gastos li button i{font:600 1.4rem 'Inter',sans-serif;font-style:normal;color:var(--ac)}.gastos li button:hover span{color:var(--ac)}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:3rem 1rem}
 .aviso{background:var(--ac);color:#fff;text-align:center;font:600 .8rem 'Inter',sans-serif;padding:.4rem}

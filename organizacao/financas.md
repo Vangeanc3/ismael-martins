@@ -9,14 +9,27 @@ destaque: sim
 <div class="sec">Resumo do mês <span>salário líquido de uns R$ 4.445</span></div>
 
 <div class="gastos">
-<div class="gtotal"><small>Gastos do mês</small><b>R$ 2.000</b><p>Eu vivo com esse valor</p></div>
+<div class="gtotal"><small>Gastos do mês</small><b>R$ 2.000</b><p>Eu vivo com esse valor. Fixos (Uber, academia, Elite, suplementos, Triunfo): R$ 1.000. Clique num item para ver.</p></div>
 <ul>
-<li><span>🏠 Ajudar em casa <em>sugestão</em></span><b>R$ 400</b></li>
-<li><span>🚌 Transporte, academia, Elite, suplementos, Triunfo</span><b>R$ 700</b></li>
-<li><span>🎉 Lazer</span><b>R$ 500</b></li>
-<li><span>🛒 Compras à vista</span><b>R$ 400</b></li>
+<li><button type="button" data-m="g-casa"><span>🏠 Ajudar em casa</span><b>R$ 400</b><i>›</i></button></li>
+<li><button type="button" data-m="g-uber"><span>🚗 Transporte (Uber)</span><b>R$ 300</b><i>›</i></button></li>
+<li><button type="button" data-m="g-academia"><span>🏋️ Academia</span><b>R$ 150</b><i>›</i></button></li>
+<li><button type="button" data-m="g-elite"><span>📚 Elite Concursos</span><b>R$ 150</b><i>›</i></button></li>
+<li><button type="button" data-m="g-supl"><span>💊 Suplementos</span><b>R$ 150</b><i>›</i></button></li>
+<li><button type="button" data-m="g-triunfo"><span>🚀 Triunfo</span><b>R$ 250</b><i>›</i></button></li>
+<li><button type="button" data-m="g-lazer"><span>🎉 Lazer</span><b>R$ 480</b><i>›</i></button></li>
+<li><button type="button" data-m="g-compras"><span>🛒 Compras à vista</span><b>R$ 120</b><i>›</i></button></li>
 </ul>
 </div>
+
+<dialog class="modal" id="g-casa" aria-label="🏠 Ajudar em casa"><header><div><b>🏠 Ajudar em casa</b><small>R$ 400 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Ainda é uma <b>sugestão</b>. Eu não sei com o que vou ajudar. Pode ser conta de luz, internet ou mercado. Vou combinar em casa.</p></div></dialog>
+<dialog class="modal" id="g-uber" aria-label="🚗 Transporte (Uber)"><header><div><b>🚗 Transporte (Uber)</b><small>R$ 300 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Gasto mensal com Uber. Acho que o transporte vai ser um gasto grande, vou conferir quando começar a trabalhar.</p></div></dialog>
+<dialog class="modal" id="g-academia" aria-label="🏋️ Academia"><header><div><b>🏋️ Academia</b><small>R$ 150 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Mensalidade da academia. É a minha saúde, eu não abro mão.</p></div></dialog>
+<dialog class="modal" id="g-elite" aria-label="📚 Elite Concursos"><header><div><b>📚 Elite Concursos</b><small>R$ 150 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Curso para a Polícia Civil, de segunda a sexta, das 19h às 22h. Eu não vou desistir do Elite.</p></div></dialog>
+<dialog class="modal" id="g-supl" aria-label="💊 Suplementos"><header><div><b>💊 Suplementos</b><small>R$ 150 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Vitaminas e suplementos de saúde.</p></div></dialog>
+<dialog class="modal" id="g-triunfo" aria-label="🚀 Triunfo"><header><div><b>🚀 Triunfo</b><small>R$ 250 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>O projeto da Triunfo. É um investimento em mim.</p></div></dialog>
+<dialog class="modal" id="g-lazer" aria-label="🎉 Lazer"><header><div><b>🎉 Lazer</b><small>R$ 480 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Nos fins de semana, sábado e domingo. R$ 120 por fim de semana, 4 fins de semana: R$ 480.</p></div></dialog>
+<dialog class="modal" id="g-compras" aria-label="🛒 Compras à vista"><header><div><b>🛒 Compras à vista</b><small>R$ 120 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>É o que sobra dos R$ 2.000. São as compras pontuais, que eu junto e pago de uma vez só, sem parcelar: carteira de motorista, conserto do computador, celular novo e piano, nessa ordem. Com R$ 120 por mês vai devagar.</p></div></dialog>
 
 <div class="faixa">
 <div style="--c:#4f7a65"><small>Investimento</small><b>R$ 1.000</b><p>Só investir</p></div>
@@ -29,8 +42,8 @@ destaque: sim
 
 <ol class="passos">
 <li><b>Separar no mesmo dia</b><p>R$ 1.000 para investimento e R$ 1.445 para a reserva.</p></li>
-<li><b>Ajudar em casa</b><p>R$ 400 (sugestão, vou combinar em casa).</p></li>
-<li><b>Pagar o mês</b><p>Transporte, Elite, academia, suplementos, Triunfo. Juntar para a carteira de motorista.</p></li>
+<li><b>Ajudar em casa</b><p>R$ 400 (vou combinar em casa).</p></li>
+<li><b>Pagar o mês</b><p>Os fixos de R$ 1.000, o lazer de R$ 480 e guardar R$ 120 para as compras.</p></li>
 <li><b>Conferir o contracheque</b><p>E acertar os números deste site.</p></li>
 </ol>
 
@@ -46,14 +59,7 @@ destaque: sim
 - **Sobrou dos R$ 2.000?** Quando cair o próximo salário, o que eu não gastei vai para a **reserva**. E assim vai indo.
 - **Extra:** os **R$ 1.000** de um serviço, em janeiro, são **à parte**. Não entram no salário nem nesta divisão.
 
-### Sobre os gastos
-
-- **Ajudar em casa:** eu ainda não sei com o quê. Sugestão: uns **R$ 400** por mês (conta de luz, internet ou mercado). Vou combinar em casa.
-- **Gastos do mês:** transporte (acho que vai ser grande), suplementos, Projetivo da Triunfo, Elite e academia.
-- **Lazer:** eu pensei em R$ 600 a R$ 800, mas com a ajuda em casa fica uns R$ 500. Isso se eu tiver tempo para lazer.
-- **Compras à vista** (veja o cartão Compras): carteira, computador, celular e piano. Uma de cada vez.
-- **Cartão multibenefícios** (até R$ 350): se eu usar, sai daqui.
-- **Hoje eu não tenho gasto nenhum.** Como vou trabalhar longe, os gastos vão aumentar.
+- **Cartão multibenefícios** (até R$ 350): se eu usar, sai dos R$ 2.000.
 
 ## 📈 Investimento e reserva · Só guardar e investir
 
@@ -98,12 +104,12 @@ destaque: sim
 
 <div class="painel">
 <div class="num"><small>1. Carteira de motorista</small><b>até R$ 2.000</b><span>talvez R$ 900 a 1.100 sem autoescola</span></div>
-<div class="num"><small>2. Consertar o computador</small><b>R$ 2.000</b><span>pronto em uns 5 meses</span></div>
-<div class="num"><small>3. Celular novo (iPhone)</small><b>R$ 5.000</b><span>pronto em uns 18 meses</span></div>
+<div class="num"><small>2. Consertar o computador</small><b>R$ 2.000</b><span>uns 17 meses com R$ 120</span></div>
+<div class="num"><small>3. Celular novo (iPhone)</small><b>R$ 5.000</b><span>uns 42 meses com R$ 120</span></div>
 <div class="num"><small>4. Piano</small><b>?</b><span>valor a ver</span></div>
 </div>
 
-- As compras saem dos **R$ 2.000 de gastos**, nunca do investimento. Com uns **R$ 400 por mês** para compras, os prazos ficam como nos cartões acima. O que sobrar no fim do mês vai para a reserva de emergência.
+- As compras saem dos **R$ 2.000 de gastos**, nunca do investimento. Sobram **R$ 120 por mês** para elas, então os prazos ficam longos. Os prazos acima contam só esse valor, uma compra depois da outra.
 - Juntou o valor da compra da vez, eu pago à vista e começo a juntar para a próxima.
 - As três primeiras somam **R$ 9.000**, mais o piano. Os valores são o que eu acho; vou confirmar os preços.
 
@@ -218,10 +224,10 @@ Com esses papéis, um defensor ou advogado vê se os juros estão acima da médi
 - ⬜ **28, 29 ou 30/12:** ver a carteira de motorista (baixar o app CNH do Brasil, ver o preço no Detran-PA e de instrutor ou autoescola).
 - ⬜ Abrir a caixinha da reserva e escolher onde investir.
 - ⬜ (Futuro) Juntar contratos, comprovantes e extrato dos dois empréstimos.
-- ⬜ Descobrir quanto vou gastar de transporte por mês (ainda não sei).
+- ⬜ Conferir se R$ 300 por mês de Uber dá para o transporte.
 - ⬜ Ver o preço do Projetivo da Triunfo e dos suplementos.
 - ⬜ Confirmar o preço da carteira, do conserto do computador, do iPhone e do piano.
-- ⬜ Anotar os meus gastos fixos de verdade (para ver se cabem nos R$ 2.000 de gastos).
+- ⬜ Anotar os meus gastos fixos de verdade (para ver se batem com o plano).
 - ⬜ Ver o primeiro contracheque e acertar os números.
 
 Veja também: [Minha rotina](rotina.md).

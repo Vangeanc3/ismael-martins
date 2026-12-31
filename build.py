@@ -175,6 +175,8 @@ article:has(.cartoes) .cartao{box-shadow:none;border-radius:12px;padding:.85rem 
 .cartao b{font-size:1rem}.cartao small{font-size:.82rem}
 article:has(.cartoes) .cartao i{content:"";top:50%;transform:translateY(-50%);font-size:0}
 article:has(.cartoes) .cartao i::after{content:"›";font:600 1.6rem 'Inter',sans-serif;color:var(--ac)}
+.gastos li{padding:0}.gastos li button{display:flex;align-items:center;gap:.8rem;width:100%;padding:.55rem .2rem;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.gastos li button span{margin-right:auto}.gastos li button i{font:600 1.4rem 'Inter',sans-serif;font-style:normal;color:var(--ac)}.gastos li button:hover span{color:var(--ac)}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:3rem 1rem}
 .aviso{background:var(--ac);color:#fff;text-align:center;font:600 .8rem 'Inter',sans-serif;padding:.4rem}
 """
@@ -263,7 +265,7 @@ def cartoes(corpo):
         cards.append(f'<button type="button" class="cartao" data-m="m{n}"><b>{titulo}</b><small>{sub}</small><i>+</i></button>'
                      f'<dialog class="modal" id="m{n}" aria-label="{re.sub("<[^>]+>", "", titulo)}"><header><div><b>{titulo}</b><small>{sub}</small></div>'
                      f'<button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">{m.group(2)}</div></dialog>')
-    js = ("<script>document.querySelectorAll('.cartao').forEach(function(c){var d=document.getElementById(c.dataset.m);"
+    js = ("<script>document.querySelectorAll('[data-m]').forEach(function(c){var d=document.getElementById(c.dataset.m);"
           "c.addEventListener('click',function(){d.showModal();d.scrollTop=0});"
           "d.querySelector('.fechar').addEventListener('click',function(){d.close()});"
           "d.addEventListener('click',function(e){if(e.target===d)d.close()})})</script>")
