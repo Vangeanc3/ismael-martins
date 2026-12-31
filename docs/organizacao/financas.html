@@ -30,16 +30,17 @@
 <div style="--c:#3f6ea5"><small>Metas, depois guardar</small><b>~R$ 1.445</b><p>Carteira, computador e celular, nessa ordem</p></div>
 </div>
 
-<div class="sec">Projeção de 2027 <span>clique para ver</span></div>
+<div class="sec">Minhas compras <span>na ordem de prioridade · clique para ver</span></div>
 
 <div class="metas">
-<button type="button" class="meta" data-m="m-carteira"><small>Março</small><b>🪪 Carteira</b><span>R$ 2.100</span><i>›</i></button>
-<button type="button" class="meta" data-m="m-pc"><small>Abril</small><b>💻 Computador</b><span>R$ 2.000</span><i>›</i></button>
-<button type="button" class="meta" data-m="m-cel"><small>Agosto</small><b>📱 Celular</b><span>R$ 6.000</span><i>›</i></button>
-<button type="button" class="meta" data-m="m-ano"><small>Dezembro</small><b>💰 Guardado no ano</b><span>~R$ 16.795</span><i>›</i></button>
+<button type="button" class="meta" data-m="m-carteira"><small>Março</small><b>1. 🪪 Carteira</b><span>R$ 2.100</span><i>›</i></button>
+<button type="button" class="meta" data-m="m-pc"><small>Abril</small><b>2. 💻 Computador</b><span>R$ 2.000</span><i>›</i></button>
+<button type="button" class="meta" data-m="m-cel"><small>Agosto</small><b>3. 📱 Celular</b><span>R$ 6.000</span><i>›</i></button>
+<button type="button" class="meta" data-m="m-piano"><small>A partir de setembro</small><b>4. 🎹 Piano</b><span>A definir</span><i>›</i></button>
 </div>
-
-<p><dialog class="modal" id="m-carteira" aria-label="🪪 Carteira de motorista"><header><div><b>🪪 Carteira de motorista</b><small>Prioridade 1 · prevista para março</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>São <b>3 boletos de R$ 700</b>: R$ 2.100.</p><p>Fevereiro junta R$ 1.445 e março completa. Os R$ 1.000 extras de janeiro podem adiantar o primeiro boleto.</p></div></dialog>
+<p><button type="button" class="meta ano" data-m="m-ano"><b>💰 Guardado em 2027 (até dezembro)</b><span>~R$ 16.795</span><i>›</i></button></p>
+<p><dialog class="modal" id="m-piano" aria-label="Piano"><header><div><b>🎹 Piano</b><small>Prioridade 4 · a partir de setembro</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Ainda falta o preço. Depois do celular, o dinheiro de setembro a dezembro (uns <b>R$ 5.795</b>) pode pagar o piano. O que for gasto nele sai do total guardado no ano.</p></div></dialog>
+<dialog class="modal" id="m-carteira" aria-label="🪪 Carteira de motorista"><header><div><b>🪪 Carteira de motorista</b><small>Prioridade 1 · prevista para março</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>São <b>3 boletos de R$ 700</b>: R$ 2.100.</p><p>Fevereiro junta R$ 1.445 e março completa. Os R$ 1.000 extras de janeiro podem adiantar o primeiro boleto.</p></div></dialog>
 <dialog class="modal" id="m-pc" aria-label="💻 Consertar o computador"><header><div><b>💻 Consertar o computador</b><small>Prioridade 2 · previsto para abril</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Uns <b>R$ 2.000</b>. Depois da carteira, março e abril completam o valor.</p></div></dialog>
 <dialog class="modal" id="m-cel" aria-label="📱 Celular novo"><header><div><b>📱 Celular novo</b><small>Prioridade 3 · previsto para agosto</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Uns <b>R$ 6.000</b>. Junto de abril a agosto e pago de uma vez.</p></div></dialog>
 <dialog class="modal" id="m-ano" aria-label="💰 Quanto eu guardo em 2027"><header><div><b>💰 Quanto eu guardo em 2027</b><small>Previsão até dezembro</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><div class="mini"><div><span>Investimento (11 x R$ 1.000)</span><b>R$ 11.000</b></div><div><span>Depois das três metas</span><b>R$ 5.795</b></div><div class="total"><span>Guardado no ano</span><b>R$ 16.795</b></div></div><table><thead><tr><th>Salário de</th><th>Para onde vão os R$ 1.445</th><th>Guardado para as metas</th></tr></thead><tbody><tr><td>Fevereiro</td><td>Carteira: 1.445</td><td>1.445</td></tr><tr><td>Março</td><td>Carteira: 655 · Computador: 790</td><td>quita a carteira</td></tr><tr><td>Abril</td><td>Computador: 1.210 · Celular: 235</td><td>quita o computador</td></tr><tr><td>Maio a julho</td><td>Celular: 4.335</td><td>celular com 4.570</td></tr><tr><td>Agosto</td><td>Celular: 1.430 · sobram 15</td><td>compra o celular</td></tr><tr><td>Setembro a dezembro</td><td>Guardar: 5.780</td><td>5.795 guardados</td></tr></tbody></table><p>Conta com o primeiro salário em fevereiro (11 salários em 2027). Não conta 13º, férias nem rendimento, e os valores do líquido ainda são estimados.</p></div></dialog></p>
@@ -109,8 +110,7 @@
 </div></dialog><button type="button" class="cartao" data-m="m3"><b>🛒 Compras</b><small>As do dia a dia</small><i>+</i></button><dialog class="modal" id="m3" aria-label="🛒 Compras"><header><div><b>🛒 Compras</b><small>As do dia a dia</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <ul>
 <li><strong>R$ 370 por mês</strong>, do salário, para compras pagas à vista: sapato, roupa e o que eu quiser.</li>
-<li>O <strong>piano</strong> fica para depois, ainda sem valor.</li>
-<li>As três metas grandes (carteira, computador e celular) estão na <strong>Projeção de 2027</strong>.</li>
+<li>As compras grandes (carteira, computador, celular e piano) estão em <strong>Minhas compras</strong>.</li>
 </ul>
 </div></dialog><button type="button" class="cartao" data-m="m4"><b>🏠 Depois de 3 meses</b><small>Ar-condicionado e reforma</small><i>+</i></button><dialog class="modal" id="m4" aria-label="🏠 Depois de 3 meses"><header><div><b>🏠 Depois de 3 meses</b><small>Ar-condicionado e reforma</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro">
 <p><em>Só depois, sem pressa. Ainda sem valor.</em></p>
