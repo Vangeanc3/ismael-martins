@@ -26,8 +26,8 @@ destaque: sim
 <dialog class="modal" id="g-vale" aria-label="🍽️ Vale alimentação"><header><div><b>🍽️ Vale alimentação</b><small>R$ 410 por mês, à parte dos R$ 2.000</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><div class="mini"><div><span>💊 Suplementos</span><b>R$ 150</b></div><div><span>🛒 Alimentação (pode ser no Formosa)</span><b>R$ 260</b></div><div class="total"><span>Total</span><b>R$ 410</b></div></div><p>Confirmar se dá para comprar os suplementos com o vale.</p></div></dialog>
 
 <div class="faixa">
-<div style="--c:#4f7a65"><small>Investimento</small><b>R$ 1.000</b><p>Todo mês</p></div>
-<div style="--c:#3f6ea5"><small>Metas, depois guardar</small><b>~R$ 1.445</b><p>Carteira, computador e celular, nessa ordem</p></div>
+<div style="--c:#4f7a65"><small>Caixinha Investimento</small><b>R$ 1.000</b><p>Travada por 6 meses</p></div>
+<div style="--c:#3f6ea5"><small>Caixinha Minhas compras</small><b>~R$ 1.445</b><p>Posso sacar quando quiser</p></div>
 </div>
 
 <div class="sec">Minhas compras <span>na ordem de prioridade · clique para ver</span></div>
@@ -49,7 +49,7 @@ destaque: sim
 <div class="sec">Primeiro salário <span>fevereiro (confirmar a data)</span></div>
 
 <ol class="passos">
-<li><b>Separar no mesmo dia</b><p>R$ 1.000 para investimento e R$ 1.445 para a carteira.</p></li>
+<li><b>Separar no mesmo dia</b><p>Caixinha Investimento: R$ 1.000. Caixinha Minhas compras: R$ 1.445. Os R$ 2.000 ficam na conta.</p></li>
 <li><b>Ajudar em casa</b><p>R$ 300.</p></li>
 <li><b>Pagar o mês</b><p>Transporte, academia, Elite e Triunfo (R$ 850), o lazer de R$ 480 e R$ 370 para compras. Os suplementos e a alimentação saem do vale.</p></li>
 <li><b>Conferir o contracheque</b><p>E acertar os números deste site.</p></li>
@@ -62,17 +62,18 @@ destaque: sim
 ## 💡 A ideia · Viver com R$ 2.000 e os gastos
 
 - Eu vivo **como se ganhasse R$ 2.000 por mês**.
-- Do resto: **R$ 1.000 para investimento** e uns **R$ 1.445 para as metas**: carteira, computador e celular. Depois delas, esse dinheiro eu guardo.
+- Do resto: **R$ 1.000 para investimento** e uns **R$ 1.445 para Minhas compras**: carteira, computador e celular. Depois delas, o dinheiro continua lá guardado.
 - **Sobrou dos R$ 2.000?** Quando cair o próximo salário, o que eu não gastei eu guardo também.
 - **Extra:** os **R$ 1.000** de um serviço, em janeiro, são **à parte**. Não entram no salário nem nesta divisão.
 
 - **Cartão multibenefícios** (até R$ 350): se eu usar, sai dos R$ 2.000.
 
-## 📈 Investimento · R$ 1.000 todo mês
+## 📈 As duas caixinhas · Investimento e Minhas compras
 
-- **R$ 1.000 por mês para investimento.** Pode ficar no Tesouro Selic ou num CDB.
-- O dinheiro das metas fica separado, numa caixinha com liquidez diária.
-- **Atenção:** até agosto quase tudo que não é investimento vai para as metas. Se acontecer um imprevisto, sai do investimento (por isso é bom um que dê para tirar na hora).
+- **Investimento:** R$ 1.000 por mês. Só posso sacar depois de **6 meses**. Se eu continuar na empresa, renovo por mais 6.
+- **Minhas compras:** uns R$ 1.445 por mês, com **resgate diário**. Daqui saem a carteira, o computador, o celular e o piano.
+- **Na conta:** ficam os R$ 2.000 dos gastos do mês.
+- **Imprevisto:** como o investimento fica travado, o dinheiro sai de Minhas compras, e a compra da vez atrasa.
 
 ## 🪪 Carteira de motorista · Prioridade 1: como tirar em Belém
 
@@ -222,7 +223,7 @@ Com esses papéis, um defensor ou advogado vê se os juros estão acima da médi
 ## ✅ Próximos passos · O que eu preciso fazer
 
 - ⬜ **28, 29 ou 30/12:** ver a carteira de motorista (baixar o app CNH do Brasil, ver o preço no Detran-PA e de instrutor ou autoescola).
-- ⬜ Abrir a caixinha das metas e escolher onde investir.
+- ⬜ Criar as duas caixinhas: Investimento (6 meses) e Minhas compras (resgate diário).
 - ⬜ (Futuro) Juntar contratos, comprovantes e extrato dos dois empréstimos.
 - ⬜ Conferir se R$ 300 por mês de Uber dá para o transporte.
 - ⬜ Ver o preço do Projetivo da Triunfo e dos suplementos.
