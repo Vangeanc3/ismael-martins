@@ -162,7 +162,7 @@ article:has(.cartoes){max-width:none}.cartoes{grid-template-columns:repeat(5,min
 .gastos ul{list-style:none;margin:0;padding:.6rem 1.6rem}.gastos li{display:flex;justify-content:space-between;gap:1rem;margin:0;padding:.65rem 0;border-bottom:1px solid var(--bd)}
 .gastos li:last-child{border-bottom:0}.gastos li::before,.gastos li::marker{content:none}.gastos li b{font-family:'Inter',sans-serif;white-space:nowrap}
 .gastos em{font:500 .75rem 'Inter',sans-serif;color:var(--mut);font-style:normal;margin-left:.4rem}
-.faixa{display:grid;grid-template-columns:repeat(3,1fr);margin-top:1.2rem}
+.faixa{display:grid;grid-template-columns:repeat(2,1fr);margin-top:1.2rem}
 .faixa>div{padding:.2rem 1.1rem;border-left:4px solid var(--c)}
 .faixa small{display:block;font:600 .72rem 'Inter',sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}.faixa b{display:block;font:600 1.6rem 'Fraunces',serif}.faixa p{margin:0;font-size:.9rem;color:var(--mut);line-height:1.35}
 ol.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;list-style:none;padding:0;margin:0;counter-reset:p}
@@ -177,6 +177,11 @@ article:has(.cartoes) .cartao i{content:"";top:50%;transform:translateY(-50%);fo
 article:has(.cartoes) .cartao i::after{content:"›";font:600 1.6rem 'Inter',sans-serif;color:var(--ac)}
 .gastos>ul>li{padding:0}.gastos li button{display:flex;align-items:center;gap:.8rem;width:100%;padding:.55rem .2rem;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
 .gastos li button span{margin-right:auto}.gastos li button i{font:600 1.4rem 'Inter',sans-serif;font-style:normal;color:var(--ac)}.gastos li button:hover span{color:var(--ac)}
+.metas{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--bd);border-radius:14px;overflow:hidden;background:var(--card)}
+.meta{position:relative;text-align:left;font:inherit;color:inherit;background:none;border:0;border-left:1px solid var(--bd);padding:1rem 1.1rem;cursor:pointer}.meta:first-child{border-left:0}.meta:hover{background:var(--bg2)}
+.meta small{display:block;font:600 .75rem 'Inter',sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--ac)}.meta b{display:block;line-height:1.3;margin:.25rem 0}.meta span{font:600 1.35rem 'Fraunces',serif}.meta i{position:absolute;right:.8rem;top:.8rem;font:600 1.4rem 'Inter',sans-serif;font-style:normal;color:var(--ac)}
+.modal table{font-size:.9rem}
+@media(max-width:759px){.metas{grid-template-columns:repeat(2,1fr)}}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:3rem 1rem}
 .aviso{background:var(--ac);color:#fff;text-align:center;font:600 .8rem 'Inter',sans-serif;padding:.4rem}
 """

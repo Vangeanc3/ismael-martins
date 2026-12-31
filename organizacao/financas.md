@@ -26,15 +26,28 @@ destaque: sim
 <dialog class="modal" id="g-vale" aria-label="🍽️ Vale alimentação"><header><div><b>🍽️ Vale alimentação</b><small>R$ 410 por mês, à parte dos R$ 2.000</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><div class="mini"><div><span>💊 Suplementos</span><b>R$ 150</b></div><div><span>🛒 Alimentação (pode ser no Formosa)</span><b>R$ 260</b></div><div class="total"><span>Total</span><b>R$ 410</b></div></div><p>Confirmar se dá para comprar os suplementos com o vale.</p></div></dialog>
 
 <div class="faixa">
-<div style="--c:#4f7a65"><small>Investimento</small><b>R$ 1.000</b><p>Só investir</p></div>
-<div style="--c:#3f6ea5"><small>Reserva de emergência</small><b>R$ 1.000</b><p>Para imprevistos</p></div>
-<div style="--c:#b08a2e"><small>Sobra</small><b>~R$ 445</b><p>Vai para a reserva</p></div>
+<div style="--c:#4f7a65"><small>Investimento</small><b>R$ 1.000</b><p>Todo mês</p></div>
+<div style="--c:#3f6ea5"><small>Metas, depois guardar</small><b>~R$ 1.445</b><p>Carteira, computador e celular, nessa ordem</p></div>
 </div>
+
+<div class="sec">Projeção de 2027 <span>clique para ver</span></div>
+
+<div class="metas">
+<button type="button" class="meta" data-m="m-carteira"><small>Março</small><b>🪪 Carteira</b><span>R$ 2.100</span><i>›</i></button>
+<button type="button" class="meta" data-m="m-pc"><small>Abril</small><b>💻 Computador</b><span>R$ 2.000</span><i>›</i></button>
+<button type="button" class="meta" data-m="m-cel"><small>Agosto</small><b>📱 Celular</b><span>R$ 6.000</span><i>›</i></button>
+<button type="button" class="meta" data-m="m-ano"><small>Dezembro</small><b>💰 Guardado no ano</b><span>~R$ 16.795</span><i>›</i></button>
+</div>
+
+<dialog class="modal" id="m-carteira" aria-label="🪪 Carteira de motorista"><header><div><b>🪪 Carteira de motorista</b><small>Prioridade 1 · prevista para março</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>São <b>3 boletos de R$ 700</b>: R$ 2.100.</p><p>Fevereiro junta R$ 1.445 e março completa. Os R$ 1.000 extras de janeiro podem adiantar o primeiro boleto.</p></div></dialog>
+<dialog class="modal" id="m-pc" aria-label="💻 Consertar o computador"><header><div><b>💻 Consertar o computador</b><small>Prioridade 2 · previsto para abril</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Uns <b>R$ 2.000</b>. Depois da carteira, março e abril completam o valor.</p></div></dialog>
+<dialog class="modal" id="m-cel" aria-label="📱 Celular novo"><header><div><b>📱 Celular novo</b><small>Prioridade 3 · previsto para agosto</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Uns <b>R$ 6.000</b>. Junto de abril a agosto e pago de uma vez.</p></div></dialog>
+<dialog class="modal" id="m-ano" aria-label="💰 Quanto eu guardo em 2027"><header><div><b>💰 Quanto eu guardo em 2027</b><small>Previsão até dezembro</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><div class="mini"><div><span>Investimento (11 x R$ 1.000)</span><b>R$ 11.000</b></div><div><span>Depois das três metas</span><b>R$ 5.795</b></div><div class="total"><span>Guardado no ano</span><b>R$ 16.795</b></div></div><table><thead><tr><th>Salário de</th><th>Para onde vão os R$ 1.445</th><th>Guardado para as metas</th></tr></thead><tbody><tr><td>Fevereiro</td><td>Carteira: 1.445</td><td>1.445</td></tr><tr><td>Março</td><td>Carteira: 655 · Computador: 790</td><td>quita a carteira</td></tr><tr><td>Abril</td><td>Computador: 1.210 · Celular: 235</td><td>quita o computador</td></tr><tr><td>Maio a julho</td><td>Celular: 4.335</td><td>celular com 4.570</td></tr><tr><td>Agosto</td><td>Celular: 1.430 · sobram 15</td><td>compra o celular</td></tr><tr><td>Setembro a dezembro</td><td>Guardar: 5.780</td><td>5.795 guardados</td></tr></tbody></table><p>Conta com o primeiro salário em fevereiro (11 salários em 2027). Não conta 13º, férias nem rendimento, e os valores do líquido ainda são estimados.</p></div></dialog>
 
 <div class="sec">Primeiro salário <span>fevereiro (confirmar a data)</span></div>
 
 <ol class="passos">
-<li><b>Separar no mesmo dia</b><p>R$ 1.000 para investimento e R$ 1.445 para a reserva.</p></li>
+<li><b>Separar no mesmo dia</b><p>R$ 1.000 para investimento e R$ 1.445 para a carteira.</p></li>
 <li><b>Ajudar em casa</b><p>R$ 300.</p></li>
 <li><b>Pagar o mês</b><p>Transporte, academia, Elite e Triunfo (R$ 850), o lazer de R$ 480 e R$ 370 para compras. Os suplementos e a alimentação saem do vale.</p></li>
 <li><b>Conferir o contracheque</b><p>E acertar os números deste site.</p></li>
@@ -47,19 +60,21 @@ destaque: sim
 ## 💡 A ideia · Viver com R$ 2.000 e os gastos
 
 - Eu vivo **como se ganhasse R$ 2.000 por mês**.
-- Do resto: **R$ 1.000 para investimento** e **R$ 1.000 para a reserva de emergência**.
-- O líquido deve ficar em uns **R$ 4.445**, então sobram uns **R$ 445**. Essa sobra vai para a **reserva**.
-- **Sobrou dos R$ 2.000?** Quando cair o próximo salário, o que eu não gastei vai para a **reserva**. E assim vai indo.
+- Do resto: **R$ 1.000 para investimento** e uns **R$ 1.445 para as metas**: carteira, computador e celular. Depois delas, esse dinheiro eu guardo.
+- **Sobrou dos R$ 2.000?** Quando cair o próximo salário, o que eu não gastei eu guardo também.
 - **Extra:** os **R$ 1.000** de um serviço, em janeiro, são **à parte**. Não entram no salário nem nesta divisão.
 
 - **Cartão multibenefícios** (até R$ 350): se eu usar, sai dos R$ 2.000.
 
-## 📈 Investimento e reserva · Só guardar e investir
+## 📈 Investimento · R$ 1.000 todo mês
 
-- **R$ 1.000 por mês para investimento.** Por enquanto é só investir. Pode ficar no Tesouro Selic ou num CDB, porque eu não vou precisar dele de repente.
-- **R$ 1.000 por mês para a reserva de emergência**, mais a sobra do líquido (uns R$ 445) e o que sobrar dos gastos. A reserva é só para imprevistos: fica numa caixinha do Nubank ou num CDB com liquidez diária, para eu poder tirar na hora.
+- **R$ 1.000 por mês para investimento.** Pode ficar no Tesouro Selic ou num CDB.
+- O dinheiro das metas fica separado, numa caixinha com liquidez diária.
+- **Atenção:** até agosto quase tudo que não é investimento vai para as metas. Se acontecer um imprevisto, sai do investimento (por isso é bom um que dê para tirar na hora).
 
 ## 🪪 Carteira de motorista · Prioridade 1: como tirar em Belém
+
+**Quanto falta pagar:** 3 boletos de **R$ 700** (R$ 2.100). Prevista para **março**.
 
 **O que eu já fiz:**
 
@@ -86,25 +101,16 @@ destaque: sim
 <div class="num alerta"><small>Total sem autoescola</small><b>~R$ 900–1.100</b><span>com autoescola: R$ 1.300 a 1.600</span></div>
 </div>
 
-- Ou seja: pode sair **mais barato que os R$ 2.000** que eu tinha pensado.
+- Os preços abaixo são gerais, para comparar. O meu são os 3 boletos de R$ 700.
 - **CNH Pai D'égua** (CNH de graça do Pará): é para quem está no **CadÚnico**. As inscrições estão **fechadas** e não tem data para a próxima.
 - Os valores vêm de sites de guia, não do Detran. Vou confirmar no Detran-PA.
 - Fontes: [Estuda CNH: quanto custa no PA](https://www.estudacnh.com.br/blog/quanto-custa-cnh-pa), [Estuda CNH: como tirar no PA](https://www.estudacnh.com.br/blog/como-tirar-cnh-pa), [CNH Pai D'égua](https://consultadeplaca.net/blog/cnh-pai-degua).
 
-## 🛒 Compras · Carteira, computador, celular e piano
+## 🛒 Compras · As do dia a dia
 
-**Regra:** eu vou juntando o dinheiro e pago **à vista, numa lapada só**. Uma compra de cada vez, nesta ordem de prioridade:
-
-<div class="painel">
-<div class="num"><small>1. Carteira de motorista</small><b>até R$ 2.000</b><span>talvez R$ 900 a 1.100 sem autoescola</span></div>
-<div class="num"><small>2. Consertar o computador</small><b>R$ 2.000</b><span>prazo a definir</span></div>
-<div class="num"><small>3. Celular novo (iPhone)</small><b>R$ 5.000</b><span>prazo a definir</span></div>
-<div class="num"><small>4. Piano</small><b>?</b><span>valor a ver</span></div>
-</div>
-
-- As compras saem dos **R$ 2.000 de gastos**, nunca do investimento. São R$ 370 por mês, do salário.
-- Juntou o valor da compra da vez, eu pago à vista e começo a juntar para a próxima.
-- As três primeiras somam **R$ 9.000**, mais o piano. Os valores são o que eu acho; vou confirmar os preços.
+- **R$ 370 por mês**, do salário, para compras pagas à vista: sapato, roupa e o que eu quiser.
+- O **piano** fica para depois, ainda sem valor.
+- As três metas grandes (carteira, computador e celular) estão na **Projeção de 2027**.
 
 ## 🏠 Depois de 3 meses · Ar-condicionado e reforma
 
@@ -215,11 +221,11 @@ Com esses papéis, um defensor ou advogado vê se os juros estão acima da médi
 ## ✅ Próximos passos · O que eu preciso fazer
 
 - ⬜ **28, 29 ou 30/12:** ver a carteira de motorista (baixar o app CNH do Brasil, ver o preço no Detran-PA e de instrutor ou autoescola).
-- ⬜ Abrir a caixinha da reserva e escolher onde investir.
+- ⬜ Abrir a caixinha das metas e escolher onde investir.
 - ⬜ (Futuro) Juntar contratos, comprovantes e extrato dos dois empréstimos.
 - ⬜ Conferir se R$ 300 por mês de Uber dá para o transporte.
 - ⬜ Ver o preço do Projetivo da Triunfo e dos suplementos.
-- ⬜ Confirmar o preço da carteira, do conserto do computador, do iPhone e do piano.
+- ⬜ Confirmar o preço da carteira, do conserto do computador, do iPhone (uns R$ 6.000) e do piano.
 - ⬜ Anotar os meus gastos fixos de verdade (para ver se batem com o plano).
 - ⬜ Ver o primeiro contracheque e acertar os números.
 
