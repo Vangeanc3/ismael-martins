@@ -9,25 +9,17 @@ destaque: sim
 <div class="sec">Resumo do mês <span>salário líquido de uns R$ 4.445</span></div>
 
 <div class="gastos">
-<div class="gtotal"><small>Gastos do mês</small><b>R$ 2.000</b><p>Eu vivo com esse valor. Fixos (Uber, academia, Elite, suplementos, Triunfo): R$ 1.000. Clique num item para ver.</p></div>
+<div class="gtotal"><small>Gastos do mês</small><b>R$ 2.000</b><p>Eu vivo com esse valor</p></div>
 <ul>
-<li><button type="button" data-m="g-casa"><span>🏠 Ajudar em casa</span><b>R$ 400</b><i>›</i></button></li>
-<li><button type="button" data-m="g-uber"><span>🚗 Transporte (Uber)</span><b>R$ 300</b><i>›</i></button></li>
-<li><button type="button" data-m="g-academia"><span>🏋️ Academia</span><b>R$ 150</b><i>›</i></button></li>
-<li><button type="button" data-m="g-elite"><span>📚 Elite Concursos</span><b>R$ 150</b><i>›</i></button></li>
-<li><button type="button" data-m="g-supl"><span>💊 Suplementos</span><b>R$ 150</b><i>›</i></button></li>
-<li><button type="button" data-m="g-triunfo"><span>🚀 Triunfo</span><b>R$ 250</b><i>›</i></button></li>
+<li><button type="button" data-m="g-casa"><span>🏠 Ajudar em casa <em>sugestão</em></span><b>R$ 400</b><i>›</i></button></li>
+<li><button type="button" data-m="g-mes"><span>🚌 Transporte, academia, Elite, suplementos, Triunfo</span><b>R$ 1.000</b><i>›</i></button></li>
 <li><button type="button" data-m="g-lazer"><span>🎉 Lazer</span><b>R$ 480</b><i>›</i></button></li>
 <li><button type="button" data-m="g-compras"><span>🛒 Compras à vista</span><b>R$ 120</b><i>›</i></button></li>
 </ul>
 </div>
 
 <dialog class="modal" id="g-casa" aria-label="🏠 Ajudar em casa"><header><div><b>🏠 Ajudar em casa</b><small>R$ 400 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Ainda é uma <b>sugestão</b>. Eu não sei com o que vou ajudar. Pode ser conta de luz, internet ou mercado. Vou combinar em casa.</p></div></dialog>
-<dialog class="modal" id="g-uber" aria-label="🚗 Transporte (Uber)"><header><div><b>🚗 Transporte (Uber)</b><small>R$ 300 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Gasto mensal com Uber. Acho que o transporte vai ser um gasto grande, vou conferir quando começar a trabalhar.</p></div></dialog>
-<dialog class="modal" id="g-academia" aria-label="🏋️ Academia"><header><div><b>🏋️ Academia</b><small>R$ 150 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Mensalidade da academia. É a minha saúde, eu não abro mão.</p></div></dialog>
-<dialog class="modal" id="g-elite" aria-label="📚 Elite Concursos"><header><div><b>📚 Elite Concursos</b><small>R$ 150 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Curso para a Polícia Civil, de segunda a sexta, das 19h às 22h. Eu não vou desistir do Elite.</p></div></dialog>
-<dialog class="modal" id="g-supl" aria-label="💊 Suplementos"><header><div><b>💊 Suplementos</b><small>R$ 150 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Vitaminas e suplementos de saúde.</p></div></dialog>
-<dialog class="modal" id="g-triunfo" aria-label="🚀 Triunfo"><header><div><b>🚀 Triunfo</b><small>R$ 250 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>O projeto da Triunfo. É um investimento em mim.</p></div></dialog>
+<dialog class="modal" id="g-mes" aria-label="Transporte, academia, Elite, suplementos, Triunfo"><header><div><b>Transporte, academia, Elite, suplementos, Triunfo</b><small>R$ 1.000 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><div class="mini"><div><span>🚗 Transporte (Uber)</span><b>R$ 300</b></div><div><span>🏋️ Academia</span><b>R$ 150</b></div><div><span>📚 Elite Concursos</span><b>R$ 150</b></div><div><span>💊 Suplementos</span><b>R$ 150</b></div><div><span>🚀 Triunfo</span><b>R$ 250</b></div><div class="total"><span>Total</span><b>R$ 1.000</b></div></div><ul><li><strong>🚗 Transporte (Uber):</strong> Gasto mensal com Uber. Vou conferir quando começar a trabalhar.</li><li><strong>🏋️ Academia:</strong> É a minha saúde, eu não abro mão.</li><li><strong>📚 Elite Concursos:</strong> Polícia Civil, de segunda a sexta, das 19h às 22h.</li><li><strong>💊 Suplementos:</strong> Vitaminas e suplementos de saúde.</li><li><strong>🚀 Triunfo:</strong> O projeto da Triunfo. É um investimento em mim.</li></ul></div></dialog>
 <dialog class="modal" id="g-lazer" aria-label="🎉 Lazer"><header><div><b>🎉 Lazer</b><small>R$ 480 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>Nos fins de semana, sábado e domingo. R$ 120 por fim de semana, 4 fins de semana: R$ 480.</p></div></dialog>
 <dialog class="modal" id="g-compras" aria-label="🛒 Compras à vista"><header><div><b>🛒 Compras à vista</b><small>R$ 120 por mês</small></div><button type="button" class="fechar" aria-label="Fechar">×</button></header><div class="dentro"><p>É o que sobra dos R$ 2.000. São as compras pontuais, que eu junto e pago de uma vez só, sem parcelar: carteira de motorista, conserto do computador, celular novo e piano, nessa ordem. Com R$ 120 por mês vai devagar.</p></div></dialog>
 
@@ -43,7 +35,7 @@ destaque: sim
 <ol class="passos">
 <li><b>Separar no mesmo dia</b><p>R$ 1.000 para investimento e R$ 1.445 para a reserva.</p></li>
 <li><b>Ajudar em casa</b><p>R$ 400 (vou combinar em casa).</p></li>
-<li><b>Pagar o mês</b><p>Os fixos de R$ 1.000, o lazer de R$ 480 e guardar R$ 120 para as compras.</p></li>
+<li><b>Pagar o mês</b><p>Transporte, academia, Elite, suplementos e Triunfo (R$ 1.000), o lazer de R$ 480 e guardar R$ 120 para as compras.</p></li>
 <li><b>Conferir o contracheque</b><p>E acertar os números deste site.</p></li>
 </ol>
 
